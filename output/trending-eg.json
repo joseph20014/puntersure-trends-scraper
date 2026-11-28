@@ -4,7 +4,7 @@
   "category_trusted": true,
   "hours": "48",
   "url": "https://trends.google.com/trending?geo=EG&category=17&hours=48&sort=search-volume",
-  "top_trend": "دوري المؤتمر الأوروبي",
+  "top_trend": "الحزم ضد النصر",
   "top_trend_volume": "20K+",
   "top_trend_volume_numeric": 20000,
   "volume_available_count": 25,
@@ -12,7 +12,7 @@
   "all_trends": [
     {
       "rank": 1,
-      "title": "دوري المؤتمر الأوروبي",
+      "title": "الحزم ضد النصر",
       "volume": "20K+",
       "volume_numeric": 20000,
       "volume_source": "label",
@@ -20,7 +20,7 @@
     },
     {
       "rank": 2,
-      "title": "منتخب الأرجنتين لكرة القدم",
+      "title": "مان يونايتد ضد برينتفورد",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
@@ -28,23 +28,23 @@
     },
     {
       "rank": 3,
-      "title": "cska sofia vs trabzonspor",
-      "volume": "10K+",
-      "volume_numeric": 10000,
+      "title": "نوتينغهام فورست ضد تشيلسي",
+      "volume": "20K+",
+      "volume_numeric": 20000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 4,
-      "title": "عبد العزيز عبد الشافي",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "al-hazem vs al-nassr",
+      "volume": "5K+",
+      "volume_numeric": 5000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 5,
-      "title": "دوري أبطال أفريقيا",
+      "title": "man utd vs brentford",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
@@ -52,15 +52,15 @@
     },
     {
       "rank": 6,
-      "title": "نادي بشكتاش",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "دوري أبطال أفريقيا",
+      "volume": "10K+",
+      "volume_numeric": 10000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 7,
-      "title": "الاسماعيلي",
+      "title": "al-hazem f.c. vs al-nassr standings",
       "volume": "1K+",
       "volume_numeric": 1000,
       "volume_source": "label",
@@ -68,127 +68,127 @@
     },
     {
       "rank": 8,
-      "title": "نادي صباح ضد برشلونة",
-      "volume": "100K+",
-      "volume_numeric": 100000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 9,
-      "title": "الكونفدرالية",
-      "volume": "500+",
-      "volume_numeric": 500,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 10,
-      "title": "كلوب بروج ضد ليفربول",
-      "volume": "20K+",
-      "volume_numeric": 20000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 11,
-      "title": "بوندسليغا",
-      "volume": "200+",
-      "volume_numeric": 200,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 12,
-      "title": "sabah vs barcelona",
-      "volume": "50K+",
-      "volume_numeric": 50000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 13,
-      "title": "كأس العالم لكرة القدم تحت 17 سنة",
-      "volume": "200+",
-      "volume_numeric": 200,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 14,
-      "title": "مارسيل كولر",
-      "volume": "200+",
-      "volume_numeric": 200,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 15,
-      "title": "ريتشارليسون",
-      "volume": "200+",
-      "volume_numeric": 200,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 16,
-      "title": "بي اس جي ضد روما",
-      "volume": "10K+",
-      "volume_numeric": 10000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 17,
-      "title": "أحمد فتوح",
-      "volume": "100+",
-      "volume_numeric": 100,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 18,
-      "title": "كأس الاتحاد الأفريقي",
+      "title": "hamburg vs bayern",
       "volume": "1K+",
       "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
+      "rank": 9,
+      "title": "كولومبوس كرو ضد إنتر ميامي",
+      "volume": "5K+",
+      "volume_numeric": 5000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 10,
+      "title": "الاتفاق ضد الهلال",
+      "volume": "1K+",
+      "volume_numeric": 1000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 11,
+      "title": "ريال بتيس ضد رايو فاليكانو",
+      "volume": "1K+",
+      "volume_numeric": 1000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 12,
+      "title": "نادي بشكتاش",
+      "volume": "5K+",
+      "volume_numeric": 5000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 13,
+      "title": "ليدز ضد كوفنتري سيتي",
+      "volume": "500+",
+      "volume_numeric": 500,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 14,
+      "title": "كأس الاتحاد الأفريقي",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 15,
+      "title": "كارلوس تيفيز",
+      "volume": "1K+",
+      "volume_numeric": 1000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 16,
+      "title": "leeds vs coventry",
+      "volume": "200+",
+      "volume_numeric": 200,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 17,
+      "title": "bronson reed",
+      "volume": "1K+",
+      "volume_numeric": 1000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 18,
+      "title": "al-ettifaq vs al-hilal",
+      "volume": "200+",
+      "volume_numeric": 200,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
       "rank": 19,
-      "title": "club brugge vs liverpool",
-      "volume": "10K+",
-      "volume_numeric": 10000,
+      "title": "حمزة الجمل",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 20,
-      "title": "سبورتينغ ضد مان يونايتد",
-      "volume": "10K+",
-      "volume_numeric": 10000,
+      "title": "الوكرة ضد السد",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 21,
-      "title": "europa conference league",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "hsv – bayern",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 22,
-      "title": "يوفنتوس ضد أومونيا",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "ريال بيتيس",
+      "volume": "100+",
+      "volume_numeric": 100,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 23,
-      "title": "sporting vs man utd",
+      "title": "nottingham forest vs chelsea f.c. standings",
       "volume": "10K+",
       "volume_numeric": 10000,
       "volume_source": "label",
@@ -196,20 +196,20 @@
     },
     {
       "rank": 24,
-      "title": "psg vs roma",
-      "volume": "10K+",
-      "volume_numeric": 10000,
+      "title": "caf champions league",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 25,
-      "title": "sabah fk vs fc barcelona standings",
-      "volume": "5K+",
-      "volume_numeric": 5000,
+      "title": "مولودية الجزائر",
+      "volume": "100+",
+      "volume_numeric": 100,
       "volume_source": "label",
       "volume_available": true
     }
   ],
-  "fetched_at": "2026-11-27T16:07:39.099995+00:00"
+  "fetched_at": "2026-11-28T15:02:43.583520+00:00"
 }
