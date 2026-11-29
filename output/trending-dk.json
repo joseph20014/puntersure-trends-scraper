@@ -4,31 +4,31 @@
   "category_trusted": true,
   "hours": "48",
   "url": "https://trends.google.com/trending?geo=DK&category=17&hours=48&sort=search-volume",
-  "top_trend": "mikkel kessler kamp",
-  "top_trend_volume": "10K+",
-  "top_trend_volume_numeric": 10000,
+  "top_trend": "mikkel kessler",
+  "top_trend_volume": "100K+",
+  "top_trend_volume_numeric": 100000,
   "volume_available_count": 25,
   "volume_status": "available",
   "all_trends": [
     {
       "rank": 1,
-      "title": "mikkel kessler kamp",
+      "title": "mikkel kessler",
+      "volume": "100K+",
+      "volume_numeric": 100000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 2,
+      "title": "caroline albertsen",
       "volume": "10K+",
       "volume_numeric": 10000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 2,
-      "title": "man utd - brentford",
-      "volume": "1K+",
-      "volume_numeric": 1000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
       "rank": 3,
-      "title": "yussuf poulsen",
+      "title": "fck - fc midtjylland",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
@@ -36,7 +36,7 @@
     },
     {
       "rank": 4,
-      "title": "helle thomsen",
+      "title": "kessler",
       "volume": "5K+",
       "volume_numeric": 5000,
       "volume_source": "label",
@@ -44,23 +44,23 @@
     },
     {
       "rank": 5,
-      "title": "hamburger sv - bayern",
-      "volume": "200+",
-      "volume_numeric": 200,
+      "title": "lyngby - viborg",
+      "volume": "1K+",
+      "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 6,
-      "title": "pierre emile højbjerg",
-      "volume": "500+",
-      "volume_numeric": 500,
+      "title": "randers fc - horsens",
+      "volume": "1K+",
+      "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 7,
-      "title": "sønderjyske fodbold mod brøndby if stillinger",
+      "title": "kessler vs joseph",
       "volume": "10K+",
       "volume_numeric": 10000,
       "volume_source": "label",
@@ -68,31 +68,31 @@
     },
     {
       "rank": 8,
-      "title": "skjern håndbold",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "deportivo - barcelona",
+      "volume": "500+",
+      "volume_numeric": 500,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 9,
-      "title": "marcus rashford",
-      "volume": "200+",
-      "volume_numeric": 200,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 10,
-      "title": "bronson reed",
+      "title": "mikkel damsgaard",
       "volume": "1K+",
       "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
+      "rank": 10,
+      "title": "liverpool",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
       "rank": 11,
-      "title": "christian nørgaard",
+      "title": "sunderland - tottenham",
       "volume": "500+",
       "volume_numeric": 500,
       "volume_source": "label",
@@ -100,79 +100,79 @@
     },
     {
       "rank": 12,
-      "title": "sg flensburg-handewitt",
-      "volume": "500+",
-      "volume_numeric": 500,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 13,
-      "title": "peter schmeichel",
+      "title": "hobro - fc fredericia",
       "volume": "200+",
       "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
+      "rank": 13,
+      "title": "sassuolo - napoli",
+      "volume": "500+",
+      "volume_numeric": 500,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
       "rank": 14,
-      "title": "ingvar jónsson",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "crystal palace - hull city",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 15,
-      "title": "conference league",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "alex ferguson",
+      "volume": "1K+",
+      "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 16,
-      "title": "nottingham forest - chelsea",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "robert skov",
+      "volume": "1K+",
+      "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 17,
-      "title": "fc nordsjælland - panathinaikos",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "xabi alonso",
+      "volume": "1K+",
+      "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 18,
-      "title": "erling haaland",
+      "title": "andreas maxsø",
+      "volume": "1K+",
+      "volume_numeric": 1000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 19,
+      "title": "real madrid - alaves",
+      "volume": "5K+",
+      "volume_numeric": 5000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 20,
+      "title": "mathias gidsel",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 19,
-      "title": "manchester city f.c.",
-      "volume": "1K+",
-      "volume_numeric": 1000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 20,
-      "title": "agf",
-      "volume": "1K+",
-      "volume_numeric": 1000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
       "rank": 21,
-      "title": "aalborg håndbold",
+      "title": "viaplay",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
@@ -180,36 +180,36 @@
     },
     {
       "rank": 22,
-      "title": "chelsea",
-      "volume": "200+",
-      "volume_numeric": 200,
+      "title": "sønderjyske fodbold mod brøndby if stillinger",
+      "volume": "10K+",
+      "volume_numeric": 10000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 23,
-      "title": "aab fodbold",
-      "volume": "200+",
-      "volume_numeric": 200,
+      "title": "man utd - brentford",
+      "volume": "5K+",
+      "volume_numeric": 5000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 24,
-      "title": "europa league",
-      "volume": "500+",
-      "volume_numeric": 500,
+      "title": "yussuf poulsen",
+      "volume": "2K+",
+      "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 25,
-      "title": "aab - esbjerg",
-      "volume": "1K+",
-      "volume_numeric": 1000,
+      "title": "nicolej krickau",
+      "volume": "100+",
+      "volume_numeric": 100,
       "volume_source": "label",
       "volume_available": true
     }
   ],
-  "fetched_at": "2026-11-28T15:01:51.520402+00:00"
+  "fetched_at": "2026-11-29T15:02:34.370588+00:00"
 }

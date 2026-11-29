@@ -4,7 +4,7 @@
   "category_trusted": true,
   "hours": "48",
   "url": "https://trends.google.com/trending?geo=EG&category=17&hours=48&sort=search-volume",
-  "top_trend": "الحزم ضد النصر",
+  "top_trend": "إيفرتون ضد ليفربول",
   "top_trend_volume": "20K+",
   "top_trend_volume_numeric": 20000,
   "volume_available_count": 25,
@@ -12,7 +12,7 @@
   "all_trends": [
     {
       "rank": 1,
-      "title": "الحزم ضد النصر",
+      "title": "إيفرتون ضد ليفربول",
       "volume": "20K+",
       "volume_numeric": 20000,
       "volume_source": "label",
@@ -20,63 +20,63 @@
     },
     {
       "rank": 2,
-      "title": "مان يونايتد ضد برينتفورد",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "الريال ضد ألافيس",
+      "volume": "100K+",
+      "volume_numeric": 100000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 3,
-      "title": "نوتينغهام فورست ضد تشيلسي",
-      "volume": "20K+",
-      "volume_numeric": 20000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 4,
-      "title": "al-hazem vs al-nassr",
-      "volume": "5K+",
-      "volume_numeric": 5000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 5,
-      "title": "man utd vs brentford",
-      "volume": "2K+",
-      "volume_numeric": 2000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 6,
-      "title": "دوري أبطال أفريقيا",
+      "title": "ديبورتيفو ضد برشلونة",
       "volume": "10K+",
       "volume_numeric": 10000,
       "volume_source": "label",
       "volume_available": true
     },
     {
+      "rank": 4,
+      "title": "everton vs liverpool",
+      "volume": "20K+",
+      "volume_numeric": 20000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 5,
+      "title": "سندرلاند ضد توتنهام",
+      "volume": "5K+",
+      "volume_numeric": 5000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 6,
+      "title": "real madrid vs alavés",
+      "volume": "50K+",
+      "volume_numeric": 50000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
       "rank": 7,
-      "title": "al-hazem f.c. vs al-nassr standings",
-      "volume": "1K+",
-      "volume_numeric": 1000,
+      "title": "deportivo vs barcelona",
+      "volume": "5K+",
+      "volume_numeric": 5000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 8,
-      "title": "hamburg vs bayern",
-      "volume": "1K+",
-      "volume_numeric": 1000,
+      "title": "sunderland vs spurs",
+      "volume": "2K+",
+      "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 9,
-      "title": "كولومبوس كرو ضد إنتر ميامي",
+      "title": "القنوات الناقلة لمباراة الأهلي اليوم",
       "volume": "5K+",
       "volume_numeric": 5000,
       "volume_source": "label",
@@ -84,71 +84,71 @@
     },
     {
       "rank": 10,
-      "title": "الاتفاق ضد الهلال",
-      "volume": "1K+",
-      "volume_numeric": 1000,
+      "title": "real madrid vs deportivo alavés standings",
+      "volume": "10K+",
+      "volume_numeric": 10000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 11,
-      "title": "ريال بتيس ضد رايو فاليكانو",
-      "volume": "1K+",
-      "volume_numeric": 1000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 12,
-      "title": "نادي بشكتاش",
+      "title": "بي اس جي ضد لوريان",
       "volume": "5K+",
       "volume_numeric": 5000,
       "volume_source": "label",
       "volume_available": true
     },
     {
+      "rank": 12,
+      "title": "برايتون ضد نيوكاسل يونايتد",
+      "volume": "1K+",
+      "volume_numeric": 1000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
       "rank": 13,
-      "title": "ليدز ضد كوفنتري سيتي",
+      "title": "فولهام ضد بورنموث",
+      "volume": "1K+",
+      "volume_numeric": 1000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 14,
+      "title": "كريستال بالاس ضد هال سيتي",
       "volume": "500+",
       "volume_numeric": 500,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 14,
-      "title": "كأس الاتحاد الأفريقي",
-      "volume": "2K+",
-      "volume_numeric": 2000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
       "rank": 15,
-      "title": "كارلوس تيفيز",
-      "volume": "1K+",
-      "volume_numeric": 1000,
+      "title": "معتمد جمال",
+      "volume": "100K+",
+      "volume_numeric": 100000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 16,
-      "title": "leeds vs coventry",
-      "volume": "200+",
-      "volume_numeric": 200,
+      "title": "fulham vs bournemouth",
+      "volume": "500+",
+      "volume_numeric": 500,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 17,
-      "title": "bronson reed",
-      "volume": "1K+",
-      "volume_numeric": 1000,
+      "title": "ساسولو ضد نابولي",
+      "volume": "500+",
+      "volume_numeric": 500,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 18,
-      "title": "al-ettifaq vs al-hilal",
+      "title": "palace vs hull",
       "volume": "200+",
       "volume_numeric": 200,
       "volume_source": "label",
@@ -156,31 +156,31 @@
     },
     {
       "rank": 19,
-      "title": "حمزة الجمل",
-      "volume": "200+",
-      "volume_numeric": 200,
+      "title": "مان يونايتد ضد برينتفورد",
+      "volume": "20K+",
+      "volume_numeric": 20000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 20,
-      "title": "الوكرة ضد السد",
-      "volume": "200+",
-      "volume_numeric": 200,
+      "title": "ترتيب الدوري الانجليزي",
+      "volume": "500+",
+      "volume_numeric": 500,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 21,
-      "title": "hsv – bayern",
-      "volume": "200+",
-      "volume_numeric": 200,
+      "title": "مولودية الجزائر",
+      "volume": "500+",
+      "volume_numeric": 500,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 22,
-      "title": "ريال بيتيس",
+      "title": "طلائع الجيش",
       "volume": "100+",
       "volume_numeric": 100,
       "volume_source": "label",
@@ -188,28 +188,28 @@
     },
     {
       "rank": 23,
-      "title": "nottingham forest vs chelsea f.c. standings",
-      "volume": "10K+",
-      "volume_numeric": 10000,
+      "title": "sassuolo vs napoli",
+      "volume": "100+",
+      "volume_numeric": 100,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 24,
-      "title": "caf champions league",
-      "volume": "200+",
-      "volume_numeric": 200,
+      "title": "man utd vs brentford",
+      "volume": "20K+",
+      "volume_numeric": 20000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 25,
-      "title": "مولودية الجزائر",
-      "volume": "100+",
-      "volume_numeric": 100,
+      "title": "نوتينغهام فورست ضد تشيلسي",
+      "volume": "20K+",
+      "volume_numeric": 20000,
       "volume_source": "label",
       "volume_available": true
     }
   ],
-  "fetched_at": "2026-11-28T15:02:43.583520+00:00"
+  "fetched_at": "2026-11-29T15:03:25.359674+00:00"
 }
