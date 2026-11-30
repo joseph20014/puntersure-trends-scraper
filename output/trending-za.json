@@ -4,111 +4,111 @@
   "category_trusted": true,
   "hours": "48",
   "url": "https://trends.google.com/trending?geo=ZA&category=17&hours=48&sort=search-volume",
-  "top_trend": "chippa vs kaizer chiefs",
-  "top_trend_volume": "200K+",
-  "top_trend_volume_numeric": 200000,
+  "top_trend": "deportivo vs barcelona",
+  "top_trend_volume": "50K+",
+  "top_trend_volume_numeric": 50000,
   "volume_available_count": 25,
   "volume_status": "available",
   "all_trends": [
     {
       "rank": 1,
-      "title": "chippa vs kaizer chiefs",
-      "volume": "200K+",
-      "volume_numeric": 200000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 2,
-      "title": "kruger united vs mamelodi sundowns",
-      "volume": "200K+",
-      "volume_numeric": 200000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 3,
-      "title": "everton vs liverpool",
-      "volume": "100K+",
-      "volume_numeric": 100000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 4,
-      "title": "man utd vs brentford",
-      "volume": "100K+",
-      "volume_numeric": 100000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 5,
-      "title": "orlando pirates",
+      "title": "deportivo vs barcelona",
       "volume": "50K+",
       "volume_numeric": 50000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 6,
-      "title": "real madrid vs alavés",
-      "volume": "100K+",
-      "volume_numeric": 100000,
+      "rank": 2,
+      "title": "arsenal f.c. vs man city standings",
+      "volume": "50K+",
+      "volume_numeric": 50000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 7,
-      "title": "amazulu vs milford",
+      "rank": 3,
+      "title": "springboks assistant coach mzwandile stick",
       "volume": "20K+",
       "volume_numeric": 20000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 8,
-      "title": "sunderland vs spurs",
-      "volume": "10K+",
-      "volume_numeric": 10000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 9,
-      "title": "deportivo vs barcelona",
-      "volume": "10K+",
-      "volume_numeric": 10000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 10,
-      "title": "real madrid vs deportivo alavés standings",
+      "rank": 4,
+      "title": "deportivo de la coruna vs fc barcelona standings",
       "volume": "20K+",
       "volume_numeric": 20000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 11,
-      "title": "bronson reed",
-      "volume": "20K+",
-      "volume_numeric": 20000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 12,
-      "title": "brighton vs newcastle",
+      "rank": 5,
+      "title": "mbekezeli mbokazi",
       "volume": "5K+",
       "volume_numeric": 5000,
       "volume_source": "label",
       "volume_available": true
     },
     {
+      "rank": 6,
+      "title": "lecce vs atalanta",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 7,
+      "title": "göztepe vs trabzonspor",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 8,
+      "title": "sekhukhune vs siwelele",
+      "volume": "20K+",
+      "volume_numeric": 20000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 9,
+      "title": "beşiktaş vs galatasaray",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 10,
+      "title": "antoine dupont",
+      "volume": "10K+",
+      "volume_numeric": 10000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 11,
+      "title": "kenya national football team",
+      "volume": "5K+",
+      "volume_numeric": 5000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 12,
+      "title": "royale union saint-gilloise vs k.a.a. gent standings",
+      "volume": "20K+",
+      "volume_numeric": 20000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
       "rank": 13,
-      "title": "marumo gallants vs richards bay",
+      "title": "karl dickson",
       "volume": "5K+",
       "volume_numeric": 5000,
       "volume_source": "label",
@@ -116,79 +116,79 @@
     },
     {
       "rank": 14,
-      "title": "springboks vs france",
-      "volume": "20K+",
-      "volume_numeric": 20000,
+      "title": "jordie barrett world rugby winner",
+      "volume": "2K+",
+      "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 15,
-      "title": "ipswich town vs aston villa",
-      "volume": "20K+",
-      "volume_numeric": 20000,
+      "title": "bangladesh national cricket team",
+      "volume": "2K+",
+      "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 16,
-      "title": "fulham vs bournemouth",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "jeremy ward",
+      "volume": "5K+",
+      "volume_numeric": 5000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 17,
-      "title": "scotland vs argentina",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "trabzonspor",
+      "volume": "1K+",
+      "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 18,
-      "title": "marco van staden",
-      "volume": "10K+",
-      "volume_numeric": 10000,
+      "title": "stormers",
+      "volume": "2K+",
+      "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 19,
-      "title": "psg vs lorient",
-      "volume": "10K+",
-      "volume_numeric": 10000,
+      "title": "nick mallett",
+      "volume": "2K+",
+      "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 20,
-      "title": "rassie erasmus six match ban",
-      "volume": "10K+",
-      "volume_numeric": 10000,
+      "title": "everton vs liverpool",
+      "volume": "50K+",
+      "volume_numeric": 50000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 21,
-      "title": "palace vs hull",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "springboks vs france",
+      "volume": "200K+",
+      "volume_numeric": 200000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 22,
-      "title": "arsenal vs man city",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "real madrid vs alavés",
+      "volume": "50K+",
+      "volume_numeric": 50000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 23,
-      "title": "jeremy ward",
+      "title": "rhulani mokwena",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
@@ -196,20 +196,20 @@
     },
     {
       "rank": 24,
-      "title": "dubai sevens",
-      "volume": "10K+",
-      "volume_numeric": 10000,
+      "title": "trabzonspor fc",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 25,
-      "title": "orlando pirates vs simba score",
+      "title": "richarlison",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     }
   ],
-  "fetched_at": "2026-11-29T15:02:08.841004+00:00"
+  "fetched_at": "2026-11-30T18:19:04.187231+00:00"
 }
