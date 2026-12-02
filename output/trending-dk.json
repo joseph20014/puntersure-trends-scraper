@@ -4,23 +4,23 @@
   "category_trusted": true,
   "hours": "48",
   "url": "https://trends.google.com/trending?geo=DK&category=17&hours=48&sort=search-volume",
-  "top_trend": "ob - fc nordsjælland",
-  "top_trend_volume": "2K+",
-  "top_trend_volume_numeric": 2000,
-  "volume_available_count": 25,
+  "top_trend": "bayern - hertha bsc",
+  "top_trend_volume": "1K+",
+  "top_trend_volume_numeric": 1000,
+  "volume_available_count": 22,
   "volume_status": "available",
   "all_trends": [
     {
       "rank": 1,
-      "title": "ob - fc nordsjælland",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "bayern - hertha bsc",
+      "volume": "1K+",
+      "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 2,
-      "title": "simon dahl",
+      "title": "lærke møller",
       "volume": "5K+",
       "volume_numeric": 5000,
       "volume_source": "label",
@@ -28,55 +28,55 @@
     },
     {
       "rank": 3,
-      "title": "mauro lustrinelli",
+      "title": "david nielsen",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 4,
+      "title": "træner",
       "volume": "5K+",
       "volume_numeric": 5000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "andreas christensen",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "volume": "5K+",
+      "volume_numeric": 5000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 5,
-      "title": "bent nyegaard",
+      "rank": 6,
+      "title": "nykøbing fc",
       "volume": "1K+",
       "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 6,
-      "title": "louise burgaard",
-      "volume": "2K+",
-      "volume_numeric": 2000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
       "rank": 7,
-      "title": "dennis ritter",
-      "volume": "500+",
-      "volume_numeric": 500,
+      "title": "odense boldklub mod fc nordsjælland stillinger",
+      "volume": "5K+",
+      "volume_numeric": 5000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 8,
-      "title": "max darj",
-      "volume": "100+",
-      "volume_numeric": 100,
+      "title": "analyst",
+      "volume": "1K+",
+      "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 9,
-      "title": "krise",
+      "title": "jason wilcox",
       "volume": "500+",
       "volume_numeric": 500,
       "volume_source": "label",
@@ -84,55 +84,55 @@
     },
     {
       "rank": 10,
-      "title": "f c københavn",
-      "volume": "10K+",
-      "volume_numeric": 10000,
+      "title": "brøndby kamp",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 11,
-      "title": "vandt mikkel kessler",
-      "volume": "10K+",
-      "volume_numeric": 10000,
+      "title": "sofie bardrum",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 12,
-      "title": "silkeborg if mod agf stillinger",
-      "volume": "5K+",
-      "volume_numeric": 5000,
+      "title": "cbb",
+      "volume": "500+",
+      "volume_numeric": 500,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 13,
-      "title": "deportivo - barcelona",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "boksning",
+      "volume": "500+",
+      "volume_numeric": 500,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 14,
-      "title": "arsenal - man city",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "bent nyegaard",
+      "volume": "1K+",
+      "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 15,
-      "title": "real madrid - alaves",
-      "volume": "5K+",
-      "volume_numeric": 5000,
+      "title": "dennis ritter",
+      "volume": "500+",
+      "volume_numeric": 500,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 16,
-      "title": "peter schmeichel",
+      "title": "f c københavn",
       "volume": "500+",
       "volume_numeric": 500,
       "volume_source": "label",
@@ -140,76 +140,52 @@
     },
     {
       "rank": 17,
-      "title": "everton - liverpool",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "mikkel redder",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 18,
-      "title": "mikkel damsgaard",
-      "volume": "1K+",
-      "volume_numeric": 1000,
+      "title": "peter schmeichel",
+      "volume": "500+",
+      "volume_numeric": 500,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 19,
-      "title": "færge",
-      "volume": "1K+",
-      "volume_numeric": 1000,
+      "title": "besiktas - galatasaray",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 20,
-      "title": "randers fc - horsens",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "harm vanhoucke",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 21,
-      "title": "lyngby - viborg",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "frederik emmery",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 22,
-      "title": "mathias gidsel",
-      "volume": "2K+",
-      "volume_numeric": 2000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 23,
-      "title": "protest",
-      "volume": "1K+",
-      "volume_numeric": 1000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 24,
-      "title": "alex ferguson",
-      "volume": "1K+",
-      "volume_numeric": 1000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 25,
-      "title": "xabi alonso",
-      "volume": "1K+",
-      "volume_numeric": 1000,
+      "title": "max darj",
+      "volume": "100+",
+      "volume_numeric": 100,
       "volume_source": "label",
       "volume_available": true
     }
   ],
-  "fetched_at": "2026-11-30T18:19:30.496152+00:00"
+  "fetched_at": "2026-12-02T01:08:37.741722+00:00"
 }
