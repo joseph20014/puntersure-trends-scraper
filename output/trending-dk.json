@@ -4,31 +4,31 @@
   "category_trusted": true,
   "hours": "48",
   "url": "https://trends.google.com/trending?geo=DK&category=17&hours=48&sort=search-volume",
-  "top_trend": "bayern - hertha bsc",
-  "top_trend_volume": "1K+",
-  "top_trend_volume_numeric": 1000,
-  "volume_available_count": 22,
+  "top_trend": "david nielsen",
+  "top_trend_volume": "10K+",
+  "top_trend_volume_numeric": 10000,
+  "volume_available_count": 25,
   "volume_status": "available",
   "all_trends": [
     {
       "rank": 1,
-      "title": "bayern - hertha bsc",
-      "volume": "1K+",
-      "volume_numeric": 1000,
+      "title": "david nielsen",
+      "volume": "10K+",
+      "volume_numeric": 10000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 2,
-      "title": "lærke møller",
-      "volume": "5K+",
-      "volume_numeric": 5000,
+      "title": "newcastle - man utd",
+      "volume": "2K+",
+      "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 3,
-      "title": "david nielsen",
+      "title": "barcelona - atlético madrid",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
@@ -36,7 +36,7 @@
     },
     {
       "rank": 4,
-      "title": "træner",
+      "title": "premier league",
       "volume": "5K+",
       "volume_numeric": 5000,
       "volume_source": "label",
@@ -44,23 +44,23 @@
     },
     {
       "rank": 5,
-      "title": "andreas christensen",
-      "volume": "5K+",
-      "volume_numeric": 5000,
+      "title": "stadion",
+      "volume": "500+",
+      "volume_numeric": 500,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 6,
-      "title": "nykøbing fc",
-      "volume": "1K+",
-      "volume_numeric": 1000,
+      "title": "fck - fc midtjylland",
+      "volume": "10K+",
+      "volume_numeric": 10000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 7,
-      "title": "odense boldklub mod fc nordsjælland stillinger",
+      "title": "brabrand - agf",
       "volume": "5K+",
       "volume_numeric": 5000,
       "volume_source": "label",
@@ -68,39 +68,39 @@
     },
     {
       "rank": 8,
-      "title": "analyst",
+      "title": "real sociedad - real madrid",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 9,
+      "title": "liverpool - sunderland",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 10,
+      "title": "brentford - arsenal",
       "volume": "1K+",
       "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 9,
-      "title": "jason wilcox",
-      "volume": "500+",
-      "volume_numeric": 500,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 10,
-      "title": "brøndby kamp",
-      "volume": "200+",
-      "volume_numeric": 200,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
       "rank": 11,
-      "title": "sofie bardrum",
-      "volume": "200+",
-      "volume_numeric": 200,
+      "title": "aalborg håndbold",
+      "volume": "2K+",
+      "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 12,
-      "title": "cbb",
+      "title": "arsenal",
       "volume": "500+",
       "volume_numeric": 500,
       "volume_source": "label",
@@ -108,15 +108,15 @@
     },
     {
       "rank": 13,
-      "title": "boksning",
-      "volume": "500+",
-      "volume_numeric": 500,
+      "title": "man city - leeds",
+      "volume": "1K+",
+      "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 14,
-      "title": "bent nyegaard",
+      "title": "fck kamp i dag",
       "volume": "1K+",
       "volume_numeric": 1000,
       "volume_source": "label",
@@ -124,7 +124,7 @@
     },
     {
       "rank": 15,
-      "title": "dennis ritter",
+      "title": "mikkel hansen",
       "volume": "500+",
       "volume_numeric": 500,
       "volume_source": "label",
@@ -132,15 +132,15 @@
     },
     {
       "rank": 16,
-      "title": "f c københavn",
-      "volume": "500+",
-      "volume_numeric": 500,
+      "title": "bayern - hertha bsc",
+      "volume": "1K+",
+      "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 17,
-      "title": "mikkel redder",
+      "title": "premier league kampe",
       "volume": "200+",
       "volume_numeric": 200,
       "volume_source": "label",
@@ -148,7 +148,7 @@
     },
     {
       "rank": 18,
-      "title": "peter schmeichel",
+      "title": "la liga",
       "volume": "500+",
       "volume_numeric": 500,
       "volume_source": "label",
@@ -156,15 +156,15 @@
     },
     {
       "rank": 19,
-      "title": "besiktas - galatasaray",
-      "volume": "200+",
-      "volume_numeric": 200,
+      "title": "rasmus højlund",
+      "volume": "1K+",
+      "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 20,
-      "title": "harm vanhoucke",
+      "title": "livescore",
       "volume": "200+",
       "volume_numeric": 200,
       "volume_source": "label",
@@ -172,7 +172,7 @@
     },
     {
       "rank": 21,
-      "title": "frederik emmery",
+      "title": "nico williams",
       "volume": "200+",
       "volume_numeric": 200,
       "volume_source": "label",
@@ -180,12 +180,36 @@
     },
     {
       "rank": 22,
-      "title": "max darj",
+      "title": "clara rybak-andersen",
+      "volume": "200+",
+      "volume_numeric": 200,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 23,
+      "title": "nykøbing fc",
+      "volume": "1K+",
+      "volume_numeric": 1000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 24,
+      "title": "frederik vesti",
+      "volume": "200+",
+      "volume_numeric": 200,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 25,
+      "title": "aston villa - everton",
       "volume": "100+",
       "volume_numeric": 100,
       "volume_source": "label",
       "volume_available": true
     }
   ],
-  "fetched_at": "2026-12-02T01:08:37.741722+00:00"
+  "fetched_at": "2026-12-03T06:11:47.022669+00:00"
 }

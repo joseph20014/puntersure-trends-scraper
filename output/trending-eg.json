@@ -4,95 +4,95 @@
   "category_trusted": true,
   "hours": "48",
   "url": "https://trends.google.com/trending?geo=EG&category=17&hours=48&sort=search-volume",
-  "top_trend": "البايرن ضد هرتا برلين",
-  "top_trend_volume": "10K+",
-  "top_trend_volume_numeric": 10000,
+  "top_trend": "برشلونة ضد أتلتيكو مدريد",
+  "top_trend_volume": "100K+",
+  "top_trend_volume_numeric": 100000,
   "volume_available_count": 25,
   "volume_status": "available",
   "all_trends": [
     {
       "rank": 1,
-      "title": "البايرن ضد هرتا برلين",
-      "volume": "10K+",
-      "volume_numeric": 10000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 2,
-      "title": "منتخب مصر تحت 17 سنة لكرة القدم ضد كولومبيا تحت 17",
-      "volume": "1750K+",
-      "volume_numeric": 1750000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 3,
-      "title": "bayern vs hertha",
-      "volume": "5K+",
-      "volume_numeric": 5000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 4,
-      "title": "ترتيبات نادى جوزتيبى – طرابزون سبور",
+      "title": "برشلونة ضد أتلتيكو مدريد",
       "volume": "100K+",
       "volume_numeric": 100000,
       "volume_source": "label",
       "volume_available": true
     },
     {
+      "rank": 2,
+      "title": "ريال سوسيداد ضد الريال",
+      "volume": "50K+",
+      "volume_numeric": 50000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 3,
+      "title": "barcelona vs atlético",
+      "volume": "20K+",
+      "volume_numeric": 20000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 4,
+      "title": "real sociedad vs real madrid",
+      "volume": "20K+",
+      "volume_numeric": 20000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
       "rank": 5,
-      "title": "بيراميدز ومودرن سبورت",
-      "volume": "5K+",
-      "volume_numeric": 5000,
+      "title": "ليفربول ضد سندرلاند",
+      "volume": "20K+",
+      "volume_numeric": 20000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 6,
-      "title": "كأس الملك",
-      "volume": "200+",
-      "volume_numeric": 200,
+      "title": "رئيس",
+      "volume": "20K+",
+      "volume_numeric": 20000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 7,
-      "title": "الإنتر ضد جنوى",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "مان سيتي ضد ليدز",
+      "volume": "10K+",
+      "volume_numeric": 10000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 8,
-      "title": "كأس العالم دور ال16",
-      "volume": "162K+",
-      "volume_numeric": 162000,
+      "title": "نيوكاسل يونايتد ضد مان يونايتد",
+      "volume": "10K+",
+      "volume_numeric": 10000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 9,
-      "title": "göztepe vs trabzonspor standings",
-      "volume": "5K+",
-      "volume_numeric": 5000,
+      "title": "liverpool vs sunderland",
+      "volume": "10K+",
+      "volume_numeric": 10000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 10,
-      "title": "inter vs genoa",
-      "volume": "1K+",
-      "volume_numeric": 1000,
+      "title": "برينتفورد ضد آرسنال",
+      "volume": "10K+",
+      "volume_numeric": 10000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 11,
-      "title": "غلطة سراي",
+      "title": "newcastle vs man utd",
       "volume": "5K+",
       "volume_numeric": 5000,
       "volume_source": "label",
@@ -100,23 +100,23 @@
     },
     {
       "rank": 12,
-      "title": "كوفنتري سيتي ضد إيبسويتش تاون",
-      "volume": "1K+",
-      "volume_numeric": 1000,
+      "title": "fc barcelona vs atlético madrid standings",
+      "volume": "10K+",
+      "volume_numeric": 10000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 13,
-      "title": "مارسيل كولر",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "real sociedad vs real madrid standings",
+      "volume": "5K+",
+      "volume_numeric": 5000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 14,
-      "title": "فينتشينزو مونتيلا",
+      "title": "آينتراخت ضد دورتموند",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
@@ -124,92 +124,92 @@
     },
     {
       "rank": 15,
-      "title": "göztepe vs trabzonspor",
-      "volume": "10K+",
-      "volume_numeric": 10000,
+      "title": "brentford f.c. vs arsenal f.c. standings",
+      "volume": "5K+",
+      "volume_numeric": 5000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 16,
-      "title": "coventry vs ipswich town",
-      "volume": "500+",
-      "volume_numeric": 500,
+      "title": "man city vs leeds united f.c. standings",
+      "volume": "5K+",
+      "volume_numeric": 5000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 17,
-      "title": "نادي أوروبا ضد رايو فاليكانو",
-      "volume": "200+",
-      "volume_numeric": 200,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 18,
-      "title": "تركي آل الشيخ",
-      "volume": "10K+",
-      "volume_numeric": 10000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 19,
-      "title": "extremadura vs betis",
-      "volume": "200+",
-      "volume_numeric": 200,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 20,
-      "title": "كامبريدج يونايتد ضد ليستر سيتي",
-      "volume": "200+",
-      "volume_numeric": 200,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 21,
-      "title": "كريستيانو رونالدو جونيور",
-      "volume": "500+",
-      "volume_numeric": 500,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 22,
-      "title": "cagliari vs milan",
-      "volume": "2K+",
-      "volume_numeric": 2000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 23,
-      "title": "süper lig",
-      "volume": "2K+",
-      "volume_numeric": 2000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 24,
-      "title": "هيثم حسن",
+      "title": "newcastle united f.c. vs manchester united f.c. standings",
       "volume": "1K+",
       "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 25,
-      "title": "محمود الخطيب",
+      "rank": 18,
+      "title": "محمد فضل",
+      "volume": "500+",
+      "volume_numeric": 500,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 19,
+      "title": "كومو ضد كريمونيسي",
+      "volume": "1K+",
+      "volume_numeric": 1000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 20,
+      "title": "chelsea f.c. vs crystal palace f.c. standings",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 21,
+      "title": "aston villa vs everton f.c. standings",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 22,
+      "title": "منتخب مصر تحت 17 سنة لكرة القدم ضد كولومبيا تحت 17",
+      "volume": "1720K+",
+      "volume_numeric": 1720000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 23,
+      "title": "البايرن ضد هرتا برلين",
+      "volume": "10K+",
+      "volume_numeric": 10000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 24,
+      "title": "premier league standings",
       "volume": "200+",
       "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
+    },
+    {
+      "rank": 25,
+      "title": "تشيلسي ضد كريستال بالاس",
+      "volume": "5K+",
+      "volume_numeric": 5000,
+      "volume_source": "label",
+      "volume_available": true
     }
   ],
-  "fetched_at": "2026-12-02T01:09:29.595295+00:00"
+  "fetched_at": "2026-12-03T06:12:38.797765+00:00"
 }
