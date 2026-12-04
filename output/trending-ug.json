@@ -4,14 +4,46 @@
   "category_trusted": true,
   "hours": "48",
   "url": "https://trends.google.com/trending?geo=UG&category=17&hours=48&sort=search-volume",
-  "top_trend": "brentford vs arsenal",
-  "top_trend_volume": "100K+",
-  "top_trend_volume_numeric": 100000,
+  "top_trend": "spurs vs fulham",
+  "top_trend_volume": "20K+",
+  "top_trend_volume_numeric": 20000,
   "volume_available_count": 25,
   "volume_status": "available",
   "all_trends": [
     {
       "rank": 1,
+      "title": "spurs vs fulham",
+      "volume": "20K+",
+      "volume_numeric": 20000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 2,
+      "title": "juventus vs sassuolo",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 3,
+      "title": "william saliba",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 4,
+      "title": "al-hilal vs diriyah",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 5,
       "title": "brentford vs arsenal",
       "volume": "100K+",
       "volume_numeric": 100000,
@@ -19,7 +51,7 @@
       "volume_available": true
     },
     {
-      "rank": 2,
+      "rank": 6,
       "title": "newcastle vs man utd",
       "volume": "50K+",
       "volume_numeric": 50000,
@@ -27,7 +59,15 @@
       "volume_available": true
     },
     {
-      "rank": 3,
+      "rank": 7,
+      "title": "nico paz",
+      "volume": "1K+",
+      "volume_numeric": 1000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 8,
       "title": "man city vs leeds",
       "volume": "50K+",
       "volume_numeric": 50000,
@@ -35,15 +75,23 @@
       "volume_available": true
     },
     {
-      "rank": 4,
+      "rank": 9,
       "title": "liverpool vs sunderland",
-      "volume": "50K+",
-      "volume_numeric": 50000,
+      "volume": "20K+",
+      "volume_numeric": 20000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 5,
+      "rank": 10,
+      "title": "al-khaleej vs al-ittihad",
+      "volume": "200+",
+      "volume_numeric": 200,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 11,
       "title": "chelsea vs palace",
       "volume": "50K+",
       "volume_numeric": 50000,
@@ -51,7 +99,7 @@
       "volume_available": true
     },
     {
-      "rank": 6,
+      "rank": 12,
       "title": "real sociedad vs real madrid",
       "volume": "20K+",
       "volume_numeric": 20000,
@@ -59,15 +107,23 @@
       "volume_available": true
     },
     {
-      "rank": 7,
+      "rank": 13,
       "title": "barcelona vs atlético",
-      "volume": "10K+",
-      "volume_numeric": 10000,
+      "volume": "20K+",
+      "volume_numeric": 20000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 8,
+      "rank": 14,
+      "title": "yan diomandé",
+      "volume": "100+",
+      "volume_numeric": 100,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 15,
       "title": "aston villa vs everton",
       "volume": "10K+",
       "volume_numeric": 10000,
@@ -75,7 +131,23 @@
       "volume_available": true
     },
     {
-      "rank": 9,
+      "rank": 16,
+      "title": "newcastle united f.c. vs manchester united f.c. standings",
+      "volume": "10K+",
+      "volume_numeric": 10000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 17,
+      "title": "atlético paso vs sevilla",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 18,
       "title": "bournemouth vs brighton",
       "volume": "10K+",
       "volume_numeric": 10000,
@@ -83,7 +155,15 @@
       "volume_available": true
     },
     {
-      "rank": 10,
+      "rank": 19,
+      "title": "hull vs nottm forest",
+      "volume": "10K+",
+      "volume_numeric": 10000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 20,
       "title": "eintracht frankfurt vs dortmund",
       "volume": "5K+",
       "volume_numeric": 5000,
@@ -91,15 +171,15 @@
       "volume_available": true
     },
     {
-      "rank": 11,
-      "title": "hull vs nottm forest",
-      "volume": "5K+",
-      "volume_numeric": 5000,
+      "rank": 21,
+      "title": "tottenham",
+      "volume": "2K+",
+      "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 12,
+      "rank": 22,
       "title": "como vs cremonese",
       "volume": "5K+",
       "volume_numeric": 5000,
@@ -107,109 +187,29 @@
       "volume_available": true
     },
     {
-      "rank": 13,
-      "title": "man u vs newcastle",
-      "volume": "2K+",
-      "volume_numeric": 2000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 14,
-      "title": "leverkusen vs rb leipzig",
-      "volume": "5K+",
-      "volume_numeric": 5000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 15,
-      "title": "fc barcelona vs atlético madrid standings",
-      "volume": "2K+",
-      "volume_numeric": 2000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 16,
-      "title": "real sociedad vs real madrid standings",
-      "volume": "2K+",
-      "volume_numeric": 2000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 17,
-      "title": "table premier league 2026",
-      "volume": "20261K+",
-      "volume_numeric": 20261000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 18,
-      "title": "premier league table",
+      "rank": 23,
+      "title": "liverpool f.c. vs sunderland a.f.c. standings",
       "volume": "10K+",
       "volume_numeric": 10000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 19,
-      "title": "table premier league",
+      "rank": 24,
+      "title": "lamine yamal",
       "volume": "1K+",
       "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 20,
-      "title": "pl table",
-      "volume": "20K+",
-      "volume_numeric": 20000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 21,
-      "title": "bayern vs hertha",
-      "volume": "20K+",
-      "volume_numeric": 20000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 22,
-      "title": "livescore",
-      "volume": "10K+",
-      "volume_numeric": 10000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 23,
-      "title": "spurs",
-      "volume": "500+",
-      "volume_numeric": 500,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 24,
-      "title": "france u-17 vs uganda u-17",
-      "volume": "1710K+",
-      "volume_numeric": 1710000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
       "rank": 25,
-      "title": "man u fc",
-      "volume": "200+",
-      "volume_numeric": 200,
+      "title": "arsenal transfer news",
+      "volume": "1K+",
+      "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     }
   ],
-  "fetched_at": "2026-12-03T06:10:55.336898+00:00"
+  "fetched_at": "2026-12-04T14:19:40.957162+00:00"
 }
