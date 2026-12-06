@@ -4,31 +4,31 @@
   "category_trusted": true,
   "hours": "48",
   "url": "https://trends.google.com/trending?geo=AR&category=17&hours=48&sort=search-volume",
-  "top_trend": "chelsea - liverpool",
-  "top_trend_volume": "20K+",
-  "top_trend_volume_numeric": 20000,
+  "top_trend": "barcelona - celta de vigo",
+  "top_trend_volume": "50K+",
+  "top_trend_volume_numeric": 50000,
   "volume_available_count": 25,
   "volume_status": "available",
   "all_trends": [
     {
       "rank": 1,
-      "title": "chelsea - liverpool",
-      "volume": "20K+",
-      "volume_numeric": 20000,
+      "title": "barcelona - celta de vigo",
+      "volume": "50K+",
+      "volume_numeric": 50000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 2,
-      "title": "manchester united - coventry city",
-      "volume": "5K+",
-      "volume_numeric": 5000,
+      "title": "athletic - real madrid",
+      "volume": "10K+",
+      "volume_numeric": 10000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 3,
-      "title": "monza - como",
+      "title": "max verstappen",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
@@ -36,15 +36,15 @@
     },
     {
       "rank": 4,
-      "title": "aston villa - crystal palace",
-      "volume": "1K+",
-      "volume_numeric": 1000,
+      "title": "actc",
+      "volume": "10K+",
+      "volume_numeric": 10000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 5,
-      "title": "premier league",
+      "title": "lazio - atalanta",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
@@ -52,31 +52,31 @@
     },
     {
       "rank": 6,
-      "title": "mavericks - spurs",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "newcastle - sunderland afc",
+      "volume": "1K+",
+      "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 7,
-      "title": "leeds - ipswich",
-      "volume": "500+",
-      "volume_numeric": 500,
+      "title": "gp de abu dabi 2026",
+      "volume": "202610K+",
+      "volume_numeric": 202610000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 8,
-      "title": "leverkusen - mönchengladbach",
-      "volume": "500+",
-      "volume_numeric": 500,
+      "title": "everton - fulham",
+      "volume": "1K+",
+      "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 9,
-      "title": "boca lg",
+      "title": "schalke 04 - dortmund",
       "volume": "1K+",
       "volume_numeric": 1000,
       "volume_source": "label",
@@ -84,39 +84,39 @@
     },
     {
       "rank": 10,
-      "title": "qualy f1",
-      "volume": "11K+",
-      "volume_numeric": 11000,
+      "title": "grilla de partida f1",
+      "volume": "15K+",
+      "volume_numeric": 15000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 11,
-      "title": "alexis mac allister",
+      "title": "haas f1 team",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 12,
+      "title": "osasuna - elche c. f.",
       "volume": "1K+",
       "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 12,
-      "title": "racing de santander - deportivo",
+      "rank": 13,
+      "title": "kelly piquet",
       "volume": "200+",
       "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 13,
-      "title": "rb leipzig - mainz 05",
-      "volume": "05200+",
-      "volume_numeric": 5200,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
       "rank": 14,
-      "title": "como fc",
+      "title": "piastri",
       "volume": "200+",
       "volume_numeric": 200,
       "volume_source": "label",
@@ -124,23 +124,23 @@
     },
     {
       "rank": 15,
-      "title": "gran premio de abu dabi",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "brentford - manchester city",
+      "volume": "50K+",
+      "volume_numeric": 50000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 16,
-      "title": "como vs",
-      "volume": "500+",
-      "volume_numeric": 500,
+      "title": "il volo",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 17,
-      "title": "actc",
+      "title": "antonelli",
       "volume": "200+",
       "volume_numeric": 200,
       "volume_source": "label",
@@ -148,7 +148,7 @@
     },
     {
       "rank": 18,
-      "title": "nacional - benfica",
+      "title": "gianpiero lambiase",
       "volume": "200+",
       "volume_numeric": 200,
       "volume_source": "label",
@@ -156,7 +156,7 @@
     },
     {
       "rank": 19,
-      "title": "toulouse - psg",
+      "title": "manchester united - coventry city",
       "volume": "20K+",
       "volume_numeric": 20000,
       "volume_source": "label",
@@ -164,52 +164,52 @@
     },
     {
       "rank": 20,
-      "title": "abu dhabi",
-      "volume": "200+",
-      "volume_numeric": 200,
+      "title": "posiciones de genoa contra torino fc",
+      "volume": "1K+",
+      "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 21,
-      "title": "torneo de reserva",
-      "volume": "2K+",
-      "volume_numeric": 2000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 22,
-      "title": "agostina hein",
+      "title": "driver of the day",
       "volume": "200+",
       "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
+      "rank": 22,
+      "title": "chelsea - liverpool",
+      "volume": "20K+",
+      "volume_numeric": 20000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
       "rank": 23,
-      "title": "bayern - paderborn",
-      "volume": "10K+",
-      "volume_numeric": 10000,
+      "title": "selección de fútbol sub-17 de argentina",
+      "volume": "500+",
+      "volume_numeric": 500,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 24,
-      "title": "posiciones de al-nassr contra al qadisiya",
-      "volume": "10K+",
-      "volume_numeric": 10000,
+      "title": "frosinone - inter",
+      "volume": "20K+",
+      "volume_numeric": 20000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 25,
-      "title": "bolonia - roma",
-      "volume": "5K+",
-      "volume_numeric": 5000,
+      "title": "los pumas seven",
+      "volume": "500+",
+      "volume_numeric": 500,
       "volume_source": "label",
       "volume_available": true
     }
   ],
-  "fetched_at": "2026-12-05T15:13:58.937916+00:00"
+  "fetched_at": "2026-12-06T15:14:42.271809+00:00"
 }
