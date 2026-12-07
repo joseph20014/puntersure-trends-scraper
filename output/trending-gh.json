@@ -4,7 +4,7 @@
   "category_trusted": true,
   "hours": "48",
   "url": "https://trends.google.com/trending?geo=GH&category=17&hours=48&sort=search-volume",
-  "top_trend": "athletic vs real madrid",
+  "top_trend": "danish fa michael essien ruling",
   "top_trend_volume": "5K+",
   "top_trend_volume_numeric": 5000,
   "volume_available_count": 25,
@@ -12,7 +12,7 @@
   "all_trends": [
     {
       "rank": 1,
-      "title": "athletic vs real madrid",
+      "title": "danish fa michael essien ruling",
       "volume": "5K+",
       "volume_numeric": 5000,
       "volume_source": "label",
@@ -20,23 +20,23 @@
     },
     {
       "rank": 2,
-      "title": "barcelona vs celta",
-      "volume": "20K+",
-      "volume_numeric": 20000,
+      "title": "atlético vs betis",
+      "volume": "10K+",
+      "volume_numeric": 10000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 3,
-      "title": "chelsea vs liverpool",
-      "volume": "50K+",
-      "volume_numeric": 50000,
+      "title": "athletic bilbao vs real madrid standings",
+      "volume": "10K+",
+      "volume_numeric": 10000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 4,
-      "title": "lightning strike",
+      "title": "atlético madrid vs real betis standings",
       "volume": "5K+",
       "volume_numeric": 5000,
       "volume_source": "label",
@@ -44,7 +44,7 @@
     },
     {
       "rank": 5,
-      "title": "man utd vs coventry",
+      "title": "tottenham vs arsenal f.c. standings",
       "volume": "20K+",
       "volume_numeric": 20000,
       "volume_source": "label",
@@ -52,15 +52,15 @@
     },
     {
       "rank": 6,
-      "title": "brentford vs man city",
-      "volume": "20K+",
-      "volume_numeric": 20000,
+      "title": "kotoko vs hearts",
+      "volume": "10K+",
+      "volume_numeric": 10000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 7,
-      "title": "newcastle vs sunderland",
+      "title": "asante kotoko vs accra hearts of oak s.c. standings",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
@@ -68,15 +68,15 @@
     },
     {
       "rank": 8,
-      "title": "everton vs fulham",
-      "volume": "1K+",
-      "volume_numeric": 1000,
+      "title": "athletic vs real madrid",
+      "volume": "20K+",
+      "volume_numeric": 20000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 9,
-      "title": "aston villa vs palace",
+      "title": "manchester united f.c.",
       "volume": "5K+",
       "volume_numeric": 5000,
       "volume_source": "label",
@@ -84,55 +84,55 @@
     },
     {
       "rank": 10,
-      "title": "schalke vs dortmund",
-      "volume": "500+",
-      "volume_numeric": 500,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 11,
-      "title": "manchester city f.c.",
-      "volume": "500+",
-      "volume_numeric": 500,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 12,
-      "title": "osasuna vs elche",
-      "volume": "500+",
-      "volume_numeric": 500,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 13,
-      "title": "lazio vs atalanta",
+      "title": "al qadsiah vs al-shamal",
       "volume": "200+",
       "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
+      "rank": 11,
+      "title": "venezia vs sassuolo",
+      "volume": "100+",
+      "volume_numeric": 100,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 12,
+      "title": "barcelona vs celta",
+      "volume": "20K+",
+      "volume_numeric": 20000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 13,
+      "title": "brentford vs man city",
+      "volume": "20K+",
+      "volume_numeric": 20000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
       "rank": 14,
-      "title": "genoa vs torino",
-      "volume": "500+",
-      "volume_numeric": 500,
+      "title": "al wasl vs al-ittihad",
+      "volume": "100+",
+      "volume_numeric": 100,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 15,
-      "title": "ghana women's national football team",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "fc barcelona vs rc celta de vigo standings",
+      "volume": "10K+",
+      "volume_numeric": 10000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 16,
-      "title": "villarreal vs real sociedad",
+      "title": "newcastle vs sunderland",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
@@ -140,39 +140,39 @@
     },
     {
       "rank": 17,
-      "title": "burnley vs preston",
-      "volume": "200+",
-      "volume_numeric": 200,
+      "title": "everton vs fulham",
+      "volume": "2K+",
+      "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 18,
-      "title": "nottm forest vs brighton",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "chelsea f.c.",
+      "volume": "500+",
+      "volume_numeric": 500,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 19,
-      "title": "chantelle boye-hlorkah",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "milan vs parma",
+      "volume": "1K+",
+      "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 20,
-      "title": "toulouse vs psg",
-      "volume": "5K+",
-      "volume_numeric": 5000,
+      "title": "2027 fifa women's world cup",
+      "volume": "100+",
+      "volume_numeric": 100,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 21,
-      "title": "leeds vs ipswich town",
+      "title": "manchester city f.c.",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
@@ -180,7 +180,7 @@
     },
     {
       "rank": 22,
-      "title": "frosinone vs inter",
+      "title": "papua new guinea women's national football team vs ghana women's national football team standings",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
@@ -188,28 +188,28 @@
     },
     {
       "rank": 23,
-      "title": "bayern vs paderborn",
-      "volume": "5K+",
-      "volume_numeric": 5000,
+      "title": "juventus vs udinese",
+      "volume": "1K+",
+      "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 24,
-      "title": "al-nassr vs al qadsiah",
-      "volume": "5K+",
-      "volume_numeric": 5000,
+      "title": "getafe vs valencia",
+      "volume": "1K+",
+      "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 25,
-      "title": "alavés vs espanyol",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "newcastle united f.c. vs sunderland a.f.c. standings",
+      "volume": "1K+",
+      "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     }
   ],
-  "fetched_at": "2026-12-06T15:13:50.843465+00:00"
+  "fetched_at": "2026-12-07T18:30:00.161388+00:00"
 }
