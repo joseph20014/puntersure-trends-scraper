@@ -4,55 +4,55 @@
   "category_trusted": true,
   "hours": "48",
   "url": "https://trends.google.com/trending?geo=DK&category=17&hours=48&sort=search-volume",
-  "top_trend": "viborg - sønderjyske",
-  "top_trend_volume": "1K+",
-  "top_trend_volume_numeric": 1000,
-  "volume_available_count": 25,
+  "top_trend": "andreas maxsø",
+  "top_trend_volume": "2K+",
+  "top_trend_volume_numeric": 2000,
+  "volume_available_count": 24,
   "volume_status": "available",
   "all_trends": [
     {
       "rank": 1,
-      "title": "viborg - sønderjyske",
-      "volume": "1K+",
-      "volume_numeric": 1000,
+      "title": "andreas maxsø",
+      "volume": "2K+",
+      "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 2,
       "title": "badminton",
-      "volume": "500+",
-      "volume_numeric": 500,
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 3,
       "title": "nick kyrgios",
-      "volume": "500+",
-      "volume_numeric": 500,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 4,
-      "title": "håndbold i dag",
       "volume": "1K+",
       "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
+      "rank": 4,
+      "title": "håndbold",
+      "volume": "5K+",
+      "volume_numeric": 5000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
       "rank": 5,
-      "title": "kathrine heindahl",
-      "volume": "500+",
-      "volume_numeric": 500,
+      "title": "liverpool f.c.",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 6,
-      "title": "ac horsens",
+      "title": "viborg f.f. mod sønderjyske fodbold stillinger",
       "volume": "5K+",
       "volume_numeric": 5000,
       "volume_source": "label",
@@ -60,15 +60,15 @@
     },
     {
       "rank": 7,
-      "title": "kasper schmeichel",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "nets",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 8,
-      "title": "kim vilfort",
+      "title": "ac horsens mod fck stillinger",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
@@ -76,25 +76,25 @@
     },
     {
       "rank": 9,
-      "title": "brøndby - ob",
-      "volume": "10K+",
-      "volume_numeric": 10000,
+      "title": "per frimann",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 10,
-      "title": "fc midtjylland - silkeborg",
-      "volume": "5K+",
-      "volume_numeric": 5000,
+      "title": "danmark grækenland håndbold",
+      "volume": "2K+",
+      "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 11,
-      "title": "sandra toft",
-      "volume": "5K+",
-      "volume_numeric": 5000,
+      "title": "frehiwot gesese",
+      "volume": "100+",
+      "volume_numeric": 100,
       "volume_source": "label",
       "volume_available": true
     },
@@ -108,30 +108,46 @@
     },
     {
       "rank": 13,
-      "title": "tottenham - arsenal",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "kevin de bruyne",
+      "volume": "100+",
+      "volume_numeric": 100,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 14,
-      "title": "athletic bilbao - real madrid",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "victor froholdt",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 15,
-      "title": "barcelona - celta vigo",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "håndbold em",
+      "volume": "500+",
+      "volume_numeric": 500,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 16,
+      "title": "kathrine heindahl",
+      "volume": "500+",
+      "volume_numeric": 500,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 17,
+      "title": "danila so delgado",
+      "volume": "100+",
+      "volume_numeric": 100,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 18,
       "title": "max ejdum",
       "volume": "200+",
       "volume_numeric": 200,
@@ -139,24 +155,8 @@
       "volume_available": true
     },
     {
-      "rank": 17,
-      "title": "niklas landin jacobsen",
-      "volume": "1K+",
-      "volume_numeric": 1000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 18,
-      "title": "michael carrick",
-      "volume": "1K+",
-      "volume_numeric": 1000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
       "rank": 19,
-      "title": "stadion",
+      "title": "weather tomorrow",
       "volume": "500+",
       "volume_numeric": 500,
       "volume_source": "label",
@@ -164,52 +164,44 @@
     },
     {
       "rank": 20,
-      "title": "thomas frank",
-      "volume": "1K+",
-      "volume_numeric": 1000,
+      "title": "red",
+      "volume": "100+",
+      "volume_numeric": 100,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 21,
-      "title": "brentford - man city",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "sofie bardrum",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 22,
-      "title": "fc nordsjælland - lyngby",
-      "volume": "1K+",
-      "volume_numeric": 1000,
+      "title": "rasmus højlund",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 23,
-      "title": "fc nordsjælland mod lyngby boldklub stillinger",
-      "volume": "500+",
-      "volume_numeric": 500,
+      "title": "vff",
+      "volume": "100+",
+      "volume_numeric": 100,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 24,
-      "title": "valencia marathon 2026",
-      "volume": "20261K+",
-      "volume_numeric": 20261000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 25,
-      "title": "athletic vs real madrid",
-      "volume": "1K+",
-      "volume_numeric": 1000,
+      "title": "tottenham arsenal",
+      "volume": "100+",
+      "volume_numeric": 100,
       "volume_source": "label",
       "volume_available": true
     }
   ],
-  "fetched_at": "2026-12-07T18:29:34.749227+00:00"
+  "fetched_at": "2026-12-08T17:41:31.298759+00:00"
 }
