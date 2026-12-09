@@ -4,31 +4,31 @@
   "category_trusted": true,
   "hours": "48",
   "url": "https://trends.google.com/trending?geo=DK&category=17&hours=48&sort=search-volume",
-  "top_trend": "andreas maxsø",
-  "top_trend_volume": "2K+",
-  "top_trend_volume_numeric": 2000,
-  "volume_available_count": 24,
+  "top_trend": "christian eriksen",
+  "top_trend_volume": "5K+",
+  "top_trend_volume_numeric": 5000,
+  "volume_available_count": 25,
   "volume_status": "available",
   "all_trends": [
     {
       "rank": 1,
-      "title": "andreas maxsø",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "christian eriksen",
+      "volume": "5K+",
+      "volume_numeric": 5000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 2,
-      "title": "badminton",
-      "volume": "200+",
-      "volume_numeric": 200,
+      "title": "arsenal - real madrid",
+      "volume": "5K+",
+      "volume_numeric": 5000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 3,
-      "title": "nick kyrgios",
+      "title": "liverpool - porto",
       "volume": "1K+",
       "volume_numeric": 1000,
       "volume_source": "label",
@@ -36,15 +36,15 @@
     },
     {
       "rank": 4,
-      "title": "håndbold",
-      "volume": "5K+",
-      "volume_numeric": 5000,
+      "title": "lars knudsen",
+      "volume": "500+",
+      "volume_numeric": 500,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 5,
-      "title": "liverpool f.c.",
+      "title": "melsungen håndbold",
       "volume": "200+",
       "volume_numeric": 200,
       "volume_source": "label",
@@ -52,15 +52,15 @@
     },
     {
       "rank": 6,
-      "title": "viborg f.f. mod sønderjyske fodbold stillinger",
-      "volume": "5K+",
-      "volume_numeric": 5000,
+      "title": "rasmus bertelsen",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 7,
-      "title": "nets",
+      "title": "mt melsungen",
       "volume": "200+",
       "volume_numeric": 200,
       "volume_source": "label",
@@ -68,7 +68,7 @@
     },
     {
       "rank": 8,
-      "title": "ac horsens mod fck stillinger",
+      "title": "håndbold em",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
@@ -76,55 +76,55 @@
     },
     {
       "rank": 9,
-      "title": "per frimann",
-      "volume": "200+",
-      "volume_numeric": 200,
+      "title": "michael laudrup",
+      "volume": "100+",
+      "volume_numeric": 100,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 10,
-      "title": "danmark grækenland håndbold",
+      "title": "mads hermansen",
+      "volume": "500+",
+      "volume_numeric": 500,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 11,
+      "title": "lærke møller",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 11,
-      "title": "frehiwot gesese",
-      "volume": "100+",
-      "volume_numeric": 100,
+      "rank": 12,
+      "title": "elmer møller",
+      "volume": "500+",
+      "volume_numeric": 500,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 12,
-      "title": "atlético madrid - betis",
+      "rank": 13,
+      "title": "sander sagosen",
       "volume": "1K+",
       "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 13,
-      "title": "kevin de bruyne",
-      "volume": "100+",
-      "volume_numeric": 100,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
       "rank": 14,
-      "title": "victor froholdt",
-      "volume": "200+",
-      "volume_numeric": 200,
+      "title": "håndbold",
+      "volume": "10K+",
+      "volume_numeric": 10000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 15,
-      "title": "håndbold em",
+      "title": "kat",
       "volume": "500+",
       "volume_numeric": 500,
       "volume_source": "label",
@@ -132,76 +132,84 @@
     },
     {
       "rank": 16,
-      "title": "kathrine heindahl",
-      "volume": "500+",
-      "volume_numeric": 500,
+      "title": "odense boldklub",
+      "volume": "2K+",
+      "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 17,
-      "title": "danila so delgado",
-      "volume": "100+",
-      "volume_numeric": 100,
+      "title": "maximiliano araújo",
+      "volume": "1K+",
+      "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 18,
-      "title": "max ejdum",
-      "volume": "200+",
-      "volume_numeric": 200,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 19,
-      "title": "weather tomorrow",
+      "title": "holger rune",
       "volume": "500+",
       "volume_numeric": 500,
       "volume_source": "label",
       "volume_available": true
     },
     {
+      "rank": 19,
+      "title": "barcelona - man city",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
       "rank": 20,
-      "title": "red",
-      "volume": "100+",
-      "volume_numeric": 100,
+      "title": "barcelona",
+      "volume": "1K+",
+      "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 21,
-      "title": "sofie bardrum",
-      "volume": "200+",
-      "volume_numeric": 200,
+      "title": "andreas maxsø",
+      "volume": "2K+",
+      "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 22,
-      "title": "rasmus højlund",
-      "volume": "200+",
-      "volume_numeric": 200,
+      "title": "barcelona vs man city",
+      "volume": "1K+",
+      "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 23,
-      "title": "vff",
-      "volume": "100+",
-      "volume_numeric": 100,
+      "title": "viborg f.f. mod sønderjyske fodbold stillinger",
+      "volume": "2K+",
+      "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 24,
-      "title": "tottenham arsenal",
-      "volume": "100+",
-      "volume_numeric": 100,
+      "title": "champions league kampe",
+      "volume": "500+",
+      "volume_numeric": 500,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 25,
+      "title": "napoli - club brugge",
+      "volume": "1K+",
+      "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     }
   ],
-  "fetched_at": "2026-12-08T17:41:31.298759+00:00"
+  "fetched_at": "2026-12-09T19:57:32.392200+00:00"
 }
