@@ -4,7 +4,7 @@
   "category_trusted": true,
   "hours": "48",
   "url": "https://trends.google.com/trending?geo=ZA&category=17&hours=48&sort=search-volume",
-  "top_trend": "arsenal vs real madrid",
+  "top_trend": "arsenal f.c. vs real madrid standings",
   "top_trend_volume": "100K+",
   "top_trend_volume_numeric": 100000,
   "volume_available_count": 25,
@@ -12,7 +12,7 @@
   "all_trends": [
     {
       "rank": 1,
-      "title": "arsenal vs real madrid",
+      "title": "arsenal f.c. vs real madrid standings",
       "volume": "100K+",
       "volume_numeric": 100000,
       "volume_source": "label",
@@ -20,31 +20,31 @@
     },
     {
       "rank": 2,
-      "title": "man utd vs rb leipzig",
-      "volume": "100K+",
-      "volume_numeric": 100000,
+      "title": "milan vs sunderland",
+      "volume": "5K+",
+      "volume_numeric": 5000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 3,
-      "title": "betis vs como",
-      "volume": "20K+",
-      "volume_numeric": 20000,
+      "title": "brighton vs monaco",
+      "volume": "5K+",
+      "volume_numeric": 5000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 4,
-      "title": "liverpool vs porto",
-      "volume": "20K+",
-      "volume_numeric": 20000,
+      "title": "europa league",
+      "volume": "10K+",
+      "volume_numeric": 10000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 5,
-      "title": "fc barcelona vs man city standings",
+      "title": "liverpool f.c. vs fc porto standings",
       "volume": "50K+",
       "volume_numeric": 50000,
       "volume_source": "label",
@@ -52,95 +52,95 @@
     },
     {
       "rank": 6,
-      "title": "amazulu vs milford",
-      "volume": "20K+",
-      "volume_numeric": 20000,
+      "title": "bournemouth vs viktoria plzeň",
+      "volume": "2K+",
+      "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 7,
-      "title": "bayern vs slavia praha",
-      "volume": "20K+",
-      "volume_numeric": 20000,
+      "title": "ex-chiefs player leaves mls",
+      "volume": "10K+",
+      "volume_numeric": 10000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 8,
-      "title": "aston villa vs psg",
-      "volume": "20K+",
-      "volume_numeric": 20000,
+      "title": "real sociedad vs torreense",
+      "volume": "2K+",
+      "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 9,
-      "title": "psv vs atlético",
-      "volume": "2K+",
-      "volume_numeric": 2000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 10,
-      "title": "australia vs new zealand",
-      "volume": "20K+",
-      "volume_numeric": 20000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 11,
-      "title": "springbok coach disciplinary ban",
-      "volume": "10K+",
-      "volume_numeric": 10000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 12,
-      "title": "south africa vs india",
-      "volume": "10K+",
-      "volume_numeric": 10000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 13,
-      "title": "dortmund vs inter",
-      "volume": "2K+",
-      "volume_numeric": 2000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 14,
-      "title": "webber reveals kaizer chiefs links",
+      "title": "hapoel be'er sheva f.c. vs juventus fc standings",
       "volume": "5K+",
       "volume_numeric": 5000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 15,
-      "title": "brandon petersen",
-      "volume": "10K+",
-      "volume_numeric": 10000,
+      "rank": 10,
+      "title": "ghazl el mahalla vs al ahly",
+      "volume": "5K+",
+      "volume_numeric": 5000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 16,
-      "title": "slovan bratislava vs shakhtar donetsk",
+      "rank": 11,
+      "title": "leverkusen vs beşiktaş",
+      "volume": "1K+",
+      "volume_numeric": 1000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 12,
+      "title": "union saint gilloise",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
+      "rank": 13,
+      "title": "uefa europa league",
+      "volume": "1K+",
+      "volume_numeric": 1000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 14,
+      "title": "bangladesh vs south africa",
+      "volume": "20K+",
+      "volume_numeric": 20000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 15,
+      "title": "europa conference league",
+      "volume": "1K+",
+      "volume_numeric": 1000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 16,
+      "title": "benfica vs ofi",
+      "volume": "500+",
+      "volume_numeric": 500,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
       "rank": 17,
-      "title": "zamalek vs al masry",
+      "title": "fernando da cruz coaching chiefs",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
@@ -148,7 +148,7 @@
     },
     {
       "rank": 18,
-      "title": "palmeiras vs toluca",
+      "title": "europa league games",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
@@ -156,31 +156,31 @@
     },
     {
       "rank": 19,
-      "title": "palmeiras",
-      "volume": "1K+",
-      "volume_numeric": 1000,
+      "title": "lyon fc",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 20,
-      "title": "real betis vs como 1907 stats",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "mc alger",
+      "volume": "500+",
+      "volume_numeric": 500,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 21,
-      "title": "ma'a nonu",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "ajax fc",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 22,
-      "title": "southampton vs burnley",
+      "title": "royale union saint-gilloise",
       "volume": "200+",
       "volume_numeric": 200,
       "volume_source": "label",
@@ -188,15 +188,15 @@
     },
     {
       "rank": 23,
-      "title": "siwelele vs durban city",
-      "volume": "20K+",
-      "volume_numeric": 20000,
+      "title": "trabzonspor vs fk jablonec standings",
+      "volume": "1K+",
+      "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 24,
-      "title": "palermo vs cremonese",
+      "title": "leicester city vs sheffield wednesday",
       "volume": "200+",
       "volume_numeric": 200,
       "volume_source": "label",
@@ -204,12 +204,12 @@
     },
     {
       "rank": 25,
-      "title": "lask vs fenerbahçe",
-      "volume": "500+",
-      "volume_numeric": 500,
+      "title": "australia vs new zealand",
+      "volume": "20K+",
+      "volume_numeric": 20000,
       "volume_source": "label",
       "volume_available": true
     }
   ],
-  "fetched_at": "2026-12-09T19:57:06.276206+00:00"
+  "fetched_at": "2026-12-10T21:58:28.834409+00:00"
 }
