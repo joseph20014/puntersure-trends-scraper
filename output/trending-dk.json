@@ -4,7 +4,7 @@
   "category_trusted": true,
   "hours": "48",
   "url": "https://trends.google.com/trending?geo=DK&category=17&hours=48&sort=search-volume",
-  "top_trend": "agf - twente",
+  "top_trend": "fury vs joshua",
   "top_trend_volume": "2K+",
   "top_trend_volume_numeric": 2000,
   "volume_available_count": 25,
@@ -12,7 +12,7 @@
   "all_trends": [
     {
       "rank": 1,
-      "title": "agf - twente",
+      "title": "fury vs joshua",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
@@ -20,7 +20,7 @@
     },
     {
       "rank": 2,
-      "title": "nora mørk",
+      "title": "politi",
       "volume": "5K+",
       "volume_numeric": 5000,
       "volume_source": "label",
@@ -28,31 +28,31 @@
     },
     {
       "rank": 3,
-      "title": "lincoln - fc midtjylland",
-      "volume": "5K+",
-      "volume_numeric": 5000,
+      "title": "manchester city f.c.",
+      "volume": "2K+",
+      "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 4,
-      "title": "hajduk split - fc nordsjælland",
-      "volume": "1K+",
-      "volume_numeric": 1000,
+      "title": "nora mørk",
+      "volume": "10K+",
+      "volume_numeric": 10000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 5,
-      "title": "agf",
-      "volume": "1K+",
-      "volume_numeric": 1000,
+      "title": "badminton",
+      "volume": "2K+",
+      "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 6,
-      "title": "danmark rumænien",
+      "title": "agf - twente",
       "volume": "5K+",
       "volume_numeric": 5000,
       "volume_source": "label",
@@ -60,39 +60,39 @@
     },
     {
       "rank": 7,
-      "title": "europa league",
-      "volume": "500+",
-      "volume_numeric": 500,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 8,
-      "title": "europa conference league",
-      "volume": "500+",
-      "volume_numeric": 500,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 9,
-      "title": "fck mod fc lugano",
-      "volume": "1K+",
-      "volume_numeric": 1000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 10,
-      "title": "milan - sunderland",
+      "title": "luke littler",
       "volume": "200+",
       "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
+      "rank": 8,
+      "title": "michael laudrup",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 9,
+      "title": "conference league",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 10,
+      "title": "lincoln - fc midtjylland",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
       "rank": 11,
-      "title": "victor froholdt",
+      "title": "agf",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
@@ -100,46 +100,54 @@
     },
     {
       "rank": 12,
-      "title": "christian eriksen",
-      "volume": "5K+",
-      "volume_numeric": 5000,
+      "title": "danmark rumænien",
+      "volume": "2K+",
+      "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 13,
-      "title": "håndbold em 2026",
-      "volume": "2026500+",
-      "volume_numeric": 2026500,
+      "title": "tv 2 sport",
+      "volume": "2K+",
+      "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 14,
-      "title": "jagiellonia białystok - crystal palace",
+      "title": "elmer møller",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 15,
+      "title": "anders antonsen",
       "volume": "500+",
       "volume_numeric": 500,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 15,
-      "title": "august holmgren",
+      "rank": 16,
+      "title": "victor froholdt",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 17,
+      "title": "hajduk split - fc nordsjælland",
       "volume": "1K+",
       "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 16,
-      "title": "jagiellonia białystok mod crystal palace stillinger",
-      "volume": "200+",
-      "volume_numeric": 200,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 17,
+      "rank": 18,
       "title": "jacob neestrup",
       "volume": "2K+",
       "volume_numeric": 2000,
@@ -147,40 +155,32 @@
       "volume_available": true
     },
     {
-      "rank": 18,
-      "title": "manchester united fc",
+      "rank": 19,
+      "title": "europa league",
       "volume": "500+",
       "volume_numeric": 500,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 19,
-      "title": "arsenal real madrid",
-      "volume": "5K+",
-      "volume_numeric": 5000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 20,
-      "title": "elmer møller",
-      "volume": "500+",
-      "volume_numeric": 500,
+      "title": "peter kjær",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 21,
       "title": "holger rune",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "volume": "1K+",
+      "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 22,
-      "title": "mie højlund",
+      "title": "målmand",
       "volume": "200+",
       "volume_numeric": 200,
       "volume_source": "label",
@@ -188,28 +188,28 @@
     },
     {
       "rank": 23,
-      "title": "twente",
-      "volume": "100+",
-      "volume_numeric": 100,
+      "title": "håndbold em 2026",
+      "volume": "2026500+",
+      "volume_numeric": 2026500,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 24,
-      "title": "real madrid",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "liverpool f.c.",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 25,
-      "title": "lars knudsen",
+      "title": "f.c. københavn",
       "volume": "1K+",
       "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     }
   ],
-  "fetched_at": "2026-12-10T21:58:54.305431+00:00"
+  "fetched_at": "2026-12-11T22:51:55.946953+00:00"
 }
