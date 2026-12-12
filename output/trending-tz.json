@@ -4,143 +4,143 @@
   "category_trusted": true,
   "hours": "48",
   "url": "https://trends.google.com/trending?geo=TZ&category=17&hours=48&sort=search-volume",
-  "top_trend": "yanga vs singida",
-  "top_trend_volume": "5K+",
-  "top_trend_volume_numeric": 5000,
+  "top_trend": "man city vs chelsea",
+  "top_trend_volume": "20K+",
+  "top_trend_volume_numeric": 20000,
   "volume_available_count": 25,
   "volume_status": "available",
   "all_trends": [
     {
       "rank": 1,
-      "title": "yanga vs singida",
-      "volume": "5K+",
-      "volume_numeric": 5000,
+      "title": "man city vs chelsea",
+      "volume": "20K+",
+      "volume_numeric": 20000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 2,
-      "title": "elche vs sevilla",
-      "volume": "500+",
-      "volume_numeric": 500,
+      "title": "málaga vs barcelona",
+      "volume": "10K+",
+      "volume_numeric": 10000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 3,
-      "title": "afcon 2027 opening ceremonies",
-      "volume": "1K+",
-      "volume_numeric": 1000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 4,
-      "title": "tyson fury vs anthony joshua",
-      "volume": "200+",
-      "volume_numeric": 200,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 5,
-      "title": "everton vs arsenal",
-      "volume": "500+",
-      "volume_numeric": 500,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 6,
-      "title": "antonio nusa",
-      "volume": "1K+",
-      "volume_numeric": 1000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 7,
-      "title": "lionel messi",
+      "title": "málaga cf vs fc barcelona standings",
       "volume": "5K+",
       "volume_numeric": 5000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 8,
-      "title": "manchester city f.c.",
-      "volume": "1K+",
-      "volume_numeric": 1000,
+      "rank": 4,
+      "title": "liverpool vs leeds",
+      "volume": "10K+",
+      "volume_numeric": 10000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 9,
-      "title": "al kholood vs al-hilal",
-      "volume": "1K+",
-      "volume_numeric": 1000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 10,
-      "title": "al-ittihad vs al-ahli",
-      "volume": "500+",
-      "volume_numeric": 500,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 11,
-      "title": "ac milan vs sunderland a.f.c. standings",
+      "rank": 5,
+      "title": "palmeiras vs mamelodi sundowns",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 12,
-      "title": "brighton vs monaco",
-      "volume": "1K+",
-      "volume_numeric": 1000,
+      "rank": 6,
+      "title": "psg vs paris fc",
+      "volume": "2K+",
+      "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 13,
-      "title": "al kholood vs al hilal sfc standings",
-      "volume": "200+",
-      "volume_numeric": 200,
+      "rank": 7,
+      "title": "al-nassr vs al shabab fc standings",
+      "volume": "2K+",
+      "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 14,
-      "title": "al qadsiah vs al fateh",
+      "rank": 8,
+      "title": "ipswich town vs newcastle",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 9,
+      "title": "como vs bologna",
       "volume": "500+",
       "volume_numeric": 500,
       "volume_source": "label",
       "volume_available": true
     },
     {
+      "rank": 10,
+      "title": "betis vs racing santander",
+      "volume": "200+",
+      "volume_numeric": 200,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 11,
+      "title": "efootball",
+      "volume": "10K+",
+      "volume_numeric": 10000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 12,
+      "title": "simba vs tra united",
+      "volume": "10K+",
+      "volume_numeric": 10000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 13,
+      "title": "al-nassr vs al-shabab",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 14,
+      "title": "fulham vs brentford",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
       "rank": 15,
-      "title": "bournemouth vs viktoria plzeň",
-      "volume": "1K+",
-      "volume_numeric": 1000,
+      "title": "yanga vs singida",
+      "volume": "10K+",
+      "volume_numeric": 10000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 16,
-      "title": "jagiellonia białystok vs palace",
-      "volume": "1K+",
-      "volume_numeric": 1000,
+      "title": "afcon 2027",
+      "volume": "20275K+",
+      "volume_numeric": 20275000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 17,
-      "title": "ghazl el mahalla vs al ahly",
+      "title": "dortmund vs augsburg",
       "volume": "1K+",
       "volume_numeric": 1000,
       "volume_source": "label",
@@ -148,23 +148,23 @@
     },
     {
       "rank": 18,
-      "title": "simba sc crdb cup opponents",
-      "volume": "500+",
-      "volume_numeric": 500,
+      "title": "tanzania football federation",
+      "volume": "1K+",
+      "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 19,
-      "title": "marseille vs celta",
-      "volume": "500+",
-      "volume_numeric": 500,
+      "title": "anthony joshua",
+      "volume": "2K+",
+      "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 20,
-      "title": "sportpesa",
+      "title": "villarreal vs rayo",
       "volume": "500+",
       "volume_numeric": 500,
       "volume_source": "label",
@@ -172,7 +172,7 @@
     },
     {
       "rank": 21,
-      "title": "donald trump",
+      "title": "levante vs alavés",
       "volume": "500+",
       "volume_numeric": 500,
       "volume_source": "label",
@@ -180,7 +180,7 @@
     },
     {
       "rank": 22,
-      "title": "h. beer-sheva vs juventus",
+      "title": "club africain vs js omrane",
       "volume": "500+",
       "volume_numeric": 500,
       "volume_source": "label",
@@ -188,7 +188,7 @@
     },
     {
       "rank": 23,
-      "title": "mc alger vs es sétif",
+      "title": "eyüpspor vs galatasaray",
       "volume": "200+",
       "volume_numeric": 200,
       "volume_source": "label",
@@ -196,20 +196,20 @@
     },
     {
       "rank": 24,
-      "title": "sports",
-      "volume": "100+",
-      "volume_numeric": 100,
+      "title": "zamalek",
+      "volume": "500+",
+      "volume_numeric": 500,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 25,
-      "title": "real sociedad vs torreense",
-      "volume": "200+",
-      "volume_numeric": 200,
+      "title": "antonio nusa",
+      "volume": "1K+",
+      "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     }
   ],
-  "fetched_at": "2026-12-11T22:50:38.454754+00:00"
+  "fetched_at": "2026-12-12T21:31:40.603637+00:00"
 }
