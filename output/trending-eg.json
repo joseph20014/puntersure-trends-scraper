@@ -4,31 +4,31 @@
   "category_trusted": true,
   "hours": "48",
   "url": "https://trends.google.com/trending?geo=EG&category=17&hours=48&sort=search-volume",
-  "top_trend": "مالقا ضد برشلونة",
-  "top_trend_volume": "50K+",
-  "top_trend_volume_numeric": 50000,
+  "top_trend": "الريال ضد أوساسونا",
+  "top_trend_volume": "20K+",
+  "top_trend_volume_numeric": 20000,
   "volume_available_count": 25,
   "volume_status": "available",
   "all_trends": [
     {
       "rank": 1,
-      "title": "مالقا ضد برشلونة",
-      "volume": "50K+",
-      "volume_numeric": 50000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 2,
-      "title": "málaga vs barcelona",
+      "title": "الريال ضد أوساسونا",
       "volume": "20K+",
       "volume_numeric": 20000,
       "volume_source": "label",
       "volume_available": true
     },
     {
+      "rank": 2,
+      "title": "فنربخشة ضد طرابزون سبور",
+      "volume": "50K+",
+      "volume_numeric": 50000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
       "rank": 3,
-      "title": "مان سيتي ضد تشيلسي",
+      "title": "real madrid vs osasuna",
       "volume": "20K+",
       "volume_numeric": 20000,
       "volume_source": "label",
@@ -36,31 +36,31 @@
     },
     {
       "rank": 4,
-      "title": "man city vs chelsea",
-      "volume": "20K+",
-      "volume_numeric": 20000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 5,
-      "title": "ليفربول ضد ليدز",
-      "volume": "20K+",
-      "volume_numeric": 20000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 6,
-      "title": "málaga cf vs fc barcelona standings",
+      "title": "كريستال بالاس ضد مان يونايتد",
       "volume": "10K+",
       "volume_numeric": 10000,
       "volume_source": "label",
       "volume_available": true
     },
     {
+      "rank": 5,
+      "title": "palace vs man utd",
+      "volume": "5K+",
+      "volume_numeric": 5000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 6,
+      "title": "آرسنال ضد بورنموث",
+      "volume": "20K+",
+      "volume_numeric": 20000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
       "rank": 7,
-      "title": "النصر ضد الشباب",
+      "title": "fenerbahçe vs trabzonspor",
       "volume": "20K+",
       "volume_numeric": 20000,
       "volume_source": "label",
@@ -68,7 +68,7 @@
     },
     {
       "rank": 8,
-      "title": "جائزة الكرة الذهبية",
+      "title": "arsenal vs bournemouth",
       "volume": "10K+",
       "volume_numeric": 10000,
       "volume_source": "label",
@@ -76,23 +76,23 @@
     },
     {
       "rank": 9,
-      "title": "بي اس جي ضد باريس",
-      "volume": "10K+",
-      "volume_numeric": 10000,
+      "title": "fenerbahçe vs trabzonspor standings",
+      "volume": "2K+",
+      "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 10,
-      "title": "liverpool vs leeds",
-      "volume": "10K+",
-      "volume_numeric": 10000,
+      "title": "أتلتيكو مدريد ضد فالنسيا",
+      "volume": "5K+",
+      "volume_numeric": 5000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 11,
-      "title": "صن داونز",
+      "title": "هوفنهايم ضد البايرن",
       "volume": "5K+",
       "volume_numeric": 5000,
       "volume_source": "label",
@@ -100,39 +100,39 @@
     },
     {
       "rank": 12,
-      "title": "psg vs paris fc",
-      "volume": "5K+",
-      "volume_numeric": 5000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 13,
-      "title": "محمود الخطيب",
+      "title": "نابولي ضد ميلان",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 14,
-      "title": "نيس ضد لنس",
+      "rank": 13,
+      "title": "hoffenheim vs bayern munich standings",
       "volume": "1K+",
       "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
+      "rank": 14,
+      "title": "مالقا ضد برشلونة",
+      "volume": "50K+",
+      "volume_numeric": 50000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
       "rank": 15,
-      "title": "al-nassr vs al shabab fc standings",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "napoli vs milan",
+      "volume": "500+",
+      "volume_numeric": 500,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 16,
-      "title": "palmeiras vs mamelodi sundowns",
+      "title": "ريال سوسيداد ضد خيتافي",
       "volume": "1K+",
       "volume_numeric": 1000,
       "volume_source": "label",
@@ -140,63 +140,63 @@
     },
     {
       "rank": 17,
-      "title": "كومو ضد بولونيا",
-      "volume": "500+",
-      "volume_numeric": 500,
+      "title": "مان سيتي ضد تشيلسي",
+      "volume": "20K+",
+      "volume_numeric": 20000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 18,
-      "title": "لويس دياز",
-      "volume": "1K+",
-      "volume_numeric": 1000,
+      "title": "usa vs jamaica",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 19,
-      "title": "al-nassr vs al-shabab",
+      "title": "málaga vs barcelona",
+      "volume": "20K+",
+      "volume_numeric": 20000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 20,
+      "title": "كوفنتري سيتي ضد أستون فيلا",
       "volume": "5K+",
       "volume_numeric": 5000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 20,
-      "title": "nice vs lens",
-      "volume": "200+",
-      "volume_numeric": 200,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
       "rank": 21,
-      "title": "como vs bologna",
-      "volume": "100+",
-      "volume_numeric": 100,
+      "title": "arsenal f.c. vs afc bournemouth standings",
+      "volume": "5K+",
+      "volume_numeric": 5000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 22,
-      "title": "alavés vs real madrid",
-      "volume": "200+",
-      "volume_numeric": 200,
+      "title": "علاء صادق",
+      "volume": "1K+",
+      "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 23,
-      "title": "betis vs racing santander",
-      "volume": "100+",
-      "volume_numeric": 100,
+      "title": "ليفربول ضد ليدز",
+      "volume": "20K+",
+      "volume_numeric": 20000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 24,
-      "title": "إيبسويتش تاون ضد نيوكاسل يونايتد",
+      "title": "coventry vs aston villa",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
@@ -204,12 +204,12 @@
     },
     {
       "rank": 25,
-      "title": "أيوب سبور ضد غلطة سراي",
-      "volume": "5K+",
-      "volume_numeric": 5000,
+      "title": "man city vs chelsea",
+      "volume": "20K+",
+      "volume_numeric": 20000,
       "volume_source": "label",
       "volume_available": true
     }
   ],
-  "fetched_at": "2026-12-12T21:33:49.587046+00:00"
+  "fetched_at": "2026-12-13T20:55:48.197200+00:00"
 }
