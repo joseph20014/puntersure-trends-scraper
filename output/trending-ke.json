@@ -4,23 +4,23 @@
   "category_trusted": true,
   "hours": "48",
   "url": "https://trends.google.com/trending?geo=KE&category=17&hours=48&sort=search-volume",
-  "top_trend": "palace vs man utd",
-  "top_trend_volume": "100K+",
-  "top_trend_volume_numeric": 100000,
+  "top_trend": "hull vs spurs",
+  "top_trend_volume": "20K+",
+  "top_trend_volume_numeric": 20000,
   "volume_available_count": 25,
   "volume_status": "available",
   "all_trends": [
     {
       "rank": 1,
-      "title": "palace vs man utd",
-      "volume": "100K+",
-      "volume_numeric": 100000,
+      "title": "hull vs spurs",
+      "volume": "20K+",
+      "volume_numeric": 20000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 2,
-      "title": "arsenal vs bournemouth",
+      "title": "palace vs man utd",
       "volume": "200K+",
       "volume_numeric": 200000,
       "volume_source": "label",
@@ -28,22 +28,38 @@
     },
     {
       "rank": 3,
-      "title": "real madrid vs osasuna",
-      "volume": "10K+",
-      "volume_numeric": 10000,
+      "title": "juventus vs monza",
+      "volume": "2K+",
+      "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 4,
-      "title": "man city vs chelsea f.c. standings",
-      "volume": "100K+",
-      "volume_numeric": 100000,
+      "title": "atalanta vs genoa",
+      "volume": "2K+",
+      "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 5,
+      "title": "efl cup",
+      "volume": "500+",
+      "volume_numeric": 500,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 6,
+      "title": "arsenal f.c. vs afc bournemouth standings",
+      "volume": "50K+",
+      "volume_numeric": 50000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 7,
       "title": "coventry vs aston villa",
       "volume": "20K+",
       "volume_numeric": 20000,
@@ -51,7 +67,31 @@
       "volume_available": true
     },
     {
-      "rank": 6,
+      "rank": 8,
+      "title": "real madrid vs osasuna standings",
+      "volume": "10K+",
+      "volume_numeric": 10000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 9,
+      "title": "benfica",
+      "volume": "500+",
+      "volume_numeric": 500,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 10,
+      "title": "espanyol vs celta",
+      "volume": "1K+",
+      "volume_numeric": 1000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 11,
       "title": "brighton vs everton",
       "volume": "10K+",
       "volume_numeric": 10000,
@@ -59,7 +99,23 @@
       "volume_available": true
     },
     {
-      "rank": 7,
+      "rank": 12,
+      "title": "benfica vs braga",
+      "volume": "500+",
+      "volume_numeric": 500,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 13,
+      "title": "hull city",
+      "volume": "500+",
+      "volume_numeric": 500,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 14,
       "title": "sunderland vs nottm forest",
       "volume": "10K+",
       "volume_numeric": 10000,
@@ -67,7 +123,7 @@
       "volume_available": true
     },
     {
-      "rank": 8,
+      "rank": 15,
       "title": "hoffenheim vs bayern munich standings",
       "volume": "5K+",
       "volume_numeric": 5000,
@@ -75,64 +131,8 @@
       "volume_available": true
     },
     {
-      "rank": 9,
-      "title": "hoffenheim vs bayern",
-      "volume": "5K+",
-      "volume_numeric": 5000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 10,
-      "title": "napoli vs milan",
-      "volume": "2K+",
-      "volume_numeric": 2000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 11,
-      "title": "real sociedad vs getafe",
-      "volume": "1K+",
-      "volume_numeric": 1000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 12,
-      "title": "liverpool vs leeds",
-      "volume": "50K+",
-      "volume_numeric": 50000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 13,
-      "title": "porto vs estrela amadora",
-      "volume": "200+",
-      "volume_numeric": 200,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 14,
-      "title": "werder vs leverkusen",
-      "volume": "1K+",
-      "volume_numeric": 1000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 15,
-      "title": "manu",
-      "volume": "500+",
-      "volume_numeric": 500,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
       "rank": 16,
-      "title": "lyon vs marseille",
+      "title": "juventus fc",
       "volume": "500+",
       "volume_numeric": 500,
       "volume_source": "label",
@@ -140,54 +140,22 @@
     },
     {
       "rank": 17,
-      "title": "málaga vs barcelona",
-      "volume": "20K+",
-      "volume_numeric": 20000,
+      "title": "chelsea 58m boost xabi alonso",
+      "volume": "1K+",
+      "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 18,
-      "title": "jean-philippe mateta",
-      "volume": "200+",
-      "volume_numeric": 200,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 19,
-      "title": "ajax vs cambuur",
-      "volume": "200+",
-      "volume_numeric": 200,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 20,
-      "title": "usa vs jamaica",
-      "volume": "200+",
-      "volume_numeric": 200,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 21,
-      "title": "málaga cf vs fc barcelona standings",
-      "volume": "10K+",
-      "volume_numeric": 10000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 22,
-      "title": "atlético vs valencia",
+      "title": "hoffenheim vs bayern",
       "volume": "5K+",
       "volume_numeric": 5000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 23,
+      "rank": 19,
       "title": "lazio vs roma",
       "volume": "5K+",
       "volume_numeric": 5000,
@@ -195,21 +163,53 @@
       "volume_available": true
     },
     {
+      "rank": 20,
+      "title": "atlético vs valencia",
+      "volume": "5K+",
+      "volume_numeric": 5000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 21,
+      "title": "gaziantep vs beşiktaş",
+      "volume": "500+",
+      "volume_numeric": 500,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 22,
+      "title": "besiktas",
+      "volume": "500+",
+      "volume_numeric": 500,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 23,
+      "title": "napoli vs milan",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
       "rank": 24,
-      "title": "ipswich town vs newcastle",
-      "volume": "20K+",
-      "volume_numeric": 20000,
+      "title": "sparta prague",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 25,
-      "title": "inter vs torino",
-      "volume": "5K+",
-      "volume_numeric": 5000,
+      "title": "pyramids fc",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     }
   ],
-  "fetched_at": "2026-12-13T20:52:44.951564+00:00"
+  "fetched_at": "2026-12-15T00:25:20.262809+00:00"
 }
