@@ -4,47 +4,47 @@
   "category_trusted": true,
   "hours": "48",
   "url": "https://trends.google.com/trending?geo=ZA&category=17&hours=48&sort=search-volume",
-  "top_trend": "palace vs man utd",
-  "top_trend_volume": "100K+",
-  "top_trend_volume_numeric": 100000,
+  "top_trend": "kaizer chiefs vs ts galaxy",
+  "top_trend_volume": "200K+",
+  "top_trend_volume_numeric": 200000,
   "volume_available_count": 25,
   "volume_status": "available",
   "all_trends": [
     {
       "rank": 1,
-      "title": "palace vs man utd",
-      "volume": "100K+",
-      "volume_numeric": 100000,
+      "title": "kaizer chiefs vs ts galaxy",
+      "volume": "200K+",
+      "volume_numeric": 200000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 2,
-      "title": "hull vs spurs",
-      "volume": "20K+",
-      "volume_numeric": 20000,
+      "title": "man city vs bradford city",
+      "volume": "50K+",
+      "volume_numeric": 50000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 3,
-      "title": "real madrid vs osasuna standings",
+      "title": "real zaragoza vs barcelona",
+      "volume": "50K+",
+      "volume_numeric": 50000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 4,
+      "title": "chippa united f.c. vs amazulu f.c. standings",
       "volume": "20K+",
       "volume_numeric": 20000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 4,
-      "title": "benni mccarthy fifa dispute fkf",
-      "volume": "10K+",
-      "volume_numeric": 10000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
       "rank": 5,
-      "title": "psg vs sundowns final squad",
+      "title": "durban city vs marumo gallants",
       "volume": "10K+",
       "volume_numeric": 10000,
       "volume_source": "label",
@@ -52,7 +52,7 @@
     },
     {
       "rank": 6,
-      "title": "eymael questions kaizer chiefs coach",
+      "title": "mamelodi sundowns south american signing",
       "volume": "5K+",
       "volume_numeric": 5000,
       "volume_source": "label",
@@ -60,7 +60,7 @@
     },
     {
       "rank": 7,
-      "title": "juventus vs monza",
+      "title": "mduduzi shabalala kaizer chiefs milestone",
       "volume": "5K+",
       "volume_numeric": 5000,
       "volume_source": "label",
@@ -68,63 +68,63 @@
     },
     {
       "rank": 8,
-      "title": "edson castillo",
-      "volume": "5K+",
-      "volume_numeric": 5000,
+      "title": "copa del rey",
+      "volume": "10K+",
+      "volume_numeric": 10000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 9,
-      "title": "ernst middendorp",
-      "volume": "5K+",
-      "volume_numeric": 5000,
+      "title": "antequera vs villarreal",
+      "volume": "2K+",
+      "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 10,
-      "title": "espanyol vs celta",
-      "volume": "2K+",
-      "volume_numeric": 2000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 11,
-      "title": "atalanta vs genoa",
+      "title": "zamora vs betis",
       "volume": "5K+",
       "volume_numeric": 5000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 12,
-      "title": "benfica vs braga",
-      "volume": "2K+",
-      "volume_numeric": 2000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 13,
-      "title": "real madrid vs osasuna",
-      "volume": "50K+",
-      "volume_numeric": 50000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 14,
-      "title": "efl cup",
+      "rank": 11,
+      "title": "fc cartagena vs sevilla",
       "volume": "1K+",
       "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
+      "rank": 12,
+      "title": "bologna vs palermo",
+      "volume": "1K+",
+      "volume_numeric": 1000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 13,
+      "title": "hull vs spurs",
+      "volume": "20K+",
+      "volume_numeric": 20000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 14,
+      "title": "orlando pirates richards bay preview",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
       "rank": 15,
-      "title": "pyramids vs national bank",
+      "title": "stellenbosch vs milford",
       "volume": "5K+",
       "volume_numeric": 5000,
       "volume_source": "label",
@@ -132,7 +132,7 @@
     },
     {
       "rank": 16,
-      "title": "arsenal f.c. vs afc bournemouth standings",
+      "title": "benni mccarthy fifa dispute fkf",
       "volume": "20K+",
       "volume_numeric": 20000,
       "volume_source": "label",
@@ -140,15 +140,15 @@
     },
     {
       "rank": 17,
-      "title": "coventry vs aston villa",
-      "volume": "20K+",
-      "volume_numeric": 20000,
+      "title": "edson castillo",
+      "volume": "10K+",
+      "volume_numeric": 10000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 18,
-      "title": "rassie erasmus world rugby suspension",
+      "title": "psl",
       "volume": "5K+",
       "volume_numeric": 5000,
       "volume_source": "label",
@@ -156,31 +156,31 @@
     },
     {
       "rank": 19,
-      "title": "hoffenheim vs bayern",
-      "volume": "20K+",
-      "volume_numeric": 20000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 20,
-      "title": "hoffenheim vs bayern munich standings",
+      "title": "ethan chislett",
       "volume": "10K+",
       "volume_numeric": 10000,
       "volume_source": "label",
       "volume_available": true
     },
     {
+      "rank": 20,
+      "title": "jj scheepers",
+      "volume": "5K+",
+      "volume_numeric": 5000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
       "rank": 21,
-      "title": "juventus fc",
-      "volume": "1K+",
-      "volume_numeric": 1000,
+      "title": "eymael questions kaizer chiefs coach",
+      "volume": "5K+",
+      "volume_numeric": 5000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 22,
-      "title": "fred vasseur",
+      "title": "al-ahli vs al-ettifaq",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
@@ -188,28 +188,28 @@
     },
     {
       "rank": 23,
-      "title": "atlético vs valencia",
-      "volume": "10K+",
-      "volume_numeric": 10000,
+      "title": "juventus vs monza",
+      "volume": "5K+",
+      "volume_numeric": 5000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 24,
-      "title": "benfica",
-      "volume": "1K+",
-      "volume_numeric": 1000,
+      "title": "hugo broos",
+      "volume": "2K+",
+      "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 25,
-      "title": "hull city",
-      "volume": "500+",
-      "volume_numeric": 500,
+      "title": "pyramids vs national bank",
+      "volume": "10K+",
+      "volume_numeric": 10000,
       "volume_source": "label",
       "volume_available": true
     }
   ],
-  "fetched_at": "2026-12-15T00:27:03.126498+00:00"
+  "fetched_at": "2026-12-16T01:54:53.781470+00:00"
 }

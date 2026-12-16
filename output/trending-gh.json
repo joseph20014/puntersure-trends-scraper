@@ -4,7 +4,7 @@
   "category_trusted": true,
   "hours": "48",
   "url": "https://trends.google.com/trending?geo=GH&category=17&hours=48&sort=search-volume",
-  "top_trend": "real madrid vs osasuna",
+  "top_trend": "real zaragoza vs barcelona",
   "top_trend_volume": "20K+",
   "top_trend_volume_numeric": 20000,
   "volume_available_count": 25,
@@ -12,7 +12,7 @@
   "all_trends": [
     {
       "rank": 1,
-      "title": "real madrid vs osasuna",
+      "title": "real zaragoza vs barcelona",
       "volume": "20K+",
       "volume_numeric": 20000,
       "volume_source": "label",
@@ -20,14 +20,62 @@
     },
     {
       "rank": 2,
-      "title": "hull vs spurs",
-      "volume": "5K+",
-      "volume_numeric": 5000,
+      "title": "man city vs bradford city",
+      "volume": "20K+",
+      "volume_numeric": 20000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 3,
+      "title": "antequera vs villarreal",
+      "volume": "1K+",
+      "volume_numeric": 1000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 4,
+      "title": "hull vs spurs",
+      "volume": "10K+",
+      "volume_numeric": 10000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 5,
+      "title": "zamora vs betis",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 6,
+      "title": "fc cartagena vs sevilla",
+      "volume": "500+",
+      "volume_numeric": 500,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 7,
+      "title": "real saragosse – barcelone",
+      "volume": "500+",
+      "volume_numeric": 500,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 8,
+      "title": "barcelona match today",
+      "volume": "1K+",
+      "volume_numeric": 1000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 9,
       "title": "espanyol vs celta",
       "volume": "2K+",
       "volume_numeric": 2000,
@@ -35,72 +83,24 @@
       "volume_available": true
     },
     {
-      "rank": 4,
-      "title": "hoffenheim vs bayern",
-      "volume": "2K+",
-      "volume_numeric": 2000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 5,
-      "title": "juventus vs monza",
+      "rank": 10,
+      "title": "manchester united f.c.",
       "volume": "1K+",
       "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 6,
-      "title": "palace vs man utd",
-      "volume": "20K+",
-      "volume_numeric": 20000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 7,
-      "title": "real madrid vs osasuna standings",
-      "volume": "10K+",
-      "volume_numeric": 10000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 8,
-      "title": "arsenal vs bournemouth",
-      "volume": "20K+",
-      "volume_numeric": 20000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 9,
-      "title": "carlos espí",
-      "volume": "200+",
-      "volume_numeric": 200,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 10,
-      "title": "coventry vs aston villa",
-      "volume": "5K+",
-      "volume_numeric": 5000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
       "rank": 11,
-      "title": "benfica vs braga",
-      "volume": "500+",
-      "volume_numeric": 500,
+      "title": "juventus vs monza",
+      "volume": "2K+",
+      "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 12,
-      "title": "atalanta vs genoa",
+      "title": "joan laporta",
       "volume": "1K+",
       "volume_numeric": 1000,
       "volume_source": "label",
@@ -108,7 +108,7 @@
     },
     {
       "rank": 13,
-      "title": "joan laporta",
+      "title": "europa vs málaga",
       "volume": "500+",
       "volume_numeric": 500,
       "volume_source": "label",
@@ -116,30 +116,54 @@
     },
     {
       "rank": 14,
-      "title": "bernardo silva",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "bologna vs palermo",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 15,
-      "title": "atlético vs valencia",
-      "volume": "5K+",
-      "volume_numeric": 5000,
+      "title": "carlos espí",
+      "volume": "500+",
+      "volume_numeric": 500,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 16,
-      "title": "hoffenheim vs bayern munich standings",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "al-hazem vs al qadsiah",
+      "volume": "500+",
+      "volume_numeric": 500,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 17,
+      "title": "al-ahli vs al-ettifaq",
+      "volume": "200+",
+      "volume_numeric": 200,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 18,
+      "title": "atalanta vs genoa",
+      "volume": "1K+",
+      "volume_numeric": 1000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 19,
+      "title": "bernardo silva",
+      "volume": "1K+",
+      "volume_numeric": 1000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 20,
       "title": "crystal palace f.c. vs manchester united f.c.",
       "volume": "1K+",
       "volume_numeric": 1000,
@@ -147,32 +171,8 @@
       "volume_available": true
     },
     {
-      "rank": 18,
-      "title": "dreams vs asante kotoko",
-      "volume": "2K+",
-      "volume_numeric": 2000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 19,
-      "title": "brighton vs everton",
-      "volume": "2K+",
-      "volume_numeric": 2000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 20,
-      "title": "manchester city f.c.",
-      "volume": "1K+",
-      "volume_numeric": 1000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
       "rank": 21,
-      "title": "john stones",
+      "title": "roberto de zerbi",
       "volume": "200+",
       "volume_numeric": 200,
       "volume_source": "label",
@@ -180,36 +180,36 @@
     },
     {
       "rank": 22,
-      "title": "lazio vs roma",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "barca match today",
+      "volume": "100+",
+      "volume_numeric": 100,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 23,
-      "title": "erling haaland",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "benfica vs braga",
+      "volume": "500+",
+      "volume_numeric": 500,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 24,
-      "title": "sunderland vs nottm forest",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "manchester city f.c.",
+      "volume": "1K+",
+      "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 25,
-      "title": "real sociedad vs getafe",
-      "volume": "1K+",
-      "volume_numeric": 1000,
+      "title": "coventry city fc vs aston villa",
+      "volume": "500+",
+      "volume_numeric": 500,
       "volume_source": "label",
       "volume_available": true
     }
   ],
-  "fetched_at": "2026-12-15T00:27:54.458604+00:00"
+  "fetched_at": "2026-12-16T01:55:45.655353+00:00"
 }
