@@ -4,14 +4,22 @@
   "category_trusted": true,
   "hours": "48",
   "url": "https://trends.google.com/trending?geo=AR&category=17&hours=48&sort=search-volume",
-  "top_trend": "real zaragoza - barcelona",
-  "top_trend_volume": "50K+",
-  "top_trend_volume_numeric": 50000,
+  "top_trend": "psg - mamelodi sundowns",
+  "top_trend_volume": "10K+",
+  "top_trend_volume_numeric": 10000,
   "volume_available_count": 25,
   "volume_status": "available",
   "all_trends": [
     {
       "rank": 1,
+      "title": "psg - mamelodi sundowns",
+      "volume": "10K+",
+      "volume_numeric": 10000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 2,
       "title": "real zaragoza - barcelona",
       "volume": "50K+",
       "volume_numeric": 50000,
@@ -19,31 +27,15 @@
       "volume_available": true
     },
     {
-      "rank": 2,
-      "title": "manchester city - bradford",
+      "rank": 3,
+      "title": "manchester city contra bradford city",
       "volume": "50K+",
       "volume_numeric": 50000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 3,
-      "title": "diego hernán martínez",
-      "volume": "2K+",
-      "volume_numeric": 2000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
       "rank": 4,
-      "title": "cavaliers - spurs",
-      "volume": "1K+",
-      "volume_numeric": 1000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 5,
       "title": "temporada 2027 de fórmula 1",
       "volume": "12K+",
       "volume_numeric": 12000,
@@ -51,7 +43,55 @@
       "volume_available": true
     },
     {
+      "rank": 5,
+      "title": "psg",
+      "volume": "1K+",
+      "volume_numeric": 1000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
       "rank": 6,
+      "title": "dazn",
+      "volume": "500+",
+      "volume_numeric": 500,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 7,
+      "title": "fausto vera",
+      "volume": "200+",
+      "volume_numeric": 200,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 8,
+      "title": "francisco alvarez argentinos",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 9,
+      "title": "mamelodi sundowns football club",
+      "volume": "100+",
+      "volume_numeric": 100,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 10,
+      "title": "diego hernán martínez",
+      "volume": "5K+",
+      "volume_numeric": 5000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 11,
       "title": "enzo copetti",
       "volume": "5K+",
       "volume_numeric": 5000,
@@ -59,47 +99,23 @@
       "volume_available": true
     },
     {
-      "rank": 7,
-      "title": "antequera - villarreal",
+      "rank": 12,
+      "title": "cavaliers - spurs",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 13,
+      "title": "copa del rey",
       "volume": "5K+",
       "volume_numeric": 5000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 8,
-      "title": "francisco álvarez",
-      "volume": "1K+",
-      "volume_numeric": 1000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 9,
-      "title": "tigo sports",
-      "volume": "1K+",
-      "volume_numeric": 1000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 10,
-      "title": "trofeo de campeones de primera división",
-      "volume": "10K+",
-      "volume_numeric": 10000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 11,
-      "title": "racing",
-      "volume": "1K+",
-      "volume_numeric": 1000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 12,
+      "rank": 14,
       "title": "zamora - real betis",
       "volume": "5K+",
       "volume_numeric": 5000,
@@ -107,31 +123,47 @@
       "volume_available": true
     },
     {
-      "rank": 13,
-      "title": "alejandro garnacho",
-      "volume": "500+",
-      "volume_numeric": 500,
+      "rank": 15,
+      "title": "trail blazers - nuggets",
+      "volume": "1K+",
+      "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 14,
-      "title": "cartagena - sevilla",
+      "rank": 16,
+      "title": "tigo sports",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 15,
-      "title": "edinson cavani",
+      "rank": 17,
+      "title": "antequera - villarreal",
+      "volume": "5K+",
+      "volume_numeric": 5000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 18,
+      "title": "efl cup",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 19,
+      "title": "trofeo de campeones de primera división",
       "volume": "10K+",
       "volume_numeric": 10000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 16,
+      "rank": 20,
       "title": "all access",
       "volume": "5K+",
       "volume_numeric": 5000,
@@ -139,40 +171,8 @@
       "volume_available": true
     },
     {
-      "rank": 17,
-      "title": "gustavo del prete",
-      "volume": "100+",
-      "volume_numeric": 100,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 18,
-      "title": "jugador más valioso de la major league soccer",
-      "volume": "500+",
-      "volume_numeric": 500,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 19,
-      "title": "ranking conmebol 2027",
-      "volume": "20272K+",
-      "volume_numeric": 20272000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 20,
-      "title": "ezequiel cannavo",
-      "volume": "200+",
-      "volume_numeric": 200,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
       "rank": 21,
-      "title": "lakers - pelicans",
+      "title": "cartagena - sevilla",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
@@ -180,9 +180,9 @@
     },
     {
       "rank": 22,
-      "title": "frank darío kudelka",
-      "volume": "500+",
-      "volume_numeric": 500,
+      "title": "lakers - pelicans",
+      "volume": "2K+",
+      "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
@@ -196,20 +196,20 @@
     },
     {
       "rank": 24,
-      "title": "club deportivo garcilaso",
-      "volume": "1K+",
-      "volume_numeric": 1000,
+      "title": "frank darío kudelka",
+      "volume": "500+",
+      "volume_numeric": 500,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 25,
-      "title": "benfica - braga",
-      "volume": "5K+",
-      "volume_numeric": 5000,
+      "title": "ranking conmebol 2027",
+      "volume": "20272K+",
+      "volume_numeric": 20272000,
       "volume_source": "label",
       "volume_available": true
     }
   ],
-  "fetched_at": "2026-12-16T01:56:37.922992+00:00"
+  "fetched_at": "2026-12-16T16:43:51.062553+00:00"
 }
