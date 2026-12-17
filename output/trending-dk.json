@@ -4,55 +4,55 @@
   "category_trusted": true,
   "hours": "48",
   "url": "https://trends.google.com/trending?geo=DK&category=17&hours=48&sort=search-volume",
-  "top_trend": "pierre emile højbjerg",
-  "top_trend_volume": "5K+",
-  "top_trend_volume_numeric": 5000,
+  "top_trend": "joachim andersen",
+  "top_trend_volume": "2K+",
+  "top_trend_volume_numeric": 2000,
   "volume_available_count": 25,
   "volume_status": "available",
   "all_trends": [
     {
       "rank": 1,
-      "title": "pierre emile højbjerg",
-      "volume": "5K+",
-      "volume_numeric": 5000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 2,
-      "title": "erling haaland",
-      "volume": "5K+",
-      "volume_numeric": 5000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 3,
-      "title": "jim gottfridsson",
+      "title": "joachim andersen",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
+      "rank": 2,
+      "title": "sport",
+      "volume": "1K+",
+      "volume_numeric": 1000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 3,
+      "title": "caroline wozniacki",
+      "volume": "100+",
+      "volume_numeric": 100,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
       "rank": 4,
-      "title": "tennis",
-      "volume": "500+",
-      "volume_numeric": 500,
+      "title": "liverpool - bournemouth",
+      "volume": "2K+",
+      "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 5,
-      "title": "psg - mamelodi",
-      "volume": "500+",
-      "volume_numeric": 500,
+      "title": "napoli - fiorentina",
+      "volume": "2K+",
+      "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 6,
-      "title": "helle thomsen",
+      "title": "crystal palace - sunderland",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
@@ -60,23 +60,23 @@
     },
     {
       "rank": 7,
-      "title": "henny reistad",
+      "title": "pierre emile højbjerg",
+      "volume": "5K+",
+      "volume_numeric": 5000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 8,
+      "title": "håndbold",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 8,
-      "title": "midtbanespiller",
-      "volume": "100+",
-      "volume_numeric": 100,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
       "rank": 9,
-      "title": "lamine yamal",
+      "title": "jim gottfridsson",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
@@ -84,15 +84,15 @@
     },
     {
       "rank": 10,
-      "title": "virgil van dijk",
-      "volume": "200+",
-      "volume_numeric": 200,
+      "title": "helle thomsen",
+      "volume": "2K+",
+      "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 11,
-      "title": "real zaragoza - barcelona",
+      "title": "danskere",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
@@ -100,7 +100,7 @@
     },
     {
       "rank": 12,
-      "title": "man city - bradford",
+      "title": "real zaragoza - barcelona",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
@@ -108,15 +108,15 @@
     },
     {
       "rank": 13,
-      "title": "lars krogh jeppesen",
-      "volume": "5K+",
-      "volume_numeric": 5000,
+      "title": "vm håndbold 2027",
+      "volume": "2027500+",
+      "volume_numeric": 2027500,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 14,
-      "title": "brøndby if",
+      "title": "man city - bradford",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
@@ -124,7 +124,7 @@
     },
     {
       "rank": 15,
-      "title": "thomas gravesen",
+      "title": "tennis",
       "volume": "1K+",
       "volume_numeric": 1000,
       "volume_source": "label",
@@ -132,7 +132,7 @@
     },
     {
       "rank": 16,
-      "title": "danmark montenegro håndbold",
+      "title": "henny reistad",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
@@ -140,23 +140,23 @@
     },
     {
       "rank": 17,
-      "title": "scott mctominay",
-      "volume": "1K+",
-      "volume_numeric": 1000,
+      "title": "bent nyegaard",
+      "volume": "100+",
+      "volume_numeric": 100,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 18,
-      "title": "hull city mod tottenham stillinger",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "psg - mamelodi",
+      "volume": "500+",
+      "volume_numeric": 500,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 19,
-      "title": "anders antonsen",
+      "title": "thomas gravesen",
       "volume": "1K+",
       "volume_numeric": 1000,
       "volume_source": "label",
@@ -164,39 +164,39 @@
     },
     {
       "rank": 20,
-      "title": "julie scaglione",
-      "volume": "1K+",
-      "volume_numeric": 1000,
+      "title": "danmark montenegro håndbold",
+      "volume": "2K+",
+      "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 21,
-      "title": "landskamp",
-      "volume": "500+",
-      "volume_numeric": 500,
+      "title": "virgil van dijk",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 22,
-      "title": "sofie bæk",
-      "volume": "500+",
-      "volume_numeric": 500,
+      "title": "mathias jensen",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 23,
-      "title": "popovic",
-      "volume": "500+",
-      "volume_numeric": 500,
+      "title": "midtbanespiller",
+      "volume": "100+",
+      "volume_numeric": 100,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 24,
-      "title": "lodtrækning betano pokalen",
+      "title": "f.c. københavn",
       "volume": "200+",
       "volume_numeric": 200,
       "volume_source": "label",
@@ -204,12 +204,12 @@
     },
     {
       "rank": 25,
-      "title": "f.c. københavn",
-      "volume": "200+",
-      "volume_numeric": 200,
+      "title": "miami",
+      "volume": "100+",
+      "volume_numeric": 100,
       "volume_source": "label",
       "volume_available": true
     }
   ],
-  "fetched_at": "2026-12-16T16:42:31.906648+00:00"
+  "fetched_at": "2026-12-17T12:21:27.263442+00:00"
 }
