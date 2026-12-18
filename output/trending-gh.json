@@ -4,14 +4,22 @@
   "category_trusted": true,
   "hours": "48",
   "url": "https://trends.google.com/trending?geo=GH&category=17&hours=48&sort=search-volume",
-  "top_trend": "liverpool vs bournemouth",
-  "top_trend_volume": "10K+",
-  "top_trend_volume_numeric": 10000,
+  "top_trend": "real ávila vs real madrid",
+  "top_trend_volume": "20K+",
+  "top_trend_volume_numeric": 20000,
   "volume_available_count": 25,
   "volume_status": "available",
   "all_trends": [
     {
       "rank": 1,
+      "title": "real ávila vs real madrid",
+      "volume": "20K+",
+      "volume_numeric": 20000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 2,
       "title": "liverpool vs bournemouth",
       "volume": "10K+",
       "volume_numeric": 10000,
@@ -19,7 +27,23 @@
       "volume_available": true
     },
     {
-      "rank": 2,
+      "rank": 3,
+      "title": "panathinaikos vs brighton",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 4,
+      "title": "mohamed simakan",
+      "volume": "1K+",
+      "volume_numeric": 1000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 5,
       "title": "psg vs mamelodi sundowns",
       "volume": "10K+",
       "volume_numeric": 10000,
@@ -27,23 +51,15 @@
       "volume_available": true
     },
     {
-      "rank": 3,
-      "title": "al-fayha vs al-nassr standings",
-      "volume": "10K+",
-      "volume_numeric": 10000,
+      "rank": 6,
+      "title": "fleetwood vs everton",
+      "volume": "2K+",
+      "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 4,
-      "title": "palace vs sunderland",
-      "volume": "5K+",
-      "volume_numeric": 5000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 5,
+      "rank": 7,
       "title": "arosa vs atlético",
       "volume": "5K+",
       "volume_numeric": 5000,
@@ -51,48 +67,32 @@
       "volume_available": true
     },
     {
-      "rank": 6,
-      "title": "kylian mbappé",
-      "volume": "1K+",
-      "volume_numeric": 1000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 7,
-      "title": "real zaragoza vs barcelona",
-      "volume": "20K+",
-      "volume_numeric": 20000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
       "rank": 8,
-      "title": "laryea kingston",
+      "title": "al-fayha vs al-nassr standings",
+      "volume": "10K+",
+      "volume_numeric": 10000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 9,
+      "title": "palace vs sunderland",
+      "volume": "5K+",
+      "volume_numeric": 5000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 10,
+      "title": "oscar naasei",
       "volume": "500+",
       "volume_numeric": 500,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 9,
-      "title": "man city vs bradford city",
-      "volume": "20K+",
-      "volume_numeric": 20000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 10,
-      "title": "2030 fifa world cup",
-      "volume": "100+",
-      "volume_numeric": 100,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
       "rank": 11,
-      "title": "bayern vs barcelona",
+      "title": "kylian mbappé",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
@@ -100,6 +100,30 @@
     },
     {
       "rank": 12,
+      "title": "ajax amsterdam vs getafe standings",
+      "volume": "1K+",
+      "volume_numeric": 1000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 13,
+      "title": "bayern vs barcelona",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 14,
+      "title": "real ávila cf – real madrid",
+      "volume": "1K+",
+      "volume_numeric": 1000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 15,
       "title": "reus fcr vs real sociedad",
       "volume": "2K+",
       "volume_numeric": 2000,
@@ -107,7 +131,31 @@
       "volume_available": true
     },
     {
-      "rank": 13,
+      "rank": 16,
+      "title": "benfica vs tondela",
+      "volume": "500+",
+      "volume_numeric": 500,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 17,
+      "title": "real madrid",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 18,
+      "title": "leiria vs porto",
+      "volume": "500+",
+      "volume_numeric": 500,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 19,
       "title": "napoli vs fiorentina",
       "volume": "1K+",
       "volume_numeric": 1000,
@@ -115,15 +163,23 @@
       "volume_available": true
     },
     {
-      "rank": 14,
-      "title": "copa del rey",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "rank": 20,
+      "title": "al-hilal vs abha",
+      "volume": "1K+",
+      "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 15,
+      "rank": 21,
+      "title": "2030 fifa world cup",
+      "volume": "500+",
+      "volume_numeric": 500,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 22,
       "title": "girona vs alavés",
       "volume": "1K+",
       "volume_numeric": 1000,
@@ -131,15 +187,7 @@
       "volume_available": true
     },
     {
-      "rank": 16,
-      "title": "david beckham",
-      "volume": "200+",
-      "volume_numeric": 200,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 17,
+      "rank": 23,
       "title": "rayo majadahonda vs osasuna",
       "volume": "1K+",
       "volume_numeric": 1000,
@@ -147,56 +195,8 @@
       "volume_available": true
     },
     {
-      "rank": 18,
-      "title": "antequera vs villarreal",
-      "volume": "2K+",
-      "volume_numeric": 2000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 19,
-      "title": "oud-heverlee leuven (women) vs chelsea f.c. women standings",
-      "volume": "500+",
-      "volume_numeric": 500,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 20,
-      "title": "zamora vs betis",
-      "volume": "2K+",
-      "volume_numeric": 2000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 21,
-      "title": "pape thiaw",
-      "volume": "100+",
-      "volume_numeric": 100,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 22,
-      "title": "sporting vs atletico cp",
-      "volume": "200+",
-      "volume_numeric": 200,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 23,
-      "title": "timberwolves vs lakers",
-      "volume": "200+",
-      "volume_numeric": 200,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
       "rank": 24,
-      "title": "roma vs real madrid",
+      "title": "chelsea f.c.",
       "volume": "500+",
       "volume_numeric": 500,
       "volume_source": "label",
@@ -204,12 +204,12 @@
     },
     {
       "rank": 25,
-      "title": "psg",
-      "volume": "1K+",
-      "volume_numeric": 1000,
+      "title": "psg vs mamelodi sundowns f.c.",
+      "volume": "500+",
+      "volume_numeric": 500,
       "volume_source": "label",
       "volume_available": true
     }
   ],
-  "fetched_at": "2026-12-17T12:21:52.980299+00:00"
+  "fetched_at": "2026-12-18T11:59:50.068371+00:00"
 }

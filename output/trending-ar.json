@@ -4,14 +4,54 @@
   "category_trusted": true,
   "hours": "48",
   "url": "https://trends.google.com/trending?geo=AR&category=17&hours=48&sort=search-volume",
-  "top_trend": "arosa sociedad cultural contra atlético de madrid",
-  "top_trend_volume": "20K+",
-  "top_trend_volume_numeric": 20000,
+  "top_trend": "real ávila - real madrid",
+  "top_trend_volume": "50K+",
+  "top_trend_volume_numeric": 50000,
   "volume_available_count": 25,
   "volume_status": "available",
   "all_trends": [
     {
       "rank": 1,
+      "title": "real ávila - real madrid",
+      "volume": "50K+",
+      "volume_numeric": 50000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 2,
+      "title": "sorteo copa libertadores 2027",
+      "volume": "20275K+",
+      "volume_numeric": 20275000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 3,
+      "title": "atleta",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 4,
+      "title": "despedida de tevez",
+      "volume": "5K+",
+      "volume_numeric": 5000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 5,
+      "title": "boca vs palmeiras recopa",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 6,
       "title": "arosa sociedad cultural contra atlético de madrid",
       "volume": "20K+",
       "volume_numeric": 20000,
@@ -19,15 +59,7 @@
       "volume_available": true
     },
     {
-      "rank": 2,
-      "title": "timberwolves - lakers",
-      "volume": "2K+",
-      "volume_numeric": 2000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 3,
+      "rank": 7,
       "title": "campeón",
       "volume": "5K+",
       "volume_numeric": 5000,
@@ -35,15 +67,7 @@
       "volume_available": true
     },
     {
-      "rank": 4,
-      "title": "real zaragoza - barcelona",
-      "volume": "50K+",
-      "volume_numeric": 50000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 5,
+      "rank": 8,
       "title": "psg - mamelodi sundowns",
       "volume": "20K+",
       "volume_numeric": 20000,
@@ -51,48 +75,24 @@
       "volume_available": true
     },
     {
-      "rank": 6,
-      "title": "manchester city - bradford",
-      "volume": "50K+",
-      "volume_numeric": 50000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 7,
-      "title": "liverpool - bournemouth",
-      "volume": "10K+",
-      "volume_numeric": 10000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 8,
-      "title": "napoli - fiorentina",
-      "volume": "10K+",
-      "volume_numeric": 10000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
       "rank": 9,
-      "title": "manchester city contra bradford city",
-      "volume": "10K+",
-      "volume_numeric": 10000,
+      "title": "diego simeone",
+      "volume": "5K+",
+      "volume_numeric": 5000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 10,
-      "title": "psg",
-      "volume": "10K+",
-      "volume_numeric": 10000,
+      "title": "nicolás valentini",
+      "volume": "2K+",
+      "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 11,
-      "title": "bucaramanga - santa fe",
+      "title": "benfica - tondela",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
@@ -100,23 +100,23 @@
     },
     {
       "rank": 12,
-      "title": "copa del rey",
+      "title": "nuggets - hawks",
+      "volume": "1K+",
+      "volume_numeric": 1000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 13,
+      "title": "liverpool - bournemouth",
       "volume": "10K+",
       "volume_numeric": 10000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 13,
-      "title": "federico mancuello",
-      "volume": "100+",
-      "volume_numeric": 100,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
       "rank": 14,
-      "title": "real zaragoza contra fc barcelona",
+      "title": "napoli - fiorentina",
       "volume": "10K+",
       "volume_numeric": 10000,
       "volume_source": "label",
@@ -124,31 +124,31 @@
     },
     {
       "rank": 15,
-      "title": "crystal palace - sunderland afc",
+      "title": "granada - athletic",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 16,
+      "title": "psg",
       "volume": "10K+",
       "volume_numeric": 10000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 16,
-      "title": "temporada 2027 de fórmula 1",
-      "volume": "15K+",
-      "volume_numeric": 15000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
       "rank": 17,
-      "title": "posiciones de al feiha contra al-nassr",
-      "volume": "5K+",
-      "volume_numeric": 5000,
+      "title": "76ers - mavericks",
+      "volume": "1K+",
+      "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 18,
-      "title": "liverpool fc contra afc bournemouth",
+      "title": "timberwolves - lakers",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
@@ -156,14 +156,22 @@
     },
     {
       "rank": 19,
-      "title": "raptors - spurs",
-      "volume": "1K+",
-      "volume_numeric": 1000,
+      "title": "posiciones de al feiha contra al-nassr",
+      "volume": "5K+",
+      "volume_numeric": 5000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 20,
+      "title": "copa libertadores 2027",
+      "volume": "20271K+",
+      "volume_numeric": 20271000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 21,
       "title": "al feiha - al-nassr",
       "volume": "10K+",
       "volume_numeric": 10000,
@@ -171,24 +179,16 @@
       "volume_available": true
     },
     {
-      "rank": 21,
-      "title": "ssc napoli contra fiorentina",
-      "volume": "2K+",
-      "volume_numeric": 2000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
       "rank": 22,
-      "title": "franco colapinto",
-      "volume": "5K+",
-      "volume_numeric": 5000,
+      "title": "juan fernando quintero",
+      "volume": "500+",
+      "volume_numeric": 500,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 23,
-      "title": "pacers - warriors",
+      "title": "liverpool fc contra afc bournemouth",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
@@ -196,7 +196,7 @@
     },
     {
       "rank": 24,
-      "title": "enzo copetti",
+      "title": "crystal palace - sunderland afc",
       "volume": "5K+",
       "volume_numeric": 5000,
       "volume_source": "label",
@@ -204,12 +204,12 @@
     },
     {
       "rank": 25,
-      "title": "diego hernán martínez",
-      "volume": "5K+",
-      "volume_numeric": 5000,
+      "title": "pacers - trail blazers",
+      "volume": "500+",
+      "volume_numeric": 500,
       "volume_source": "label",
       "volume_available": true
     }
   ],
-  "fetched_at": "2026-12-17T12:22:44.325795+00:00"
+  "fetched_at": "2026-12-18T12:00:42.282960+00:00"
 }

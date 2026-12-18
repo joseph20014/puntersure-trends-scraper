@@ -4,23 +4,23 @@
   "category_trusted": true,
   "hours": "48",
   "url": "https://trends.google.com/trending?geo=EG&category=17&hours=48&sort=search-volume",
-  "top_trend": "بي اس جي ضد صن داونز",
-  "top_trend_volume": "50K+",
-  "top_trend_volume_numeric": 50000,
+  "top_trend": "النجم الأحمر ضد طرابزون سبور",
+  "top_trend_volume": "20K+",
+  "top_trend_volume_numeric": 20000,
   "volume_available_count": 25,
   "volume_status": "available",
   "all_trends": [
     {
       "rank": 1,
-      "title": "بي اس جي ضد صن داونز",
-      "volume": "50K+",
-      "volume_numeric": 50000,
+      "title": "النجم الأحمر ضد طرابزون سبور",
+      "volume": "20K+",
+      "volume_numeric": 20000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 2,
-      "title": "ليفربول ضد بورنموث",
+      "title": "real ávila vs real madrid",
       "volume": "20K+",
       "volume_numeric": 20000,
       "volume_source": "label",
@@ -28,23 +28,23 @@
     },
     {
       "rank": 3,
-      "title": "liverpool vs bournemouth",
-      "volume": "20K+",
-      "volume_numeric": 20000,
+      "title": "مصطفى محمد",
+      "volume": "10K+",
+      "volume_numeric": 10000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 4,
-      "title": "مصطفى محمد",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "اليوم السابع",
+      "volume": "10K+",
+      "volume_numeric": 10000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 5,
-      "title": "المصري اليوم",
+      "title": "إبراهيم عادل",
       "volume": "5K+",
       "volume_numeric": 5000,
       "volume_source": "label",
@@ -52,15 +52,15 @@
     },
     {
       "rank": 6,
-      "title": "مباريات الدوري المصري",
-      "volume": "1K+",
-      "volume_numeric": 1000,
+      "title": "كأس العالم للأندية",
+      "volume": "2K+",
+      "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 7,
-      "title": "ترتيبات نادى انبى – طلائع الجيش",
+      "title": "يانغ أفريكانز",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
@@ -68,15 +68,15 @@
     },
     {
       "rank": 8,
-      "title": "تصفيات كأس أمم أفريقيا",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "ليفربول ضد بورنموث",
+      "volume": "20K+",
+      "volume_numeric": 20000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 9,
-      "title": "ريال سرقسطة ضد برشلونة",
+      "title": "بي اس جي ضد صن داونز",
       "volume": "50K+",
       "volume_numeric": 50000,
       "volume_source": "label",
@@ -84,7 +84,7 @@
     },
     {
       "rank": 10,
-      "title": "المصري ضد غزل المحلة",
+      "title": "crvena zvezda vs trabzonspor",
       "volume": "10K+",
       "volume_numeric": 10000,
       "volume_source": "label",
@@ -92,14 +92,38 @@
     },
     {
       "rank": 11,
-      "title": "arosa ضد أتلتيكو مدريد",
-      "volume": "5K+",
-      "volume_numeric": 5000,
+      "title": "بدر بانون",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 12,
+      "title": "السنغال",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 13,
+      "title": "liverpool vs bournemouth",
+      "volume": "20K+",
+      "volume_numeric": 20000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 14,
+      "title": "المصري ضد غزل المحلة",
+      "volume": "10K+",
+      "volume_numeric": 10000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 15,
       "title": "ألفيحاء ضد النصر",
       "volume": "20K+",
       "volume_numeric": 20000,
@@ -107,7 +131,15 @@
       "volume_available": true
     },
     {
-      "rank": 13,
+      "rank": 16,
+      "title": "كأس العالم لكرة القدم 2030",
+      "volume": "2030500+",
+      "volume_numeric": 2030500,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 17,
       "title": "psg vs mamelodi sundowns",
       "volume": "10K+",
       "volume_numeric": 10000,
@@ -115,101 +147,69 @@
       "volume_available": true
     },
     {
-      "rank": 14,
-      "title": "real zaragoza vs barcelona",
-      "volume": "20K+",
-      "volume_numeric": 20000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 15,
-      "title": "arosa vs atlético",
-      "volume": "2K+",
-      "volume_numeric": 2000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 16,
-      "title": "كأس العالم للأندية",
-      "volume": "200+",
-      "volume_numeric": 200,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 17,
-      "title": "al-fayha vs al-nassr standings",
-      "volume": "2K+",
-      "volume_numeric": 2000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
       "rank": 18,
-      "title": "man city vs bradford city",
-      "volume": "10K+",
-      "volume_numeric": 10000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 19,
-      "title": "كريستال بالاس ضد سندرلاند",
-      "volume": "2K+",
-      "volume_numeric": 2000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 20,
-      "title": "نابولي ضد فيورنتينا",
-      "volume": "2K+",
-      "volume_numeric": 2000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 21,
-      "title": "al-fayha vs al-nassr",
-      "volume": "10K+",
-      "volume_numeric": 10000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 22,
-      "title": "المقاولون ضد فيوتشر",
-      "volume": "5K+",
-      "volume_numeric": 5000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 23,
-      "title": "كأس الملك",
-      "volume": "5K+",
-      "volume_numeric": 5000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 24,
-      "title": "palace vs sunderland",
+      "title": "باناثينايكوس ضد برايتون",
       "volume": "1K+",
       "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
+      "rank": 19,
+      "title": "arosa ضد أتلتيكو مدريد",
+      "volume": "5K+",
+      "volume_numeric": 5000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 20,
+      "title": "فليتوود تاون ضد إيفرتون",
+      "volume": "1K+",
+      "volume_numeric": 1000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 21,
+      "title": "غرناطة ضد أتلتيك بيلباو",
+      "volume": "1K+",
+      "volume_numeric": 1000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 22,
+      "title": "محمود تريزيجيه",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 23,
+      "title": "الهلال ضد أبها",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 24,
+      "title": "ترتيبات نادى انبى – طلائع الجيش",
+      "volume": "5K+",
+      "volume_numeric": 5000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
       "rank": 25,
-      "title": "أمين عمر",
+      "title": "al-fayha vs al-nassr standings",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     }
   ],
-  "fetched_at": "2026-12-17T12:22:18.659871+00:00"
+  "fetched_at": "2026-12-18T12:00:16.167161+00:00"
 }
