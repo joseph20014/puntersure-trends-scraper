@@ -4,47 +4,47 @@
   "category_trusted": true,
   "hours": "48",
   "url": "https://trends.google.com/trending?geo=UG&category=17&hours=48&sort=search-volume",
-  "top_trend": "real ávila vs real madrid",
-  "top_trend_volume": "20K+",
-  "top_trend_volume_numeric": 20000,
+  "top_trend": "bayern vs werder",
+  "top_trend_volume": "10K+",
+  "top_trend_volume_numeric": 10000,
   "volume_available_count": 25,
   "volume_status": "available",
   "all_trends": [
     {
       "rank": 1,
-      "title": "real ávila vs real madrid",
-      "volume": "20K+",
-      "volume_numeric": 20000,
+      "title": "bayern vs werder",
+      "volume": "10K+",
+      "volume_numeric": 10000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 2,
-      "title": "fleetwood vs everton",
-      "volume": "10K+",
-      "volume_numeric": 10000,
+      "title": "bayern munich vs sv werder bremen standings",
+      "volume": "5K+",
+      "volume_numeric": 5000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 3,
-      "title": "panathinaikos vs brighton",
-      "volume": "10K+",
-      "volume_numeric": 10000,
+      "title": "lecce vs inter",
+      "volume": "5K+",
+      "volume_numeric": 5000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 4,
-      "title": "fc barcelona femení",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "frosinone vs lazio",
+      "volume": "5K+",
+      "volume_numeric": 5000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 5,
-      "title": "leiria vs porto",
+      "title": "kasımpaşa vs fenerbahçe",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
@@ -52,23 +52,23 @@
     },
     {
       "rank": 6,
-      "title": "al-hilal vs abha",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "lionel messi",
+      "volume": "500+",
+      "volume_numeric": 500,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 7,
-      "title": "liverpool vs bournemouth",
-      "volume": "50K+",
-      "volume_numeric": 50000,
+      "title": "bukayo saka",
+      "volume": "500+",
+      "volume_numeric": 500,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 8,
-      "title": "ajax vs getafe",
+      "title": "nice vs toulouse",
       "volume": "1K+",
       "volume_numeric": 1000,
       "volume_source": "label",
@@ -76,15 +76,15 @@
     },
     {
       "rank": 9,
-      "title": "palace vs sunderland",
-      "volume": "20K+",
-      "volume_numeric": 20000,
+      "title": "martin ødegaard",
+      "volume": "1K+",
+      "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 10,
-      "title": "psg vs mamelodi sundowns",
+      "title": "real ávila vs real madrid",
       "volume": "20K+",
       "volume_numeric": 20000,
       "volume_source": "label",
@@ -92,7 +92,7 @@
     },
     {
       "rank": 11,
-      "title": "inter vs arsenal",
+      "title": "fc barcelona femení",
       "volume": "5K+",
       "volume_numeric": 5000,
       "volume_source": "label",
@@ -100,47 +100,47 @@
     },
     {
       "rank": 12,
-      "title": "atalanta vs mjällby",
-      "volume": "1K+",
-      "volume_numeric": 1000,
+      "title": "arsenal vs man united",
+      "volume": "500+",
+      "volume_numeric": 500,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 13,
-      "title": "napoli vs fiorentina",
-      "volume": "5K+",
-      "volume_numeric": 5000,
+      "title": "jj gabriel",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 14,
-      "title": "arosa vs atlético",
-      "volume": "5K+",
-      "volume_numeric": 5000,
+      "title": "panathinaikos vs brighton",
+      "volume": "20K+",
+      "volume_numeric": 20000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 15,
-      "title": "benfica vs tondela",
-      "volume": "1K+",
-      "volume_numeric": 1000,
+      "title": "fleetwood vs everton",
+      "volume": "10K+",
+      "volume_numeric": 10000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 16,
-      "title": "al-fayha vs al-nassr standings",
-      "volume": "5K+",
-      "volume_numeric": 5000,
+      "title": "sri lanka vs india",
+      "volume": "100+",
+      "volume_numeric": 100,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 17,
-      "title": "sporting vs atletico cp",
+      "title": "leiria vs porto",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
@@ -148,7 +148,7 @@
     },
     {
       "rank": 18,
-      "title": "everton",
+      "title": "bayern munich",
       "volume": "1K+",
       "volume_numeric": 1000,
       "volume_source": "label",
@@ -156,7 +156,7 @@
     },
     {
       "rank": 19,
-      "title": "europa conference league",
+      "title": "west brom vs sheffield united",
       "volume": "500+",
       "volume_numeric": 500,
       "volume_source": "label",
@@ -164,23 +164,23 @@
     },
     {
       "rank": 20,
-      "title": "crvena zvezda vs trabzonspor",
-      "volume": "500+",
-      "volume_numeric": 500,
+      "title": "lazio",
+      "volume": "1K+",
+      "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 21,
-      "title": "freiburg fc",
-      "volume": "500+",
-      "volume_numeric": 500,
+      "title": "ajax vs getafe",
+      "volume": "1K+",
+      "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 22,
-      "title": "sabah vs sumqayıt",
+      "title": "benfica vs tondela",
       "volume": "1K+",
       "volume_numeric": 1000,
       "volume_source": "label",
@@ -188,28 +188,28 @@
     },
     {
       "rank": 23,
-      "title": "reus fcr vs real sociedad",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "atalanta vs mjällby",
+      "volume": "1K+",
+      "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 24,
-      "title": "midtjylland",
-      "volume": "200+",
-      "volume_numeric": 200,
+      "title": "everton",
+      "volume": "1K+",
+      "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 25,
-      "title": "psg vs mamelodi sundowns f.c.",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "al hilal sfc vs abha club standings",
+      "volume": "1K+",
+      "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     }
   ],
-  "fetched_at": "2026-12-18T11:58:31.582441+00:00"
+  "fetched_at": "2026-12-19T11:28:54.268833+00:00"
 }

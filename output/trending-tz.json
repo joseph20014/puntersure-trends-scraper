@@ -4,15 +4,15 @@
   "category_trusted": true,
   "hours": "48",
   "url": "https://trends.google.com/trending?geo=TZ&category=17&hours=48&sort=search-volume",
-  "top_trend": "fc barcelona femení",
+  "top_trend": "bayern vs werder",
   "top_trend_volume": "2K+",
   "top_trend_volume_numeric": 2000,
-  "volume_available_count": 25,
+  "volume_available_count": 20,
   "volume_status": "available",
   "all_trends": [
     {
       "rank": 1,
-      "title": "fc barcelona femení",
+      "title": "bayern vs werder",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
@@ -20,6 +20,30 @@
     },
     {
       "rank": 2,
+      "title": "pyramids fc",
+      "volume": "500+",
+      "volume_numeric": 500,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 3,
+      "title": "fc barcelona femení",
+      "volume": "5K+",
+      "volume_numeric": 5000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 4,
+      "title": "sri lanka vs india",
+      "volume": "200+",
+      "volume_numeric": 200,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 5,
       "title": "real ávila vs real madrid",
       "volume": "10K+",
       "volume_numeric": 10000,
@@ -27,32 +51,8 @@
       "volume_available": true
     },
     {
-      "rank": 3,
-      "title": "psg vs mamelodi sundowns",
-      "volume": "20K+",
-      "volume_numeric": 20000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 4,
-      "title": "liverpool vs bournemouth",
-      "volume": "10K+",
-      "volume_numeric": 10000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 5,
-      "title": "fleetwood vs everton",
-      "volume": "1K+",
-      "volume_numeric": 1000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
       "rank": 6,
-      "title": "azam fc",
+      "title": "bayern munich vs sv werder bremen standings",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
@@ -60,7 +60,7 @@
     },
     {
       "rank": 7,
-      "title": "palace vs sunderland",
+      "title": "lecce vs inter",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
@@ -68,38 +68,46 @@
     },
     {
       "rank": 8,
-      "title": "al-fayha vs al-nassr standings",
-      "volume": "5K+",
-      "volume_numeric": 5000,
+      "title": "mohamed simakan",
+      "volume": "1K+",
+      "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 9,
-      "title": "arosa vs atlético",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "frosinone vs lazio",
+      "volume": "1K+",
+      "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 10,
-      "title": "panathinaikos vs brighton",
-      "volume": "500+",
-      "volume_numeric": 500,
+      "title": "fleetwood vs everton",
+      "volume": "1K+",
+      "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 11,
-      "title": "richards bay vs orlando pirates",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "endrick",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 12,
+      "title": "kasımpaşa vs fenerbahçe",
+      "volume": "200+",
+      "volume_numeric": 200,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 13,
       "title": "al-hilal vs abha",
       "volume": "1K+",
       "volume_numeric": 1000,
@@ -107,26 +115,18 @@
       "volume_available": true
     },
     {
-      "rank": 13,
-      "title": "psg",
-      "volume": "2K+",
-      "volume_numeric": 2000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
       "rank": 14,
-      "title": "napoli vs fiorentina",
-      "volume": "500+",
-      "volume_numeric": 500,
+      "title": "gor mahia",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 15,
-      "title": "gor mahia",
-      "volume": "200+",
-      "volume_numeric": 200,
+      "title": "scott mctominay",
+      "volume": "100+",
+      "volume_numeric": 100,
       "volume_source": "label",
       "volume_available": true
     },
@@ -140,30 +140,6 @@
     },
     {
       "rank": 17,
-      "title": "zamalek",
-      "volume": "1K+",
-      "volume_numeric": 1000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 18,
-      "title": "young africans s.c.",
-      "volume": "1K+",
-      "volume_numeric": 1000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 19,
-      "title": "reus fcr vs real sociedad",
-      "volume": "500+",
-      "volume_numeric": 500,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 20,
       "title": "al hilal",
       "volume": "200+",
       "volume_numeric": 200,
@@ -171,31 +147,7 @@
       "volume_available": true
     },
     {
-      "rank": 21,
-      "title": "erling haaland",
-      "volume": "200+",
-      "volume_numeric": 200,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 22,
-      "title": "girona vs alavés",
-      "volume": "500+",
-      "volume_numeric": 500,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 23,
-      "title": "inter vs arsenal",
-      "volume": "200+",
-      "volume_numeric": 200,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 24,
+      "rank": 18,
       "title": "sabah vs sumqayıt",
       "volume": "200+",
       "volume_numeric": 200,
@@ -203,13 +155,21 @@
       "volume_available": true
     },
     {
-      "rank": 25,
-      "title": "al nassr",
-      "volume": "500+",
-      "volume_numeric": 500,
+      "rank": 19,
+      "title": "erling haaland",
+      "volume": "200+",
+      "volume_numeric": 200,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 20,
+      "title": "al-riyadh vs al-ittihad",
+      "volume": "100+",
+      "volume_numeric": 100,
       "volume_source": "label",
       "volume_available": true
     }
   ],
-  "fetched_at": "2026-12-18T11:58:05.407144+00:00"
+  "fetched_at": "2026-12-19T11:28:28.823991+00:00"
 }
