@@ -4,22 +4,54 @@
   "category_trusted": true,
   "hours": "48",
   "url": "https://trends.google.com/trending?geo=TZ&category=17&hours=48&sort=search-volume",
-  "top_trend": "barcelona vs real sociedad",
-  "top_trend_volume": "10K+",
-  "top_trend_volume_numeric": 10000,
+  "top_trend": "arsenal vs man utd",
+  "top_trend_volume": "50K+",
+  "top_trend_volume_numeric": 50000,
   "volume_available_count": 25,
   "volume_status": "available",
   "all_trends": [
     {
       "rank": 1,
-      "title": "barcelona vs real sociedad",
-      "volume": "10K+",
-      "volume_numeric": 10000,
+      "title": "arsenal vs man utd",
+      "volume": "50K+",
+      "volume_numeric": 50000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 2,
+      "title": "deportivo vs real madrid",
+      "volume": "20K+",
+      "volume_numeric": 20000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 3,
+      "title": "lamine yamal",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 4,
+      "title": "celta vs atlético",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 5,
+      "title": "barcelona vs real sociedad",
+      "volume": "20K+",
+      "volume_numeric": 20000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 6,
       "title": "liverpool vs spurs",
       "volume": "10K+",
       "volume_numeric": 10000,
@@ -27,31 +59,31 @@
       "volume_available": true
     },
     {
-      "rank": 3,
-      "title": "man city vs hull",
-      "volume": "10K+",
-      "volume_numeric": 10000,
+      "rank": 7,
+      "title": "al-nassr vs al kholood",
+      "volume": "5K+",
+      "volume_numeric": 5000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 4,
-      "title": "simba vs berkane",
-      "volume": "10K+",
-      "volume_numeric": 10000,
+      "rank": 8,
+      "title": "sunderland vs palace",
+      "volume": "5K+",
+      "volume_numeric": 5000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 5,
-      "title": "fc barcelona vs real sociedad standings",
+      "rank": 9,
+      "title": "arsenal f.c. vs manchester united f.c.",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 6,
+      "rank": 10,
       "title": "yanga vs zamalek",
       "volume": "10K+",
       "volume_numeric": 10000,
@@ -59,7 +91,15 @@
       "volume_available": true
     },
     {
-      "rank": 7,
+      "rank": 11,
+      "title": "orlando pirates",
+      "volume": "5K+",
+      "volume_numeric": 5000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 12,
       "title": "saint-pierre milizac vs psg",
       "volume": "2K+",
       "volume_numeric": 2000,
@@ -67,63 +107,55 @@
       "volume_available": true
     },
     {
-      "rank": 8,
-      "title": "lamine yamal",
-      "volume": "200+",
-      "volume_numeric": 200,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 9,
-      "title": "brentford vs newcastle",
-      "volume": "5K+",
-      "volume_numeric": 5000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 10,
-      "title": "caf champions league",
-      "volume": "2K+",
-      "volume_numeric": 2000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 11,
-      "title": "singida black stars",
-      "volume": "2K+",
-      "volume_numeric": 2000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 12,
-      "title": "endrick real madrid",
-      "volume": "500+",
-      "volume_numeric": 500,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
       "rank": 13,
-      "title": "bayern vs werder",
-      "volume": "5K+",
-      "volume_numeric": 5000,
+      "title": "stellenbosch vs mamelodi sundowns",
+      "volume": "2K+",
+      "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 14,
-      "title": "roma vs juventus",
+      "title": "brighton vs ipswich town",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 15,
+      "title": "atalanta vs napoli",
       "volume": "1K+",
       "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 15,
+      "rank": 16,
+      "title": "nottm forest vs everton",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 17,
+      "title": "rs berkane vs simba",
+      "volume": "5K+",
+      "volume_numeric": 5000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 18,
+      "title": "man city vs hull city standings",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 19,
       "title": "leeds vs fulham",
       "volume": "2K+",
       "volume_numeric": 2000,
@@ -131,15 +163,7 @@
       "volume_available": true
     },
     {
-      "rank": 16,
-      "title": "fc barcelona vs real sociedad",
-      "volume": "1K+",
-      "volume_numeric": 1000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 17,
+      "rank": 20,
       "title": "bournemouth vs coventry",
       "volume": "2K+",
       "volume_numeric": 2000,
@@ -147,32 +171,8 @@
       "volume_available": true
     },
     {
-      "rank": 18,
-      "title": "milan vs como",
-      "volume": "1K+",
-      "volume_numeric": 1000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 19,
-      "title": "rb leipzig vs dortmund",
-      "volume": "1K+",
-      "volume_numeric": 1000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 20,
-      "title": "bayern munich vs sv werder bremen standings",
-      "volume": "2K+",
-      "volume_numeric": 2000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
       "rank": 21,
-      "title": "lecce vs inter",
+      "title": "roma vs juventus",
       "volume": "1K+",
       "volume_numeric": 1000,
       "volume_source": "label",
@@ -180,36 +180,36 @@
     },
     {
       "rank": 22,
-      "title": "mohamed simakan",
+      "title": "azam f.c.",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 23,
+      "title": "milan vs como",
       "volume": "1K+",
       "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 23,
-      "title": "osasuna vs villarreal",
-      "volume": "500+",
-      "volume_numeric": 500,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
       "rank": 24,
-      "title": "azam vs far rabat",
-      "volume": "200+",
-      "volume_numeric": 200,
+      "title": "rb leipzig vs dortmund",
+      "volume": "1K+",
+      "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 25,
-      "title": "rb leipzig vs borussia dortmund standings",
-      "volume": "200+",
-      "volume_numeric": 200,
+      "title": "la liga",
+      "volume": "500+",
+      "volume_numeric": 500,
       "volume_source": "label",
       "volume_available": true
     }
   ],
-  "fetched_at": "2026-12-20T11:36:57.972347+00:00"
+  "fetched_at": "2026-12-21T14:10:15.973091+00:00"
 }
