@@ -4,30 +4,78 @@
   "category_trusted": true,
   "hours": "48",
   "url": "https://trends.google.com/trending?geo=UG&category=17&hours=48&sort=search-volume",
-  "top_trend": "arsenal vs man utd",
-  "top_trend_volume": "200K+",
-  "top_trend_volume_numeric": 200000,
+  "top_trend": "chelsea vs aston villa",
+  "top_trend_volume": "100K+",
+  "top_trend_volume_numeric": 100000,
   "volume_available_count": 25,
   "volume_status": "available",
   "all_trends": [
     {
       "rank": 1,
-      "title": "arsenal vs man utd",
-      "volume": "200K+",
-      "volume_numeric": 200000,
+      "title": "chelsea vs aston villa",
+      "volume": "100K+",
+      "volume_numeric": 100000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 2,
-      "title": "sunderland vs palace",
+      "title": "athletic vs betis",
+      "volume": "5K+",
+      "volume_numeric": 5000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 3,
+      "title": "famalicão vs porto",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 4,
+      "title": "rio ave vs benfica",
+      "volume": "1K+",
+      "volume_numeric": 1000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 5,
+      "title": "mauricio pochettino",
+      "volume": "200+",
+      "volume_numeric": 200,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 6,
+      "title": "jérémy doku",
+      "volume": "200+",
+      "volume_numeric": 200,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 7,
+      "title": "arsenal f.c. vs manchester united f.c. standings",
       "volume": "50K+",
       "volume_numeric": 50000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 3,
+      "rank": 8,
+      "title": "premier league explains arsenal united penalty",
+      "volume": "10K+",
+      "volume_numeric": 10000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 9,
       "title": "deportivo vs real madrid",
       "volume": "20K+",
       "volume_numeric": 20000,
@@ -35,15 +83,7 @@
       "volume_available": true
     },
     {
-      "rank": 4,
-      "title": "premier league explains arsenal united penalty",
-      "volume": "5K+",
-      "volume_numeric": 5000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 5,
+      "rank": 10,
       "title": "deportivo de la coruna vs real madrid standings",
       "volume": "10K+",
       "volume_numeric": 10000,
@@ -51,15 +91,39 @@
       "volume_available": true
     },
     {
-      "rank": 6,
-      "title": "nottm forest vs everton",
+      "rank": 11,
+      "title": "al-riyadh vs al-hilal",
+      "volume": "5K+",
+      "volume_numeric": 5000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 12,
+      "title": "arsenal f.c. vs manchester united f.c.",
+      "volume": "5K+",
+      "volume_numeric": 5000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 13,
+      "title": "trabzonspor vs kocaelispor",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 14,
+      "title": "al-nassr vs al kholood",
       "volume": "10K+",
       "volume_numeric": 10000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 7,
+      "rank": 15,
       "title": "atalanta vs napoli",
       "volume": "5K+",
       "volume_numeric": 5000,
@@ -67,7 +131,23 @@
       "volume_available": true
     },
     {
-      "rank": 8,
+      "rank": 16,
+      "title": "al-ittihad vs al-shabab",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 17,
+      "title": "myles lewis-skelly",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 18,
       "title": "celta vs atlético",
       "volume": "5K+",
       "volume_numeric": 5000,
@@ -75,98 +155,18 @@
       "volume_available": true
     },
     {
-      "rank": 9,
-      "title": "myles lewis-skelly",
-      "volume": "500+",
-      "volume_numeric": 500,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 10,
-      "title": "liverpool vs spurs",
-      "volume": "50K+",
-      "volume_numeric": 50000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 11,
-      "title": "chelsea vs aston villa",
+      "rank": 19,
+      "title": "athletic bilbao vs real betis standings",
       "volume": "1K+",
       "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 12,
-      "title": "brighton vs ipswich town",
-      "volume": "20K+",
-      "volume_numeric": 20000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 13,
-      "title": "barcelona vs real sociedad",
-      "volume": "20K+",
-      "volume_numeric": 20000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 14,
-      "title": "roy keane",
-      "volume": "500+",
-      "volume_numeric": 500,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 15,
-      "title": "charlton vs arsenal",
-      "volume": "5K+",
-      "volume_numeric": 5000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 16,
-      "title": "man city vs hull city standings",
-      "volume": "20K+",
-      "volume_numeric": 20000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 17,
-      "title": "saint-pierre milizac vs psg",
+      "rank": 20,
+      "title": "sunderland a.f.c. vs crystal palace f.c. standings",
       "volume": "10K+",
       "volume_numeric": 10000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 18,
-      "title": "milan vs como",
-      "volume": "5K+",
-      "volume_numeric": 5000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 19,
-      "title": "roma vs juventus",
-      "volume": "5K+",
-      "volume_numeric": 5000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 20,
-      "title": "rb leipzig vs dortmund",
-      "volume": "5K+",
-      "volume_numeric": 5000,
       "volume_source": "label",
       "volume_available": true
     },
@@ -180,36 +180,36 @@
     },
     {
       "rank": 22,
-      "title": "atalanta bc vs ssc napoli standings",
-      "volume": "1K+",
-      "volume_numeric": 1000,
+      "title": "porto fc",
+      "volume": "500+",
+      "volume_numeric": 500,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 23,
-      "title": "psv vs pec zwolle",
-      "volume": "1K+",
-      "volume_numeric": 1000,
+      "title": "fc porto",
+      "volume": "500+",
+      "volume_numeric": 500,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 24,
-      "title": "fiorentina vs bologna",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "rio ngumoha",
+      "volume": "500+",
+      "volume_numeric": 500,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 25,
-      "title": "brentford f.c. vs newcastle united f.c. standings",
-      "volume": "10K+",
-      "volume_numeric": 10000,
+      "title": "chelsea vs",
+      "volume": "500+",
+      "volume_numeric": 500,
       "volume_source": "label",
       "volume_available": true
     }
   ],
-  "fetched_at": "2026-12-21T14:10:42.037335+00:00"
+  "fetched_at": "2026-12-22T13:28:05.599907+00:00"
 }

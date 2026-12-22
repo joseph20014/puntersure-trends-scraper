@@ -4,22 +4,46 @@
   "category_trusted": true,
   "hours": "48",
   "url": "https://trends.google.com/trending?geo=KE&category=17&hours=48&sort=search-volume",
-  "top_trend": "arsenal vs man utd",
-  "top_trend_volume": "200K+",
-  "top_trend_volume_numeric": 200000,
+  "top_trend": "chelsea vs aston villa",
+  "top_trend_volume": "100K+",
+  "top_trend_volume_numeric": 100000,
   "volume_available_count": 25,
   "volume_status": "available",
   "all_trends": [
     {
       "rank": 1,
-      "title": "arsenal vs man utd",
-      "volume": "200K+",
-      "volume_numeric": 200000,
+      "title": "chelsea vs aston villa",
+      "volume": "100K+",
+      "volume_numeric": 100000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 2,
+      "title": "premier league explains arsenal united penalty",
+      "volume": "5K+",
+      "volume_numeric": 5000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 3,
+      "title": "athletic vs betis",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 4,
+      "title": "arsenal f.c. vs manchester united f.c. standings",
+      "volume": "100K+",
+      "volume_numeric": 100000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 5,
       "title": "deportivo vs real madrid",
       "volume": "20K+",
       "volume_numeric": 20000,
@@ -27,7 +51,7 @@
       "volume_available": true
     },
     {
-      "rank": 3,
+      "rank": 6,
       "title": "deportivo de la coruna vs real madrid standings",
       "volume": "10K+",
       "volume_numeric": 10000,
@@ -35,48 +59,24 @@
       "volume_available": true
     },
     {
-      "rank": 4,
-      "title": "premier league explains arsenal united penalty",
-      "volume": "2K+",
-      "volume_numeric": 2000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 5,
-      "title": "chelsea vs aston villa",
-      "volume": "1K+",
-      "volume_numeric": 1000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 6,
-      "title": "liverpool vs spurs",
-      "volume": "50K+",
-      "volume_numeric": 50000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
       "rank": 7,
-      "title": "sunderland vs palace",
-      "volume": "20K+",
-      "volume_numeric": 20000,
+      "title": "arsenal f.c. vs manchester united f.c.",
+      "volume": "10K+",
+      "volume_numeric": 10000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 8,
-      "title": "barcelona vs real sociedad",
-      "volume": "20K+",
-      "volume_numeric": 20000,
+      "title": "al-nassr vs al kholood",
+      "volume": "10K+",
+      "volume_numeric": 10000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 9,
-      "title": "brighton vs ipswich town",
+      "title": "sunderland a.f.c. vs crystal palace f.c. standings",
       "volume": "10K+",
       "volume_numeric": 10000,
       "volume_source": "label",
@@ -84,41 +84,41 @@
     },
     {
       "rank": 10,
-      "title": "man city vs hull city standings",
-      "volume": "20K+",
-      "volume_numeric": 20000,
+      "title": "famalicão vs porto",
+      "volume": "1K+",
+      "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 11,
-      "title": "nottm forest vs everton",
-      "volume": "10K+",
-      "volume_numeric": 10000,
+      "title": "athletic bilbao vs real betis standings",
+      "volume": "500+",
+      "volume_numeric": 500,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 12,
-      "title": "vinícius júnior",
-      "volume": "500+",
-      "volume_numeric": 500,
+      "title": "chelsea f.c. vs aston villa lineups",
+      "volume": "2K+",
+      "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 13,
-      "title": "saint-pierre milizac vs psg",
-      "volume": "5K+",
-      "volume_numeric": 5000,
+      "title": "al-riyadh vs al-hilal",
+      "volume": "2K+",
+      "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 14,
-      "title": "myles lewis-skelly",
-      "volume": "500+",
-      "volume_numeric": 500,
+      "title": "lakers vs pacers",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
@@ -132,38 +132,70 @@
     },
     {
       "rank": 16,
-      "title": "brentford f.c. vs newcastle united f.c. standings",
-      "volume": "10K+",
-      "volume_numeric": 10000,
+      "title": "trabzonspor vs kocaelispor",
+      "volume": "1K+",
+      "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 17,
-      "title": "charlton vs arsenal",
-      "volume": "5K+",
-      "volume_numeric": 5000,
+      "title": "vinícius júnior",
+      "volume": "1K+",
+      "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 18,
-      "title": "tanzania",
-      "volume": "200+",
-      "volume_numeric": 200,
+      "title": "nottingham forest vs everton f.c. standings",
+      "volume": "2K+",
+      "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 19,
-      "title": "milan vs como",
-      "volume": "5K+",
-      "volume_numeric": 5000,
+      "title": "rio ave vs benfica",
+      "volume": "500+",
+      "volume_numeric": 500,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 20,
+      "title": "al-ittihad vs al-shabab",
+      "volume": "1K+",
+      "volume_numeric": 1000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 21,
+      "title": "brighton & hove albion f.c. vs ipswich town standings",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 22,
+      "title": "rio ngumoha",
+      "volume": "500+",
+      "volume_numeric": 500,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 23,
+      "title": "myles lewis-skelly",
+      "volume": "500+",
+      "volume_numeric": 500,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 24,
       "title": "atalanta bc vs ssc napoli standings",
       "volume": "500+",
       "volume_numeric": 500,
@@ -171,45 +203,13 @@
       "volume_available": true
     },
     {
-      "rank": 21,
-      "title": "leeds united f.c. vs fulham f.c. standings",
-      "volume": "5K+",
-      "volume_numeric": 5000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 22,
-      "title": "afc bournemouth vs coventry city fc standings",
-      "volume": "5K+",
-      "volume_numeric": 5000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 23,
-      "title": "fc barcelona vs real sociedad",
-      "volume": "2K+",
-      "volume_numeric": 2000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 24,
-      "title": "estêvão willian",
-      "volume": "1K+",
-      "volume_numeric": 1000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
       "rank": 25,
-      "title": "real madrid",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "porto fc",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     }
   ],
-  "fetched_at": "2026-12-21T14:09:23.604780+00:00"
+  "fetched_at": "2026-12-22T13:26:49.138268+00:00"
 }

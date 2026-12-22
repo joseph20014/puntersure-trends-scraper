@@ -4,39 +4,39 @@
   "category_trusted": true,
   "hours": "48",
   "url": "https://trends.google.com/trending?geo=DK&category=17&hours=48&sort=search-volume",
-  "top_trend": "marc dal hende",
-  "top_trend_volume": "2K+",
-  "top_trend_volume_numeric": 2000,
+  "top_trend": "preben elkjær",
+  "top_trend_volume": "20K+",
+  "top_trend_volume_numeric": 20000,
   "volume_available_count": 25,
   "volume_status": "available",
   "all_trends": [
     {
       "rank": 1,
-      "title": "marc dal hende",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "preben elkjær",
+      "volume": "20K+",
+      "volume_numeric": 20000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 2,
-      "title": "preben elkjær",
-      "volume": "500+",
-      "volume_numeric": 500,
+      "title": "chido obi",
+      "volume": "1K+",
+      "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 3,
-      "title": "richmond gyamfi",
-      "volume": "200+",
-      "volume_numeric": 200,
+      "title": "peter grønborg",
+      "volume": "1K+",
+      "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 4,
-      "title": "transfer",
+      "title": "william clem",
       "volume": "500+",
       "volume_numeric": 500,
       "volume_source": "label",
@@ -44,23 +44,23 @@
     },
     {
       "rank": 5,
-      "title": "tv2",
-      "volume": "21K+",
-      "volume_numeric": 21000,
+      "title": "dart",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 6,
-      "title": "richarlison",
-      "volume": "100+",
-      "volume_numeric": 100,
+      "title": "jon dahl tomasson",
+      "volume": "2K+",
+      "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 7,
-      "title": "mathias gidsel",
+      "title": "chelsea - aston villa",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
@@ -68,14 +68,6 @@
     },
     {
       "rank": 8,
-      "title": "martin braithwaite",
-      "volume": "1K+",
-      "volume_numeric": 1000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 9,
       "title": "norge ungarn",
       "volume": "2K+",
       "volume_numeric": 2000,
@@ -83,15 +75,15 @@
       "volume_available": true
     },
     {
-      "rank": 10,
-      "title": "victor froholdt",
-      "volume": "5K+",
-      "volume_numeric": 5000,
+      "rank": 9,
+      "title": "mathias gidsel",
+      "volume": "2K+",
+      "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 11,
+      "rank": 10,
       "title": "arsenal - man utd",
       "volume": "5K+",
       "volume_numeric": 5000,
@@ -99,18 +91,26 @@
       "volume_available": true
     },
     {
-      "rank": 12,
-      "title": "norge protest",
+      "rank": 11,
+      "title": "jonas vingegaard",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
+      "rank": 12,
+      "title": "marcus rashford",
+      "volume": "500+",
+      "volume_numeric": 500,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
       "rank": 13,
-      "title": "rasmus højlund",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "transfer",
+      "volume": "500+",
+      "volume_numeric": 500,
       "volume_source": "label",
       "volume_available": true
     },
@@ -124,6 +124,14 @@
     },
     {
       "rank": 15,
+      "title": "richmond gyamfi",
+      "volume": "500+",
+      "volume_numeric": 500,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 16,
       "title": "atalanta - napoli",
       "volume": "2K+",
       "volume_numeric": 2000,
@@ -131,16 +139,8 @@
       "volume_available": true
     },
     {
-      "rank": 16,
-      "title": "barcelona - real sociedad",
-      "volume": "2K+",
-      "volume_numeric": 2000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
       "rank": 17,
-      "title": "sunderland - crystal palace",
+      "title": "norge protest",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
@@ -156,15 +156,15 @@
     },
     {
       "rank": 19,
-      "title": "kif håndbold",
-      "volume": "1K+",
-      "volume_numeric": 1000,
+      "title": "mauricio pochettino",
+      "volume": "100+",
+      "volume_numeric": 100,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 20,
-      "title": "erling haaland",
+      "title": "archie self",
       "volume": "200+",
       "volume_numeric": 200,
       "volume_source": "label",
@@ -172,30 +172,14 @@
     },
     {
       "rank": 21,
-      "title": "liverpool - tottenham",
-      "volume": "2K+",
-      "volume_numeric": 2000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 22,
-      "title": "tadej pogačar",
+      "title": "thomas frank",
       "volume": "1K+",
       "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 23,
-      "title": "roger federer",
-      "volume": "100+",
-      "volume_numeric": 100,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 24,
+      "rank": 22,
       "title": "deportivo vs real madrid",
       "volume": "500+",
       "volume_numeric": 500,
@@ -203,13 +187,29 @@
       "volume_available": true
     },
     {
+      "rank": 23,
+      "title": "nottingham forest - everton",
+      "volume": "500+",
+      "volume_numeric": 500,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 24,
+      "title": "richarlison",
+      "volume": "200+",
+      "volume_numeric": 200,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
       "rank": 25,
-      "title": "brøndby if",
-      "volume": "1K+",
-      "volume_numeric": 1000,
+      "title": "erling haaland",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     }
   ],
-  "fetched_at": "2026-12-21T14:11:34.448187+00:00"
+  "fetched_at": "2026-12-22T13:28:56.553992+00:00"
 }
