@@ -4,14 +4,22 @@
   "category_trusted": true,
   "hours": "48",
   "url": "https://trends.google.com/trending?geo=TZ&category=17&hours=48&sort=search-volume",
-  "top_trend": "chelsea vs aston villa",
-  "top_trend_volume": "20K+",
-  "top_trend_volume_numeric": 20000,
-  "volume_available_count": 25,
+  "top_trend": "liverpool f.c.",
+  "top_trend_volume": "1K+",
+  "top_trend_volume_numeric": 1000,
+  "volume_available_count": 22,
   "volume_status": "available",
   "all_trends": [
     {
       "rank": 1,
+      "title": "liverpool f.c.",
+      "volume": "1K+",
+      "volume_numeric": 1000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 2,
       "title": "chelsea vs aston villa",
       "volume": "20K+",
       "volume_numeric": 20000,
@@ -19,7 +27,31 @@
       "volume_available": true
     },
     {
-      "rank": 2,
+      "rank": 3,
+      "title": "inter vs lazio",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 4,
+      "title": "prem",
+      "volume": "500+",
+      "volume_numeric": 500,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 5,
+      "title": "mamelodi sundowns",
+      "volume": "200+",
+      "volume_numeric": 200,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 6,
       "title": "steve barker",
       "volume": "2K+",
       "volume_numeric": 2000,
@@ -27,31 +59,7 @@
       "volume_available": true
     },
     {
-      "rank": 3,
-      "title": "arsenal vs man utd",
-      "volume": "50K+",
-      "volume_numeric": 50000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 4,
-      "title": "deportivo vs real madrid",
-      "volume": "10K+",
-      "volume_numeric": 10000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 5,
-      "title": "deportivo de la coruna vs real madrid standings",
-      "volume": "5K+",
-      "volume_numeric": 5000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 6,
+      "rank": 7,
       "title": "cr belouizdad",
       "volume": "2K+",
       "volume_numeric": 2000,
@@ -59,7 +67,15 @@
       "volume_available": true
     },
     {
-      "rank": 7,
+      "rank": 8,
+      "title": "sporting cp",
+      "volume": "500+",
+      "volume_numeric": 500,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 9,
       "title": "athletic vs betis",
       "volume": "1K+",
       "volume_numeric": 1000,
@@ -67,15 +83,15 @@
       "volume_available": true
     },
     {
-      "rank": 8,
-      "title": "al-nassr vs al kholood",
-      "volume": "5K+",
-      "volume_numeric": 5000,
+      "rank": 10,
+      "title": "sporting vs estoril",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 9,
+      "rank": 11,
       "title": "chelsea",
       "volume": "1K+",
       "volume_numeric": 1000,
@@ -83,23 +99,23 @@
       "volume_available": true
     },
     {
-      "rank": 10,
-      "title": "celta vs atlético",
-      "volume": "2K+",
-      "volume_numeric": 2000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 11,
-      "title": "athletic bilbao vs real betis standings",
+      "rank": 12,
+      "title": "barnet vs leicester city",
       "volume": "200+",
       "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 12,
+      "rank": 13,
+      "title": "sri lanka vs india",
+      "volume": "500+",
+      "volume_numeric": 500,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 14,
       "title": "al-riyadh vs al-hilal",
       "volume": "1K+",
       "volume_numeric": 1000,
@@ -107,32 +123,16 @@
       "volume_available": true
     },
     {
-      "rank": 13,
-      "title": "orlando pirates",
-      "volume": "2K+",
-      "volume_numeric": 2000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 14,
-      "title": "al-ittihad vs al-shabab",
-      "volume": "500+",
-      "volume_numeric": 500,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
       "rank": 15,
-      "title": "atalanta vs napoli",
-      "volume": "1K+",
-      "volume_numeric": 1000,
+      "title": "arsenal f.c.",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 16,
-      "title": "rio ave vs benfica",
+      "title": "athletic bilbao vs real betis standings",
       "volume": "200+",
       "volume_numeric": 200,
       "volume_source": "label",
@@ -140,15 +140,15 @@
     },
     {
       "rank": 17,
-      "title": "famalicão vs porto",
-      "volume": "200+",
-      "volume_numeric": 200,
+      "title": "al-ittihad vs al-shabab",
+      "volume": "500+",
+      "volume_numeric": 500,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 18,
-      "title": "trabzonspor",
+      "title": "rio ave vs benfica",
       "volume": "200+",
       "volume_numeric": 200,
       "volume_source": "label",
@@ -156,15 +156,15 @@
     },
     {
       "rank": 19,
-      "title": "sunderland a.f.c. vs crystal palace f.c. standings",
-      "volume": "1K+",
-      "volume_numeric": 1000,
+      "title": "famalicão vs porto",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 20,
-      "title": "rio ngumoha",
+      "title": "trabzonspor",
       "volume": "200+",
       "volume_numeric": 200,
       "volume_source": "label",
@@ -172,7 +172,7 @@
     },
     {
       "rank": 21,
-      "title": "trabzonspor vs kocaelispor",
+      "title": "rio ngumoha",
       "volume": "200+",
       "volume_numeric": 200,
       "volume_source": "label",
@@ -180,36 +180,12 @@
     },
     {
       "rank": 22,
-      "title": "real madrid",
-      "volume": "500+",
-      "volume_numeric": 500,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 23,
-      "title": "alavés vs elche",
+      "title": "trabzonspor vs kocaelispor",
       "volume": "200+",
       "volume_numeric": 200,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 24,
-      "title": "la liga",
-      "volume": "200+",
-      "volume_numeric": 200,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 25,
-      "title": "nottingham forest vs everton f.c. standings",
-      "volume": "500+",
-      "volume_numeric": 500,
       "volume_source": "label",
       "volume_available": true
     }
   ],
-  "fetched_at": "2026-12-22T13:27:40.045605+00:00"
+  "fetched_at": "2026-12-23T13:22:25.489121+00:00"
 }

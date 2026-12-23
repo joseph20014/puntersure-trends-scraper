@@ -4,38 +4,46 @@
   "category_trusted": true,
   "hours": "48",
   "url": "https://trends.google.com/trending?geo=NG&category=17&hours=48&sort=search-volume",
-  "top_trend": "chelsea f.c. vs aston villa standings",
-  "top_trend_volume": "100K+",
-  "top_trend_volume_numeric": 100000,
+  "top_trend": "inter vs lazio",
+  "top_trend_volume": "20K+",
+  "top_trend_volume_numeric": 20000,
   "volume_available_count": 25,
   "volume_status": "available",
   "all_trends": [
     {
       "rank": 1,
-      "title": "chelsea f.c. vs aston villa standings",
-      "volume": "100K+",
-      "volume_numeric": 100000,
+      "title": "inter vs lazio",
+      "volume": "20K+",
+      "volume_numeric": 20000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 2,
-      "title": "deportivo vs real madrid",
-      "volume": "50K+",
-      "volume_numeric": 50000,
+      "title": "pele record vs ronaldo goals",
+      "volume": "10K+",
+      "volume_numeric": 10000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 3,
-      "title": "deportivo de la coruna vs real madrid standings",
-      "volume": "50K+",
-      "volume_numeric": 50000,
+      "title": "victor osimhen",
+      "volume": "10K+",
+      "volume_numeric": 10000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 4,
+      "title": "sporting vs estoril",
+      "volume": "5K+",
+      "volume_numeric": 5000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 5,
       "title": "athletic vs betis",
       "volume": "10K+",
       "volume_numeric": 10000,
@@ -43,39 +51,63 @@
       "volume_available": true
     },
     {
-      "rank": 5,
-      "title": "premier league explains arsenal united penalty",
-      "volume": "10K+",
-      "volume_numeric": 10000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
       "rank": 6,
-      "title": "al-riyadh vs al-hilal",
-      "volume": "10K+",
-      "volume_numeric": 10000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 7,
-      "title": "manchester city premier league appeal",
+      "title": "barnet vs leicester city",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
+      "rank": 7,
+      "title": "sivasspor vs samsunspor",
+      "volume": "200+",
+      "volume_numeric": 200,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
       "rank": 8,
-      "title": "famalicão vs porto",
+      "title": "chelsea f.c. vs aston villa standings",
+      "volume": "100K+",
+      "volume_numeric": 100000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 9,
+      "title": "scholes man utd relegation battle",
+      "volume": "1K+",
+      "volume_numeric": 1000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 10,
+      "title": "chelsea fc transfer news",
+      "volume": "200+",
+      "volume_numeric": 200,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 11,
+      "title": "sporting cp",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 12,
+      "title": "manchester city premier league appeal",
       "volume": "5K+",
       "volume_numeric": 5000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 9,
+      "rank": 13,
       "title": "chelsea f.c. vs aston villa lineups",
       "volume": "10K+",
       "volume_numeric": 10000,
@@ -83,7 +115,15 @@
       "volume_available": true
     },
     {
-      "rank": 10,
+      "rank": 14,
+      "title": "famalicão vs porto",
+      "volume": "5K+",
+      "volume_numeric": 5000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 15,
       "title": "athletic bilbao vs real betis standings",
       "volume": "5K+",
       "volume_numeric": 5000,
@@ -91,7 +131,31 @@
       "volume_available": true
     },
     {
-      "rank": 11,
+      "rank": 16,
+      "title": "al-riyadh vs al-hilal",
+      "volume": "10K+",
+      "volume_numeric": 10000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 17,
+      "title": "warriors vs mavericks",
+      "volume": "1K+",
+      "volume_numeric": 1000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 18,
+      "title": "lazio",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 19,
       "title": "al-ittihad vs al-shabab",
       "volume": "5K+",
       "volume_numeric": 5000,
@@ -99,7 +163,15 @@
       "volume_available": true
     },
     {
-      "rank": 12,
+      "rank": 20,
+      "title": "supercoppa italiana",
+      "volume": "1K+",
+      "volume_numeric": 1000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 21,
       "title": "rio ave vs benfica",
       "volume": "2K+",
       "volume_numeric": 2000,
@@ -107,88 +179,16 @@
       "volume_available": true
     },
     {
-      "rank": 13,
-      "title": "victor osimhen",
-      "volume": "500+",
-      "volume_numeric": 500,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 14,
-      "title": "pochettino replacement roberto martinez",
-      "volume": "1K+",
-      "volume_numeric": 1000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 15,
-      "title": "arsenal f.c. vs manchester united f.c. standings",
-      "volume": "100K+",
-      "volume_numeric": 100000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 16,
-      "title": "al-nassr vs al kholood",
-      "volume": "50K+",
-      "volume_numeric": 50000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 17,
-      "title": "chelsea player banned after villa",
-      "volume": "500+",
-      "volume_numeric": 500,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 18,
-      "title": "konyaspor",
-      "volume": "100+",
-      "volume_numeric": 100,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 19,
-      "title": "celta vs atlético",
-      "volume": "10K+",
-      "volume_numeric": 10000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 20,
-      "title": "trabzonspor vs kocaelispor",
-      "volume": "5K+",
-      "volume_numeric": 5000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 21,
-      "title": "lakers vs pacers",
-      "volume": "500+",
-      "volume_numeric": 500,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
       "rank": 22,
-      "title": "saudi super cup",
-      "volume": "5K+",
-      "volume_numeric": 5000,
+      "title": "liverpool f.c.",
+      "volume": "2K+",
+      "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 23,
-      "title": "endrick",
+      "title": "pochettino replacement roberto martinez",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
@@ -196,20 +196,20 @@
     },
     {
       "rank": 24,
-      "title": "tevez farewell match",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "rodri",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 25,
-      "title": "sunderland a.f.c. vs crystal palace f.c. standings",
-      "volume": "10K+",
-      "volume_numeric": 10000,
+      "title": "trabzonspor vs kocaelispor",
+      "volume": "5K+",
+      "volume_numeric": 5000,
       "volume_source": "label",
       "volume_available": true
     }
   ],
-  "fetched_at": "2026-12-22T13:27:14.610287+00:00"
+  "fetched_at": "2026-12-23T13:21:59.245442+00:00"
 }

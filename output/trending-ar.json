@@ -4,38 +4,62 @@
   "category_trusted": true,
   "hours": "48",
   "url": "https://trends.google.com/trending?geo=AR&category=17&hours=48&sort=search-volume",
-  "top_trend": "boxeo",
-  "top_trend_volume": "5K+",
-  "top_trend_volume_numeric": 5000,
+  "top_trend": "warriors - mavericks",
+  "top_trend_volume": "2K+",
+  "top_trend_volume_numeric": 2000,
   "volume_available_count": 25,
   "volume_status": "available",
   "all_trends": [
     {
       "rank": 1,
-      "title": "boxeo",
+      "title": "warriors - mavericks",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 2,
+      "title": "aldo osorio",
+      "volume": "500+",
+      "volume_numeric": 500,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 3,
+      "title": "carlos rotondi",
+      "volume": "200+",
+      "volume_numeric": 200,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 4,
+      "title": "inter milan contra lazio",
+      "volume": "10K+",
+      "volume_numeric": 10000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 5,
+      "title": "entradas river inter miami",
+      "volume": "10K+",
+      "volume_numeric": 10000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 6,
+      "title": "cristian medina",
       "volume": "5K+",
       "volume_numeric": 5000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 2,
-      "title": "ayrton costa",
-      "volume": "2K+",
-      "volume_numeric": 2000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 3,
-      "title": "mauro icardi",
-      "volume": "2K+",
-      "volume_numeric": 2000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 4,
+      "rank": 7,
       "title": "chelsea - aston villa",
       "volume": "20K+",
       "volume_numeric": 20000,
@@ -43,32 +67,8 @@
       "volume_available": true
     },
     {
-      "rank": 5,
-      "title": "carlos tevez",
-      "volume": "100K+",
-      "volume_numeric": 100000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 6,
-      "title": "posiciones de deportivo la coruña contra real madrid",
-      "volume": "50K+",
-      "volume_numeric": 50000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 7,
-      "title": "chelsea contra aston villa",
-      "volume": "10K+",
-      "volume_numeric": 10000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
       "rank": 8,
-      "title": "fausto vera",
+      "title": "milton giménez",
       "volume": "200+",
       "volume_numeric": 200,
       "volume_source": "label",
@@ -76,23 +76,23 @@
     },
     {
       "rank": 9,
-      "title": "juan manuel sara",
-      "volume": "500+",
-      "volume_numeric": 500,
+      "title": "copa argentina 2027",
+      "volume": "20275K+",
+      "volume_numeric": 20275000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 10,
-      "title": "celta de vigo - atlético madrid",
-      "volume": "50K+",
-      "volume_numeric": 50000,
+      "title": "ayrton costa",
+      "volume": "5K+",
+      "volume_numeric": 5000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 11,
-      "title": "lakers - pacers",
+      "title": "alberto poletti",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
@@ -100,7 +100,7 @@
     },
     {
       "rank": 12,
-      "title": "athletic - real betis",
+      "title": "chelsea contra aston villa",
       "volume": "10K+",
       "volume_numeric": 10000,
       "volume_source": "label",
@@ -108,55 +108,55 @@
     },
     {
       "rank": 13,
-      "title": "arsenal - manchester united",
-      "volume": "20K+",
-      "volume_numeric": 20000,
+      "title": "athletic - real betis",
+      "volume": "10K+",
+      "volume_numeric": 10000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 14,
-      "title": "premios olimpia 2026",
-      "volume": "20262K+",
-      "volume_numeric": 20262000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 15,
-      "title": "posiciones de arsenal contra manchester united",
-      "volume": "20K+",
-      "volume_numeric": 20000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 16,
-      "title": "spurs - bucks",
+      "title": "mauro icardi",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
+      "rank": 15,
+      "title": "brian fernández",
+      "volume": "1K+",
+      "volume_numeric": 1000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 16,
+      "title": "thunder - pistons",
+      "volume": "1K+",
+      "volume_numeric": 1000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
       "rank": 17,
-      "title": "ryan giggs",
-      "volume": "5K+",
-      "volume_numeric": 5000,
+      "title": "tiago palacios",
+      "volume": "2K+",
+      "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 18,
-      "title": "evra",
-      "volume": "5K+",
-      "volume_numeric": 5000,
+      "title": "lazio",
+      "volume": "1K+",
+      "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 19,
-      "title": "rio ave - benfica",
+      "title": "lakers - pacers",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
@@ -164,6 +164,38 @@
     },
     {
       "rank": 20,
+      "title": "wizards - raptors",
+      "volume": "500+",
+      "volume_numeric": 500,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 21,
+      "title": "premios olimpia 2026",
+      "volume": "20262K+",
+      "volume_numeric": 20262000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 22,
+      "title": "rio ave - benfica",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 23,
+      "title": "fenerbahçe - 24 erzincanspor",
+      "volume": "1K+",
+      "volume_numeric": 1000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 24,
       "title": "paulo ferrari",
       "volume": "2K+",
       "volume_numeric": 2000,
@@ -171,45 +203,13 @@
       "volume_available": true
     },
     {
-      "rank": 21,
-      "title": "posiciones de celta de vigo contra atlético de madrid",
-      "volume": "10K+",
-      "volume_numeric": 10000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 22,
-      "title": "clippers - nuggets",
-      "volume": "500+",
-      "volume_numeric": 500,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 23,
-      "title": "palermo",
+      "rank": 25,
+      "title": "spurs - bucks",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
-    },
-    {
-      "rank": 24,
-      "title": "al-nassr - al-kholood club",
-      "volume": "10K+",
-      "volume_numeric": 10000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 25,
-      "title": "hijos de tevez",
-      "volume": "10K+",
-      "volume_numeric": 10000,
-      "volume_source": "label",
-      "volume_available": true
     }
   ],
-  "fetched_at": "2026-12-22T13:30:13.214509+00:00"
+  "fetched_at": "2026-12-23T13:25:03.379445+00:00"
 }
