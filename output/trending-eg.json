@@ -4,55 +4,55 @@
   "category_trusted": true,
   "hours": "48",
   "url": "https://trends.google.com/trending?geo=EG&category=17&hours=48&sort=search-volume",
-  "top_trend": "حسام حسن",
-  "top_trend_volume": "2K+",
-  "top_trend_volume_numeric": 2000,
+  "top_trend": "الزمالك ضد طلائع الجيش",
+  "top_trend_volume": "100K+",
+  "top_trend_volume_numeric": 100000,
   "volume_available_count": 25,
   "volume_status": "available",
   "all_trends": [
     {
       "rank": 1,
-      "title": "حسام حسن",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "الزمالك ضد طلائع الجيش",
+      "volume": "100K+",
+      "volume_numeric": 100000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 2,
-      "title": "علي ماهر",
-      "volume": "500+",
-      "volume_numeric": 500,
+      "title": "ترتيبات نادى سموحه – نادى بيراميدز",
+      "volume": "100K+",
+      "volume_numeric": 100000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 3,
-      "title": "ناصر منسي",
-      "volume": "1K+",
-      "volume_numeric": 1000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 4,
-      "title": "طرابزون سبور ضد كوجالي سبور",
+      "title": "الأهلي ضد النصر",
       "volume": "50K+",
       "volume_numeric": 50000,
       "volume_source": "label",
       "volume_available": true
     },
     {
+      "rank": 4,
+      "title": "ترتيبات النادى المصرى – نادى الجونه",
+      "volume": "20K+",
+      "volume_numeric": 20000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
       "rank": 5,
-      "title": "الإنتر ضد لاتسيو",
-      "volume": "10K+",
-      "volume_numeric": 10000,
+      "title": "معتمد جمال",
+      "volume": "20K+",
+      "volume_numeric": 20000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 6,
-      "title": "غزل المحلة ضد المقاولون",
+      "title": "smouha sc vs pyramids fc standings",
       "volume": "10K+",
       "volume_numeric": 10000,
       "volume_source": "label",
@@ -60,15 +60,15 @@
     },
     {
       "rank": 7,
-      "title": "تشيلسي ضد أستون فيلا",
-      "volume": "20K+",
-      "volume_numeric": 20000,
+      "title": "كأس تركيا",
+      "volume": "2K+",
+      "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 8,
-      "title": "game",
+      "title": "كأس مصر",
       "volume": "200+",
       "volume_numeric": 200,
       "volume_source": "label",
@@ -76,63 +76,63 @@
     },
     {
       "rank": 9,
-      "title": "inter vs lazio",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "zamalek vs el gaish",
+      "volume": "20K+",
+      "volume_numeric": 20000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 10,
-      "title": "مهند لاشين",
-      "volume": "500+",
-      "volume_numeric": 500,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 11,
-      "title": "chelsea vs aston villa",
+      "title": "al-ahli vs al-nassr",
       "volume": "10K+",
       "volume_numeric": 10000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 12,
-      "title": "كأس السوبر المصري",
+      "rank": 11,
+      "title": "غلطة سراي ضد muş 1984 muşspor",
       "volume": "5K+",
       "volume_numeric": 5000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 12,
+      "title": "هلال الفردوسي",
+      "volume": "100+",
+      "volume_numeric": 100,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 13,
-      "title": "عمرو قلاوة",
-      "volume": "1K+",
-      "volume_numeric": 1000,
+      "title": "المصري ضد الجونة",
+      "volume": "10K+",
+      "volume_numeric": 10000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 14,
-      "title": "trabzonspor vs kocaelispor standings",
-      "volume": "5K+",
-      "volume_numeric": 5000,
+      "title": "ترتيبات غزل المحلة – نادى المقاولون العرب",
+      "volume": "10K+",
+      "volume_numeric": 10000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 15,
-      "title": "كأس تركيا",
-      "volume": "500+",
-      "volume_numeric": 500,
+      "title": "لويس إنريكي",
+      "volume": "100+",
+      "volume_numeric": 100,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 16,
-      "title": "trabzonspor vs kocaelispor",
+      "title": "الإنتر ضد لاتسيو",
       "volume": "10K+",
       "volume_numeric": 10000,
       "volume_source": "label",
@@ -140,47 +140,47 @@
     },
     {
       "rank": 17,
-      "title": "22 ديسمبر",
-      "volume": "1K+",
-      "volume_numeric": 1000,
+      "title": "ترتيبات بترول أسيوط – نادى انبى",
+      "volume": "5K+",
+      "volume_numeric": 5000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 18,
-      "title": "سماد أبوقير ضد وادي دجلة",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "حسام حسن",
+      "volume": "5K+",
+      "volume_numeric": 5000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 19,
-      "title": "أتلتيك بيلباو ضد ريال بتيس",
+      "title": "زلزال اليوم",
+      "volume": "5K+",
+      "volume_numeric": 5000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 20,
+      "title": "الدوري المصري",
+      "volume": "10K+",
+      "volume_numeric": 10000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 21,
+      "title": "al masry vs el gouna",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 20,
-      "title": "نيمار",
-      "volume": "100+",
-      "volume_numeric": 100,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 21,
-      "title": "قونية سبور",
-      "volume": "1K+",
-      "volume_numeric": 1000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
       "rank": 22,
-      "title": "jannik sinner",
+      "title": "أحمد ياسر ريان",
       "volume": "1K+",
       "volume_numeric": 1000,
       "volume_source": "label",
@@ -188,28 +188,28 @@
     },
     {
       "rank": 23,
-      "title": "supercoppa italiana",
-      "volume": "500+",
-      "volume_numeric": 500,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 24,
-      "title": "طلائع الجيش",
+      "title": "galatasaray vs muş 1984 muşspor",
       "volume": "1K+",
       "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
+      "rank": 24,
+      "title": "inter vs lazio",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
       "rank": 25,
-      "title": "الترجي ضد الجرجيسي",
+      "title": "علي ماهر",
       "volume": "1K+",
       "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     }
   ],
-  "fetched_at": "2026-12-23T13:24:36.881812+00:00"
+  "fetched_at": "2026-12-24T13:15:01.296267+00:00"
 }

@@ -4,39 +4,39 @@
   "category_trusted": true,
   "hours": "48",
   "url": "https://trends.google.com/trending?geo=GH&category=17&hours=48&sort=search-volume",
-  "top_trend": "jérémy doku",
-  "top_trend_volume": "5K+",
-  "top_trend_volume_numeric": 5000,
-  "volume_available_count": 25,
+  "top_trend": "al-ahli vs al-nassr",
+  "top_trend_volume": "20K+",
+  "top_trend_volume_numeric": 20000,
+  "volume_available_count": 21,
   "volume_status": "available",
   "all_trends": [
     {
       "rank": 1,
-      "title": "jérémy doku",
-      "volume": "5K+",
-      "volume_numeric": 5000,
+      "title": "al-ahli vs al-nassr",
+      "volume": "20K+",
+      "volume_numeric": 20000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 2,
-      "title": "cristiano ronaldo",
-      "volume": "5K+",
-      "volume_numeric": 5000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 3,
-      "title": "liverpool f.c.",
+      "title": "jasmine m. jordan",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
+      "rank": 3,
+      "title": "ghana fa cup",
+      "volume": "500+",
+      "volume_numeric": 500,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
       "rank": 4,
-      "title": "jasmine m. jordan",
+      "title": "darwin núñez",
       "volume": "200+",
       "volume_numeric": 200,
       "volume_source": "label",
@@ -44,23 +44,23 @@
     },
     {
       "rank": 5,
-      "title": "chelsea vs aston villa",
-      "volume": "20K+",
-      "volume_numeric": 20000,
+      "title": "hull city a.f.c.",
+      "volume": "100+",
+      "volume_numeric": 100,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 6,
-      "title": "athletic vs betis",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "raphinha",
+      "volume": "100+",
+      "volume_numeric": 100,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 7,
-      "title": "jarrell miller",
+      "title": "galatasaray vs muş 1984 muşspor",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
@@ -68,30 +68,38 @@
     },
     {
       "rank": 8,
-      "title": "warriors vs mavericks",
+      "title": "inter vs lazio",
+      "volume": "5K+",
+      "volume_numeric": 5000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 9,
+      "title": "liverpool f.c.",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 10,
+      "title": "ballon d'or",
       "volume": "200+",
       "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 9,
-      "title": "athletic bilbao vs real betis standings",
-      "volume": "1K+",
-      "volume_numeric": 1000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 10,
-      "title": "floyd mayweather jr.",
-      "volume": "1K+",
-      "volume_numeric": 1000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
       "rank": 11,
+      "title": "clippers vs warriors",
+      "volume": "100+",
+      "volume_numeric": 100,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 12,
       "title": "sporting vs estoril",
       "volume": "500+",
       "volume_numeric": 500,
@@ -99,7 +107,7 @@
       "volume_available": true
     },
     {
-      "rank": 12,
+      "rank": 13,
       "title": "barnet vs leicester city",
       "volume": "500+",
       "volume_numeric": 500,
@@ -107,16 +115,8 @@
       "volume_available": true
     },
     {
-      "rank": 13,
-      "title": "chelsea",
-      "volume": "2K+",
-      "volume_numeric": 2000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
       "rank": 14,
-      "title": "sporting cp",
+      "title": "alejandro gomes rodríguez",
       "volume": "200+",
       "volume_numeric": 200,
       "volume_source": "label",
@@ -124,9 +124,9 @@
     },
     {
       "rank": 15,
-      "title": "manchester city f.c.",
-      "volume": "1K+",
-      "volume_numeric": 1000,
+      "title": "sporting cp",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
@@ -140,46 +140,14 @@
     },
     {
       "rank": 17,
-      "title": "alejandro gomes rodríguez",
-      "volume": "200+",
-      "volume_numeric": 200,
+      "title": "olympiacos vs aek",
+      "volume": "100+",
+      "volume_numeric": 100,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 18,
-      "title": "inter milan",
-      "volume": "200+",
-      "volume_numeric": 200,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 19,
-      "title": "al-riyadh vs al-hilal",
-      "volume": "1K+",
-      "volume_numeric": 1000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 20,
-      "title": "al-ittihad vs al-shabab",
-      "volume": "1K+",
-      "volume_numeric": 1000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 21,
-      "title": "famalicão vs porto",
-      "volume": "500+",
-      "volume_numeric": 500,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 22,
       "title": "ivan toney",
       "volume": "200+",
       "volume_numeric": 200,
@@ -187,29 +155,29 @@
       "volume_available": true
     },
     {
-      "rank": 23,
-      "title": "rio ave vs benfica",
-      "volume": "500+",
-      "volume_numeric": 500,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 24,
-      "title": "chelsea f.c",
-      "volume": "500+",
-      "volume_numeric": 500,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 25,
+      "rank": 19,
       "title": "arsenal f.c.",
       "volume": "200+",
       "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
+    },
+    {
+      "rank": 20,
+      "title": "al-nassr fc",
+      "volume": "100+",
+      "volume_numeric": 100,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 21,
+      "title": "sri lanka vs india",
+      "volume": "100+",
+      "volume_numeric": 100,
+      "volume_source": "label",
+      "volume_available": true
     }
   ],
-  "fetched_at": "2026-12-23T13:24:10.576524+00:00"
+  "fetched_at": "2026-12-24T13:14:34.962355+00:00"
 }
