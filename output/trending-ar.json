@@ -4,31 +4,31 @@
   "category_trusted": true,
   "hours": "48",
   "url": "https://trends.google.com/trending?geo=AR&category=17&hours=48&sort=search-volume",
-  "top_trend": "atleta",
-  "top_trend_volume": "5K+",
-  "top_trend_volume_numeric": 5000,
+  "top_trend": "georgina melatini",
+  "top_trend_volume": "20K+",
+  "top_trend_volume_numeric": 20000,
   "volume_available_count": 25,
   "volume_status": "available",
   "all_trends": [
     {
       "rank": 1,
-      "title": "atleta",
-      "volume": "5K+",
-      "volume_numeric": 5000,
+      "title": "georgina melatini",
+      "volume": "20K+",
+      "volume_numeric": 20000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 2,
-      "title": "alberto poletti",
-      "volume": "5K+",
-      "volume_numeric": 5000,
+      "title": "christian horner",
+      "volume": "2K+",
+      "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 3,
-      "title": "lakers - nuggets",
+      "title": "juan román riquelme",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
@@ -36,7 +36,7 @@
     },
     {
       "rank": 4,
-      "title": "nicolás otamendi",
+      "title": "exequiel palacios",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
@@ -44,15 +44,15 @@
     },
     {
       "rank": 5,
-      "title": "murió georgina melatini",
-      "volume": "1K+",
-      "volume_numeric": 1000,
+      "title": "faustino oro",
+      "volume": "5K+",
+      "volume_numeric": 5000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 6,
-      "title": "clippers - warriors",
+      "title": "jake paul",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
@@ -61,37 +61,61 @@
     {
       "rank": 7,
       "title": "tomás aranda",
-      "volume": "200+",
-      "volume_numeric": 200,
+      "volume": "2K+",
+      "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 8,
-      "title": "inter - lazio",
-      "volume": "20K+",
-      "volume_numeric": 20000,
+      "title": "lakers - nuggets",
+      "volume": "2K+",
+      "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 9,
-      "title": "miguel merentiel",
+      "title": "nicolás otamendi",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 10,
+      "title": "clippers - warriors",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 11,
+      "title": "copa sudamericana",
       "volume": "1K+",
       "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 10,
-      "title": "entradas river inter miami",
-      "volume": "10K+",
-      "volume_numeric": 10000,
+      "rank": 12,
+      "title": "fabricio bustos",
+      "volume": "500+",
+      "volume_numeric": 500,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 11,
+      "rank": 13,
+      "title": "anaclet wamba",
+      "volume": "500+",
+      "volume_numeric": 500,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 14,
       "title": "álex arce",
       "volume": "2K+",
       "volume_numeric": 2000,
@@ -99,32 +123,8 @@
       "volume_available": true
     },
     {
-      "rank": 12,
-      "title": "mauricio pochettino",
-      "volume": "1K+",
-      "volume_numeric": 1000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 13,
-      "title": "inter milan contra lazio",
-      "volume": "10K+",
-      "volume_numeric": 10000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 14,
-      "title": "bet365",
-      "volume": "365500+",
-      "volume_numeric": 365500,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
       "rank": 15,
-      "title": "nets - spurs",
+      "title": "miguel merentiel",
       "volume": "1K+",
       "volume_numeric": 1000,
       "volume_source": "label",
@@ -132,33 +132,33 @@
     },
     {
       "rank": 16,
-      "title": "betsson",
-      "volume": "500+",
-      "volume_numeric": 500,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 17,
-      "title": "faustino oro",
+      "title": "mauricio pochettino",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
+      "rank": 17,
+      "title": "al nassr",
+      "volume": "5K+",
+      "volume_numeric": 5000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
       "rank": 18,
-      "title": "russell hoult",
-      "volume": "500+",
-      "volume_numeric": 500,
+      "title": "eduardo domínguez",
+      "volume": "1K+",
+      "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 19,
-      "title": "al nassr",
-      "volume": "5K+",
-      "volume_numeric": 5000,
+      "title": "leandro bolmaro",
+      "volume": "1K+",
+      "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
@@ -172,25 +172,25 @@
     },
     {
       "rank": 21,
-      "title": "cristian medina",
-      "volume": "5K+",
-      "volume_numeric": 5000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 22,
-      "title": "enzo díaz",
+      "title": "nets - spurs",
       "volume": "1K+",
       "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
+      "rank": 22,
+      "title": "copa de turquía",
+      "volume": "200+",
+      "volume_numeric": 200,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
       "rank": 23,
-      "title": "warriors - mavericks",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "acf fiorentina",
+      "volume": "1K+",
+      "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
@@ -204,12 +204,12 @@
     },
     {
       "rank": 25,
-      "title": "acf fiorentina",
-      "volume": "1K+",
-      "volume_numeric": 1000,
+      "title": "200+ arrow_upward 50%",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     }
   ],
-  "fetched_at": "2026-12-24T13:15:27.640105+00:00"
+  "fetched_at": "2026-12-25T13:04:10.582725+00:00"
 }

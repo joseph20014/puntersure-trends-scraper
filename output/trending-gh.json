@@ -4,23 +4,23 @@
   "category_trusted": true,
   "hours": "48",
   "url": "https://trends.google.com/trending?geo=GH&category=17&hours=48&sort=search-volume",
-  "top_trend": "al-ahli vs al-nassr",
-  "top_trend_volume": "20K+",
-  "top_trend_volume_numeric": 20000,
-  "volume_available_count": 21,
+  "top_trend": "jordan ayew",
+  "top_trend_volume": "500+",
+  "top_trend_volume_numeric": 500,
+  "volume_available_count": 19,
   "volume_status": "available",
   "all_trends": [
     {
       "rank": 1,
-      "title": "al-ahli vs al-nassr",
-      "volume": "20K+",
-      "volume_numeric": 20000,
+      "title": "jordan ayew",
+      "volume": "500+",
+      "volume_numeric": 500,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 2,
-      "title": "jasmine m. jordan",
+      "title": "ghana fa cup",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
@@ -28,33 +28,33 @@
     },
     {
       "rank": 3,
-      "title": "ghana fa cup",
+      "title": "vinícius júnior",
+      "volume": "1K+",
+      "volume_numeric": 1000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 4,
+      "title": "bail",
+      "volume": "5K+",
+      "volume_numeric": 5000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 5,
+      "title": "richarlison",
       "volume": "500+",
       "volume_numeric": 500,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 4,
-      "title": "darwin núñez",
-      "volume": "200+",
-      "volume_numeric": 200,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 5,
-      "title": "hull city a.f.c.",
-      "volume": "100+",
-      "volume_numeric": 100,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
       "rank": 6,
       "title": "raphinha",
-      "volume": "100+",
-      "volume_numeric": 100,
+      "volume": "1K+",
+      "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
@@ -68,22 +68,54 @@
     },
     {
       "rank": 8,
-      "title": "inter vs lazio",
+      "title": "hull city a.f.c.",
+      "volume": "500+",
+      "volume_numeric": 500,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 9,
+      "title": "accra",
+      "volume": "1K+",
+      "volume_numeric": 1000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 10,
+      "title": "luis enrique",
+      "volume": "1K+",
+      "volume_numeric": 1000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 11,
+      "title": "ghana haiti play-off morocco",
+      "volume": "200+",
+      "volume_numeric": 200,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 12,
+      "title": "al nassr",
       "volume": "5K+",
       "volume_numeric": 5000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 9,
-      "title": "liverpool f.c.",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "rank": 13,
+      "title": "jake paul",
+      "volume": "100+",
+      "volume_numeric": 100,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 10,
+      "rank": 14,
       "title": "ballon d'or",
       "volume": "200+",
       "volume_numeric": 200,
@@ -91,40 +123,8 @@
       "volume_available": true
     },
     {
-      "rank": 11,
-      "title": "clippers vs warriors",
-      "volume": "100+",
-      "volume_numeric": 100,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 12,
-      "title": "sporting vs estoril",
-      "volume": "500+",
-      "volume_numeric": 500,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 13,
-      "title": "barnet vs leicester city",
-      "volume": "500+",
-      "volume_numeric": 500,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 14,
-      "title": "alejandro gomes rodríguez",
-      "volume": "200+",
-      "volume_numeric": 200,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
       "rank": 15,
-      "title": "sporting cp",
+      "title": "darwin núñez",
       "volume": "200+",
       "volume_numeric": 200,
       "volume_source": "label",
@@ -132,15 +132,15 @@
     },
     {
       "rank": 16,
-      "title": "lazio",
-      "volume": "200+",
-      "volume_numeric": 200,
+      "title": "trabzonspor vs sebat gençlikspor",
+      "volume": "100+",
+      "volume_numeric": 100,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 17,
-      "title": "olympiacos vs aek",
+      "title": "david beckham",
       "volume": "100+",
       "volume_numeric": 100,
       "volume_source": "label",
@@ -148,36 +148,20 @@
     },
     {
       "rank": 18,
-      "title": "ivan toney",
-      "volume": "200+",
-      "volume_numeric": 200,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 19,
-      "title": "arsenal f.c.",
-      "volume": "200+",
-      "volume_numeric": 200,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 20,
-      "title": "al-nassr fc",
+      "title": "clippers vs warriors",
       "volume": "100+",
       "volume_numeric": 100,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 21,
-      "title": "sri lanka vs india",
+      "rank": 19,
+      "title": "olympiacos vs aek",
       "volume": "100+",
       "volume_numeric": 100,
       "volume_source": "label",
       "volume_available": true
     }
   ],
-  "fetched_at": "2026-12-24T13:14:34.962355+00:00"
+  "fetched_at": "2026-12-25T13:03:19.070034+00:00"
 }
