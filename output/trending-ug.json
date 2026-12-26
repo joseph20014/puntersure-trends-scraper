@@ -4,23 +4,23 @@
   "category_trusted": true,
   "hours": "48",
   "url": "https://trends.google.com/trending?geo=UG&category=17&hours=48&sort=search-volume",
-  "top_trend": "kobbie mainoo",
-  "top_trend_volume": "2K+",
-  "top_trend_volume_numeric": 2000,
+  "top_trend": "aston villa vs leeds",
+  "top_trend_volume": "10K+",
+  "top_trend_volume_numeric": 10000,
   "volume_available_count": 25,
   "volume_status": "available",
   "all_trends": [
     {
       "rank": 1,
-      "title": "kobbie mainoo",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "aston villa vs leeds",
+      "volume": "10K+",
+      "volume_numeric": 10000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 2,
-      "title": "trabzonspor vs sebat gençlikspor",
+      "title": "arsenal football",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
@@ -28,14 +28,70 @@
     },
     {
       "rank": 3,
+      "title": "bolton vs burnley",
+      "volume": "200+",
+      "volume_numeric": 200,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 4,
+      "title": "club brugge vs charleroi",
+      "volume": "200+",
+      "volume_numeric": 200,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 5,
+      "title": "old trafford",
+      "volume": "500+",
+      "volume_numeric": 500,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 6,
+      "title": "arsenal crystal palace squad news",
+      "volume": "200+",
+      "volume_numeric": 200,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 7,
       "title": "lamine yamal",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 8,
+      "title": "sc villa",
       "volume": "1K+",
       "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 4,
+      "rank": 9,
+      "title": "kobbie mainoo",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 10,
+      "title": "trabzonspor vs sebat gençlikspor",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 11,
       "title": "hull city a.f.c.",
       "volume": "2K+",
       "volume_numeric": 2000,
@@ -43,64 +99,8 @@
       "volume_available": true
     },
     {
-      "rank": 5,
-      "title": "merry christmas",
-      "volume": "1K+",
-      "volume_numeric": 1000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 6,
-      "title": "vinicius jr january transfer rumors",
-      "volume": "5K+",
-      "volume_numeric": 5000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 7,
-      "title": "sc villa",
-      "volume": "200+",
-      "volume_numeric": 200,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 8,
-      "title": "matthijs de ligt",
-      "volume": "100+",
-      "volume_numeric": 100,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 9,
-      "title": "al-ahli vs al-nassr",
-      "volume": "10K+",
-      "volume_numeric": 10000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 10,
-      "title": "arsenal football",
-      "volume": "200+",
-      "volume_numeric": 200,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 11,
-      "title": "galatasaray vs muş 1984 muşspor",
-      "volume": "2K+",
-      "volume_numeric": 2000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
       "rank": 12,
-      "title": "beşiktaş vs eskişehirspor",
+      "title": "enzo maresca",
       "volume": "1K+",
       "volume_numeric": 1000,
       "volume_source": "label",
@@ -108,23 +108,23 @@
     },
     {
       "rank": 13,
-      "title": "bruno fernandes",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "matthijs de ligt",
+      "volume": "500+",
+      "volume_numeric": 500,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 14,
-      "title": "antonio nusa",
-      "volume": "1K+",
-      "volume_numeric": 1000,
+      "title": "lakers vs 76ers",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 15,
-      "title": "david beckham",
+      "title": "vinicius jr january transfer rumors",
       "volume": "1K+",
       "volume_numeric": 1000,
       "volume_source": "label",
@@ -132,31 +132,31 @@
     },
     {
       "rank": 16,
-      "title": "darwin núñez",
-      "volume": "500+",
-      "volume_numeric": 500,
+      "title": "diego forlán",
+      "volume": "100+",
+      "volume_numeric": 100,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 17,
-      "title": "al nassr",
-      "volume": "2K+",
-      "volume_numeric": 2000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 18,
-      "title": "pyramids fc",
+      "title": "beşiktaş vs eskişehirspor",
       "volume": "1K+",
       "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
+      "rank": 18,
+      "title": "knicks vs spurs",
+      "volume": "200+",
+      "volume_numeric": 200,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
       "rank": 19,
-      "title": "ethan nwaneri",
+      "title": "mikel arteta",
       "volume": "500+",
       "volume_numeric": 500,
       "volume_source": "label",
@@ -172,9 +172,9 @@
     },
     {
       "rank": 21,
-      "title": "olympiacos vs aek",
-      "volume": "500+",
-      "volume_numeric": 500,
+      "title": "celtics vs heat",
+      "volume": "100+",
+      "volume_numeric": 100,
       "volume_source": "label",
       "volume_available": true
     },
@@ -204,12 +204,12 @@
     },
     {
       "rank": 25,
-      "title": "zamalek",
-      "volume": "200+",
-      "volume_numeric": 200,
+      "title": "ceramica cleopatra vs al ahly",
+      "volume": "100+",
+      "volume_numeric": 100,
       "volume_source": "label",
       "volume_available": true
     }
   ],
-  "fetched_at": "2026-12-25T13:01:58.896620+00:00"
+  "fetched_at": "2026-12-26T12:24:43.724708+00:00"
 }

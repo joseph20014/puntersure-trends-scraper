@@ -4,95 +4,95 @@
   "category_trusted": true,
   "hours": "48",
   "url": "https://trends.google.com/trending?geo=KE&category=17&hours=48&sort=search-volume",
-  "top_trend": "chelsea agreed transfer 2027",
-  "top_trend_volume": "2027500+",
-  "top_trend_volume_numeric": 2027500,
+  "top_trend": "aston villa vs leeds",
+  "top_trend_volume": "10K+",
+  "top_trend_volume_numeric": 10000,
   "volume_available_count": 25,
   "volume_status": "available",
   "all_trends": [
     {
       "rank": 1,
-      "title": "chelsea agreed transfer 2027",
-      "volume": "2027500+",
-      "volume_numeric": 2027500,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 2,
-      "title": "victor wanyama",
-      "volume": "200+",
-      "volume_numeric": 200,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 3,
-      "title": "al-ahli vs al-nassr",
+      "title": "aston villa vs leeds",
       "volume": "10K+",
       "volume_numeric": 10000,
       "volume_source": "label",
       "volume_available": true
     },
     {
+      "rank": 2,
+      "title": "tottenham vs bournemouth",
+      "volume": "1K+",
+      "volume_numeric": 1000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 3,
+      "title": "victor wanyama",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
       "rank": 4,
-      "title": "benni mccarthy",
+      "title": "everton vs sunderland",
+      "volume": "500+",
+      "volume_numeric": 500,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 5,
+      "title": "bolton vs burnley",
+      "volume": "200+",
+      "volume_numeric": 200,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 6,
+      "title": "sheffield united vs middlesbrough",
       "volume": "100+",
       "volume_numeric": 100,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 5,
-      "title": "trabzonspor vs sebat gençlikspor",
-      "volume": "1K+",
-      "volume_numeric": 1000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 6,
-      "title": "hull city a.f.c.",
-      "volume": "1K+",
-      "volume_numeric": 1000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
       "rank": 7,
-      "title": "galatasaray vs muş 1984 muşspor",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "fulham vs brighton",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 8,
-      "title": "bruno fernandes",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "preston vs derby prediction",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 9,
-      "title": "arsenal transfer news",
-      "volume": "1K+",
-      "volume_numeric": 1000,
+      "title": "newcastle vs man city",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 10,
-      "title": "al nassr",
-      "volume": "5K+",
-      "volume_numeric": 5000,
+      "title": "chelsea transfer news",
+      "volume": "100+",
+      "volume_numeric": 100,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 11,
-      "title": "lamine yamal",
+      "title": "crawley vs gillingham",
       "volume": "200+",
       "volume_numeric": 200,
       "volume_source": "label",
@@ -100,55 +100,55 @@
     },
     {
       "rank": 12,
-      "title": "talanta sport city stadium tickets",
-      "volume": "500+",
-      "volume_numeric": 500,
+      "title": "salford city vs grimsby town",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 13,
-      "title": "david beckham",
-      "volume": "500+",
-      "volume_numeric": 500,
+      "title": "dundee vs st mirren",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 14,
-      "title": "india vs sri lanka",
+      "title": "peterborough vs wycombe",
+      "volume": "200+",
+      "volume_numeric": 200,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 15,
+      "title": "lakers vs 76ers",
       "volume": "1K+",
       "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 15,
-      "title": "tottenham vs bournemouth",
+      "rank": 16,
+      "title": "bristol rovers vs walsall prediction",
       "volume": "100+",
       "volume_numeric": 100,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 16,
-      "title": "beşiktaş vs eskişehirspor",
-      "volume": "200+",
-      "volume_numeric": 200,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
       "rank": 17,
-      "title": "darwin núñez",
-      "volume": "200+",
-      "volume_numeric": 200,
+      "title": "hull city vs liverpool",
+      "volume": "1K+",
+      "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 18,
-      "title": "jake paul",
+      "title": "falkirk vs dundee united",
       "volume": "100+",
       "volume_numeric": 100,
       "volume_source": "label",
@@ -156,7 +156,7 @@
     },
     {
       "rank": 19,
-      "title": "clippers vs warriors",
+      "title": "warriors vs nuggets",
       "volume": "500+",
       "volume_numeric": 500,
       "volume_source": "label",
@@ -164,31 +164,31 @@
     },
     {
       "rank": 20,
-      "title": "ceramica cleopatra vs al ahly",
-      "volume": "200+",
-      "volume_numeric": 200,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 21,
-      "title": "antonio nusa",
-      "volume": "200+",
-      "volume_numeric": 200,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 22,
-      "title": "olympiacos vs aek",
+      "title": "knicks vs spurs",
       "volume": "1K+",
       "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
+      "rank": 21,
+      "title": "chelsea agreed transfer 2027",
+      "volume": "20271K+",
+      "volume_numeric": 20271000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 22,
+      "title": "lamine yamal",
+      "volume": "500+",
+      "volume_numeric": 500,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
       "rank": 23,
-      "title": "pyramids fc",
+      "title": "benni mccarthy harambee stars exit",
       "volume": "500+",
       "volume_numeric": 500,
       "volume_source": "label",
@@ -196,20 +196,20 @@
     },
     {
       "rank": 24,
-      "title": "kobbie mainoo",
-      "volume": "200+",
-      "volume_numeric": 200,
+      "title": "trabzonspor vs sebat gençlikspor",
+      "volume": "1K+",
+      "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 25,
-      "title": "zamalek",
+      "title": "celtics vs heat",
       "volume": "500+",
       "volume_numeric": 500,
       "volume_source": "label",
       "volume_available": true
     }
   ],
-  "fetched_at": "2026-12-25T13:00:41.694522+00:00"
+  "fetched_at": "2026-12-26T12:23:24.798034+00:00"
 }

@@ -4,31 +4,31 @@
   "category_trusted": true,
   "hours": "48",
   "url": "https://trends.google.com/trending?geo=ZA&category=17&hours=48&sort=search-volume",
-  "top_trend": "clarence munyai",
-  "top_trend_volume": "2K+",
-  "top_trend_volume_numeric": 2000,
+  "top_trend": "south africa vs england",
+  "top_trend_volume": "50K+",
+  "top_trend_volume_numeric": 50000,
   "volume_available_count": 25,
   "volume_status": "available",
   "all_trends": [
     {
       "rank": 1,
-      "title": "clarence munyai",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "south africa vs england",
+      "volume": "50K+",
+      "volume_numeric": 50000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 2,
-      "title": "pieter-steph du toit",
-      "volume": "5K+",
-      "volume_numeric": 5000,
+      "title": "clarence munyai",
+      "volume": "20K+",
+      "volume_numeric": 20000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 3,
-      "title": "jake paul",
+      "title": "aston villa vs leeds",
       "volume": "5K+",
       "volume_numeric": 5000,
       "volume_source": "label",
@@ -37,14 +37,14 @@
     {
       "rank": 4,
       "title": "percy tau arthur sales mamelodi sundowns",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "volume": "5K+",
+      "volume_numeric": 5000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 5,
-      "title": "malibongwe khoza",
+      "title": "thapelo morena",
       "volume": "5K+",
       "volume_numeric": 5000,
       "volume_source": "label",
@@ -52,7 +52,7 @@
     },
     {
       "rank": 6,
-      "title": "gayton mckenzie lightning strike warning",
+      "title": "kagisho dikgacoi hardrock appointment",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
@@ -60,15 +60,15 @@
     },
     {
       "rank": 7,
-      "title": "mbekezeli mbokazi",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "mandla ncikazi premier soccer league",
+      "volume": "5K+",
+      "volume_numeric": 5000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 8,
-      "title": "former chiefs keeper leaves eswatini",
+      "title": "boxing day",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
@@ -76,31 +76,31 @@
     },
     {
       "rank": 9,
-      "title": "olwethu makhanya",
-      "volume": "200+",
-      "volume_numeric": 200,
+      "title": "pieter-steph du toit",
+      "volume": "5K+",
+      "volume_numeric": 5000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 10,
-      "title": "al-ahli vs al-nassr",
-      "volume": "50K+",
-      "volume_numeric": 50000,
+      "title": "lakers vs 76ers",
+      "volume": "2K+",
+      "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 11,
-      "title": "injury",
-      "volume": "200+",
-      "volume_numeric": 200,
+      "title": "club brugge vs charleroi",
+      "volume": "500+",
+      "volume_numeric": 500,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 12,
-      "title": "south africa women's national football team",
+      "title": "teko modise",
       "volume": "1K+",
       "volume_numeric": 1000,
       "volume_source": "label",
@@ -108,108 +108,108 @@
     },
     {
       "rank": 13,
-      "title": "ceramica cleopatra fc vs al ahly sc standings",
-      "volume": "5K+",
-      "volume_numeric": 5000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 14,
-      "title": "cricket",
-      "volume": "5K+",
-      "volume_numeric": 5000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 15,
-      "title": "ferrari new team principal candidate",
+      "title": "sone aluko ipswich town",
       "volume": "500+",
       "volume_numeric": 500,
       "volume_source": "label",
       "volume_available": true
     },
     {
+      "rank": 14,
+      "title": "kai wayne rooney",
+      "volume": "500+",
+      "volume_numeric": 500,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 15,
+      "title": "takalani mazhamba",
+      "volume": "1K+",
+      "volume_numeric": 1000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
       "rank": 16,
-      "title": "smouha sc vs pyramids fc standings",
+      "title": "david bedingham",
+      "volume": "1K+",
+      "volume_numeric": 1000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 17,
+      "title": "bolton vs burnley",
+      "volume": "200+",
+      "volume_numeric": 200,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 18,
+      "title": "aiden markram",
+      "volume": "500+",
+      "volume_numeric": 500,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 19,
+      "title": "what is boxing day",
       "volume": "10K+",
       "volume_numeric": 10000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 17,
-      "title": "khanyisa mayo",
-      "volume": "5K+",
-      "volume_numeric": 5000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 18,
-      "title": "relebohile mofokeng belgian pro league",
-      "volume": "2K+",
-      "volume_numeric": 2000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 19,
-      "title": "trabzonspor vs sebat gençlikspor",
-      "volume": "2K+",
-      "volume_numeric": 2000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
       "rank": 20,
-      "title": "galatasaray vs muş 1984 muşspor",
-      "volume": "5K+",
-      "volume_numeric": 5000,
+      "title": "siya kolisi",
+      "volume": "10K+",
+      "volume_numeric": 10000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 21,
-      "title": "pirates chiefs coca cola partnership",
-      "volume": "5K+",
-      "volume_numeric": 5000,
+      "title": "fernando alonso",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 22,
-      "title": "merry xmas",
-      "volume": "500+",
-      "volume_numeric": 500,
+      "title": "sheffield united vs middlesbrough",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 23,
-      "title": "india vs sri lanka",
-      "volume": "5K+",
-      "volume_numeric": 5000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 24,
-      "title": "jude bellingham",
+      "title": "darwin núñez",
       "volume": "500+",
       "volume_numeric": 500,
       "volume_source": "label",
       "volume_available": true
     },
     {
+      "rank": 24,
+      "title": "everton vs sunderland",
+      "volume": "200+",
+      "volume_numeric": 200,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
       "rank": 25,
-      "title": "al ahly",
-      "volume": "1K+",
-      "volume_numeric": 1000,
+      "title": "tottenham vs bournemouth",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     }
   ],
-  "fetched_at": "2026-12-25T13:02:24.588292+00:00"
+  "fetched_at": "2026-12-26T12:25:09.971906+00:00"
 }

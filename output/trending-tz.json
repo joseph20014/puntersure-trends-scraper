@@ -4,30 +4,46 @@
   "category_trusted": true,
   "hours": "48",
   "url": "https://trends.google.com/trending?geo=TZ&category=17&hours=48&sort=search-volume",
-  "top_trend": "yanga vs dodoma jiji",
-  "top_trend_volume": "5K+",
-  "top_trend_volume_numeric": 5000,
-  "volume_available_count": 15,
+  "top_trend": "aston villa vs leeds",
+  "top_trend_volume": "1K+",
+  "top_trend_volume_numeric": 1000,
+  "volume_available_count": 14,
   "volume_status": "available",
   "all_trends": [
     {
       "rank": 1,
-      "title": "yanga vs dodoma jiji",
-      "volume": "5K+",
-      "volume_numeric": 5000,
+      "title": "aston villa vs leeds",
+      "volume": "1K+",
+      "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 2,
-      "title": "al-ahli vs al-nassr",
-      "volume": "5K+",
-      "volume_numeric": 5000,
+      "title": "juventus f.c.",
+      "volume": "1K+",
+      "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 3,
+      "title": "usm alger vs mc alger",
+      "volume": "1K+",
+      "volume_numeric": 1000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 4,
+      "title": "soccer",
+      "volume": "500+",
+      "volume_numeric": 500,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 5,
       "title": "ceramica cleopatra fc vs al ahly sc standings",
       "volume": "2K+",
       "volume_numeric": 2000,
@@ -35,32 +51,16 @@
       "volume_available": true
     },
     {
-      "rank": 4,
-      "title": "zamalek vs el gaish",
-      "volume": "2K+",
-      "volume_numeric": 2000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 5,
-      "title": "raphinha",
-      "volume": "500+",
-      "volume_numeric": 500,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
       "rank": 6,
-      "title": "azam f.c.",
-      "volume": "1K+",
-      "volume_numeric": 1000,
+      "title": "fabrizio romano",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 7,
-      "title": "rs berkane vs widad témara standings",
+      "title": "yanga dodoma jiji fc match",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
@@ -68,31 +68,31 @@
     },
     {
       "rank": 8,
-      "title": "vinícius júnior",
-      "volume": "200+",
-      "volume_numeric": 200,
+      "title": "luis enrique",
+      "volume": "500+",
+      "volume_numeric": 500,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 9,
-      "title": "galatasaray vs muş 1984 muşspor",
+      "title": "raphinha",
+      "volume": "500+",
+      "volume_numeric": 500,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 10,
+      "title": "azam f.c.",
       "volume": "1K+",
       "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 10,
-      "title": "ivan toney",
-      "volume": "200+",
-      "volume_numeric": 200,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
       "rank": 11,
-      "title": "trabzonspor vs sebat gençlikspor",
+      "title": "vinícius júnior",
       "volume": "200+",
       "volume_numeric": 200,
       "volume_source": "label",
@@ -108,22 +108,14 @@
     },
     {
       "rank": 13,
-      "title": "luis enrique",
-      "volume": "100+",
-      "volume_numeric": 100,
+      "title": "trabzonspor vs sebat gençlikspor",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 14,
-      "title": "smouha vs pyramids",
-      "volume": "500+",
-      "volume_numeric": 500,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 15,
       "title": "raja ca vs wydad ac",
       "volume": "100+",
       "volume_numeric": 100,
@@ -131,5 +123,5 @@
       "volume_available": true
     }
   ],
-  "fetched_at": "2026-12-25T13:01:33.267670+00:00"
+  "fetched_at": "2026-12-26T12:24:17.509852+00:00"
 }
