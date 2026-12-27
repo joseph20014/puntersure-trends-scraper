@@ -4,47 +4,47 @@
   "category_trusted": true,
   "hours": "48",
   "url": "https://trends.google.com/trending?geo=GH&category=17&hours=48&sort=search-volume",
-  "top_trend": "aston villa vs leeds",
-  "top_trend_volume": "2K+",
-  "top_trend_volume_numeric": 2000,
+  "top_trend": "newcastle vs man city",
+  "top_trend_volume": "20K+",
+  "top_trend_volume_numeric": 20000,
   "volume_available_count": 25,
   "volume_status": "available",
   "all_trends": [
     {
       "rank": 1,
-      "title": "aston villa vs leeds",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "newcastle vs man city",
+      "volume": "20K+",
+      "volume_numeric": 20000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 2,
-      "title": "eden hazard",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "hull vs liverpool",
+      "volume": "10K+",
+      "volume_numeric": 10000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 3,
-      "title": "soccer",
-      "volume": "1K+",
-      "volume_numeric": 1000,
+      "title": "aston villa vs leeds",
+      "volume": "10K+",
+      "volume_numeric": 10000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 4,
-      "title": "lakers vs 76ers",
-      "volume": "1K+",
-      "volume_numeric": 1000,
+      "title": "spurs vs bournemouth",
+      "volume": "10K+",
+      "volume_numeric": 10000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 5,
-      "title": "lionel messi",
+      "title": "ghana national football team",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
@@ -52,7 +52,7 @@
     },
     {
       "rank": 6,
-      "title": "jordan ayew",
+      "title": "gianluigi donnarumma",
       "volume": "1K+",
       "volume_numeric": 1000,
       "volume_source": "label",
@@ -60,95 +60,95 @@
     },
     {
       "rank": 7,
-      "title": "warriors vs nuggets",
-      "volume": "200+",
-      "volume_numeric": 200,
+      "title": "ipswich town vs brentford",
+      "volume": "2K+",
+      "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 8,
-      "title": "christmas wishes",
-      "volume": "1K+",
-      "volume_numeric": 1000,
+      "title": "jorge jesus",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 9,
-      "title": "ghana haiti play-off morocco",
-      "volume": "1K+",
-      "volume_numeric": 1000,
+      "title": "ibrahim rabbaj",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 10,
-      "title": "knicks vs spurs",
-      "volume": "500+",
-      "volume_numeric": 500,
+      "title": "asante kotoko",
+      "volume": "100+",
+      "volume_numeric": 100,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 11,
-      "title": "clarence munyai",
-      "volume": "200+",
-      "volume_numeric": 200,
+      "title": "vision vs asante kotoko",
+      "volume": "2K+",
+      "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 12,
-      "title": "richarlison",
-      "volume": "1K+",
-      "volume_numeric": 1000,
+      "title": "fulham vs brighton",
+      "volume": "2K+",
+      "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 13,
-      "title": "ghana national football team",
-      "volume": "100+",
-      "volume_numeric": 100,
+      "title": "everton vs sunderland",
+      "volume": "2K+",
+      "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 14,
-      "title": "vinícius júnior",
-      "volume": "1K+",
-      "volume_numeric": 1000,
+      "title": "eden hazard",
+      "volume": "2K+",
+      "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 15,
-      "title": "raphinha",
+      "title": "soccer",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 16,
+      "title": "lionel messi",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 17,
+      "title": "lakers vs 76ers",
       "volume": "1K+",
       "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 16,
-      "title": "celtics vs heat",
-      "volume": "200+",
-      "volume_numeric": 200,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 17,
-      "title": "ballon d'or",
-      "volume": "100+",
-      "volume_numeric": 100,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
       "rank": 18,
-      "title": "hull city a.f.c.",
+      "title": "clarence munyai",
       "volume": "500+",
       "volume_numeric": 500,
       "volume_source": "label",
@@ -156,60 +156,60 @@
     },
     {
       "rank": 19,
-      "title": "port city fc football vs swedru all blacks standings",
+      "title": "knicks vs spurs",
+      "volume": "500+",
+      "volume_numeric": 500,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 20,
+      "title": "west ham vs norwich city",
       "volume": "200+",
       "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 20,
-      "title": "nba",
-      "volume": "100+",
-      "volume_numeric": 100,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
       "rank": 21,
-      "title": "accra hearts of oak s.c.",
-      "volume": "100+",
-      "volume_numeric": 100,
+      "title": "ghana premier league",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 22,
-      "title": "jake paul",
-      "volume": "100+",
-      "volume_numeric": 100,
+      "title": "al-nassr fc",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 23,
-      "title": "luis enrique barcelona",
-      "volume": "100+",
-      "volume_numeric": 100,
+      "title": "warriors vs nuggets",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 24,
-      "title": "trabzonspor vs sebat gençlikspor",
-      "volume": "100+",
-      "volume_numeric": 100,
+      "title": "homecoming",
+      "volume": "500+",
+      "volume_numeric": 500,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 25,
-      "title": "david beckham",
-      "volume": "100+",
-      "volume_numeric": 100,
+      "title": "bolton vs burnley",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     }
   ],
-  "fetched_at": "2026-12-26T12:26:02.450853+00:00"
+  "fetched_at": "2026-12-27T12:40:36.372094+00:00"
 }
