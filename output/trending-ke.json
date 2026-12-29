@@ -4,22 +4,30 @@
   "category_trusted": true,
   "hours": "48",
   "url": "https://trends.google.com/trending?geo=KE&category=17&hours=48&sort=search-volume",
-  "top_trend": "palace vs arsenal",
-  "top_trend_volume": "200K+",
-  "top_trend_volume_numeric": 200000,
+  "top_trend": "kenya hosting afcon 2027 advantages",
+  "top_trend_volume": "5K+",
+  "top_trend_volume_numeric": 5000,
   "volume_available_count": 25,
   "volume_status": "available",
   "all_trends": [
     {
       "rank": 1,
-      "title": "palace vs arsenal",
-      "volume": "200K+",
-      "volume_numeric": 200000,
+      "title": "kenya hosting afcon 2027 advantages",
+      "volume": "5K+",
+      "volume_numeric": 5000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 2,
+      "title": "palace vs arsenal",
+      "volume": "100K+",
+      "volume_numeric": 100000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 3,
       "title": "man utd vs nottm forest",
       "volume": "200K+",
       "volume_numeric": 200000,
@@ -27,32 +35,24 @@
       "volume_available": true
     },
     {
-      "rank": 3,
-      "title": "coventry city fc vs chelsea f.c. standings",
-      "volume": "100K+",
-      "volume_numeric": 100000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
       "rank": 4,
-      "title": "uganda",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "myles lewis-skelly",
+      "volume": "1K+",
+      "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 5,
-      "title": "hull vs liverpool",
-      "volume": "50K+",
-      "volume_numeric": 50000,
+      "title": "crystal palace f.c. vs arsenal f.c. standings",
+      "volume": "20K+",
+      "volume_numeric": 20000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 6,
-      "title": "newcastle united f.c. vs man city standings",
+      "title": "coventry city fc vs chelsea f.c. standings",
       "volume": "20K+",
       "volume_numeric": 20000,
       "volume_source": "label",
@@ -60,14 +60,22 @@
     },
     {
       "rank": 7,
-      "title": "joão pedro",
+      "title": "hull city vs leeds",
+      "volume": "200+",
+      "volume_numeric": 200,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 8,
+      "title": "porto vs nacional",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "al-nassr vs al wasl f.c. standings",
       "volume": "10K+",
       "volume_numeric": 10000,
@@ -75,16 +83,8 @@
       "volume_available": true
     },
     {
-      "rank": 9,
-      "title": "tottenham vs afc bournemouth standings",
-      "volume": "5K+",
-      "volume_numeric": 5000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
       "rank": 10,
-      "title": "hull city vs liverpool f.c.",
+      "title": "manchester united f.c. vs nottingham forest",
       "volume": "5K+",
       "volume_numeric": 5000,
       "volume_source": "label",
@@ -92,47 +92,47 @@
     },
     {
       "rank": 11,
-      "title": "marcus rashford",
-      "volume": "1K+",
-      "volume_numeric": 1000,
+      "title": "premier league manchester united",
+      "volume": "100+",
+      "volume_numeric": 100,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 12,
-      "title": "man utd",
-      "volume": "5K+",
-      "volume_numeric": 5000,
+      "title": "suns vs warriors",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 13,
-      "title": "man city",
-      "volume": "5K+",
-      "volume_numeric": 5000,
+      "title": "globe soccer awards",
+      "volume": "100+",
+      "volume_numeric": 100,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 14,
-      "title": "stadium",
-      "volume": "500+",
-      "volume_numeric": 500,
+      "title": "nuggets vs timberwolves",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 15,
-      "title": "epl table",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "fc porto",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 16,
-      "title": "warriors vs timberwolves",
+      "title": "gil vicente vs arouca",
       "volume": "200+",
       "volume_numeric": 200,
       "volume_source": "label",
@@ -140,33 +140,33 @@
     },
     {
       "rank": 17,
-      "title": "fulham f.c. vs brighton & hove albion f.c.",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "al ahly vs al ittihad",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 18,
-      "title": "gianluigi donnarumma",
-      "volume": "1K+",
-      "volume_numeric": 1000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 19,
-      "title": "top scorer epl",
+      "title": "stadium",
       "volume": "500+",
       "volume_numeric": 500,
       "volume_source": "label",
       "volume_available": true
     },
     {
+      "rank": 19,
+      "title": "epl table",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
       "rank": 20,
-      "title": "hearts vs hibernian",
-      "volume": "1K+",
-      "volume_numeric": 1000,
+      "title": "top scorer epl",
+      "volume": "500+",
+      "volume_numeric": 500,
       "volume_source": "label",
       "volume_available": true
     },
@@ -180,25 +180,25 @@
     },
     {
       "rank": 22,
-      "title": "india vs sri lanka",
-      "volume": "1K+",
-      "volume_numeric": 1000,
+      "title": "warriors vs timberwolves",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 23,
-      "title": "liverpool",
-      "volume": "5K+",
-      "volume_numeric": 5000,
+      "title": "marítimo vs braga",
+      "volume": "100+",
+      "volume_numeric": 100,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 24,
-      "title": "sydney fc",
-      "volume": "100+",
-      "volume_numeric": 100,
+      "title": "arsenal f.c. standings",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
@@ -211,5 +211,5 @@
       "volume_available": true
     }
   ],
-  "fetched_at": "2026-12-28T15:30:41.717110+00:00"
+  "fetched_at": "2026-12-29T14:30:23.570671+00:00"
 }

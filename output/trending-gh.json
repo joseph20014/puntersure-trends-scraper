@@ -4,25 +4,25 @@
   "category_trusted": true,
   "hours": "48",
   "url": "https://trends.google.com/trending?geo=GH&category=17&hours=48&sort=search-volume",
-  "top_trend": "palace vs arsenal",
-  "top_trend_volume": "20K+",
-  "top_trend_volume_numeric": 20000,
-  "volume_available_count": 25,
+  "top_trend": "globe soccer awards",
+  "top_trend_volume": "2K+",
+  "top_trend_volume_numeric": 2000,
+  "volume_available_count": 24,
   "volume_status": "available",
   "all_trends": [
     {
       "rank": 1,
-      "title": "palace vs arsenal",
-      "volume": "20K+",
-      "volume_numeric": 20000,
+      "title": "globe soccer awards",
+      "volume": "2K+",
+      "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 2,
-      "title": "coventry vs chelsea",
-      "volume": "20K+",
-      "volume_numeric": 20000,
+      "title": "kylian mbappé",
+      "volume": "500+",
+      "volume_numeric": 500,
       "volume_source": "label",
       "volume_available": true
     },
@@ -36,22 +36,38 @@
     },
     {
       "rank": 4,
-      "title": "joão pedro",
-      "volume": "1K+",
-      "volume_numeric": 1000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 5,
-      "title": "newcastle vs man city",
+      "title": "palace vs arsenal",
       "volume": "20K+",
       "volume_numeric": 20000,
       "volume_source": "label",
       "volume_available": true
     },
     {
+      "rank": 5,
+      "title": "gfa payment to sports fund",
+      "volume": "200+",
+      "volume_numeric": 200,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
       "rank": 6,
+      "title": "wesley fofana",
+      "volume": "500+",
+      "volume_numeric": 500,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 7,
+      "title": "crystal palace f.c. vs arsenal f.c. standings",
+      "volume": "5K+",
+      "volume_numeric": 5000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 8,
       "title": "al-nassr vs al wasl f.c. standings",
       "volume": "10K+",
       "volume_numeric": 10000,
@@ -59,7 +75,39 @@
       "volume_available": true
     },
     {
-      "rank": 7,
+      "rank": 9,
+      "title": "coventry city fc vs chelsea f.c. standings",
+      "volume": "5K+",
+      "volume_numeric": 5000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 10,
+      "title": "weather tomorrow",
+      "volume": "10K+",
+      "volume_numeric": 10000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 11,
+      "title": "joão pedro",
+      "volume": "1K+",
+      "volume_numeric": 1000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 12,
+      "title": "accra hearts of oak s.c. vs ashanti gold sc standings",
+      "volume": "1K+",
+      "volume_numeric": 1000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 13,
       "title": "oli mcburnie",
       "volume": "200+",
       "volume_numeric": 200,
@@ -67,47 +115,7 @@
       "volume_available": true
     },
     {
-      "rank": 8,
-      "title": "hull vs liverpool",
-      "volume": "10K+",
-      "volume_numeric": 10000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 9,
-      "title": "crystal palace f.c. vs arsenal f.c.",
-      "volume": "2K+",
-      "volume_numeric": 2000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 10,
-      "title": "jorge jesus",
-      "volume": "1K+",
-      "volume_numeric": 1000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 11,
-      "title": "accra hearts of oak s.c. vs ashanti gold sc standings",
-      "volume": "2K+",
-      "volume_numeric": 2000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 12,
-      "title": "xabi alonso",
-      "volume": "500+",
-      "volume_numeric": 500,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 13,
+      "rank": 14,
       "title": "marcus rashford",
       "volume": "500+",
       "volume_numeric": 500,
@@ -115,39 +123,15 @@
       "volume_available": true
     },
     {
-      "rank": 14,
-      "title": "tottenham vs afc bournemouth standings",
-      "volume": "2K+",
-      "volume_numeric": 2000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
       "rank": 15,
-      "title": "football highlights",
-      "volume": "100+",
-      "volume_numeric": 100,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 16,
-      "title": "warriors vs timberwolves",
-      "volume": "200+",
-      "volume_numeric": 200,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 17,
-      "title": "asante kotoko",
+      "title": "xabi alonso",
       "volume": "500+",
       "volume_numeric": 500,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 18,
+      "rank": 16,
       "title": "premier league table",
       "volume": "1K+",
       "volume_numeric": 1000,
@@ -155,18 +139,34 @@
       "volume_available": true
     },
     {
+      "rank": 17,
+      "title": "warriors vs timberwolves",
+      "volume": "200+",
+      "volume_numeric": 200,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 18,
+      "title": "football highlights",
+      "volume": "100+",
+      "volume_numeric": 100,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
       "rank": 19,
-      "title": "ibrahim rabbaj",
-      "volume": "500+",
-      "volume_numeric": 500,
+      "title": "accra hearts of oak s.c.",
+      "volume": "100+",
+      "volume_numeric": 100,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 20,
-      "title": "aston villa vs leeds united f.c.",
-      "volume": "500+",
-      "volume_numeric": 500,
+      "title": "bechem united vs medeama",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
@@ -180,15 +180,15 @@
     },
     {
       "rank": 22,
-      "title": "liverpool",
-      "volume": "1K+",
-      "volume_numeric": 1000,
+      "title": "india vs sri lanka",
+      "volume": "100+",
+      "volume_numeric": 100,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 23,
-      "title": "bechem united vs medeama",
+      "title": "epl table",
       "volume": "200+",
       "volume_numeric": 200,
       "volume_source": "label",
@@ -196,20 +196,12 @@
     },
     {
       "rank": 24,
-      "title": "ipswich town vs brentford f.c. standings",
-      "volume": "500+",
-      "volume_numeric": 500,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 25,
-      "title": "denzel dumfries",
+      "title": "premier league games",
       "volume": "100+",
       "volume_numeric": 100,
       "volume_source": "label",
       "volume_available": true
     }
   ],
-  "fetched_at": "2026-12-28T15:33:15.307983+00:00"
+  "fetched_at": "2026-12-29T14:33:01.820529+00:00"
 }

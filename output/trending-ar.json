@@ -4,41 +4,41 @@
   "category_trusted": true,
   "hours": "48",
   "url": "https://trends.google.com/trending?geo=AR&category=17&hours=48&sort=search-volume",
-  "top_trend": "enzo francescoli",
-  "top_trend_volume": "5K+",
-  "top_trend_volume_numeric": 5000,
+  "top_trend": "julián andrés quiñones",
+  "top_trend_volume": "20K+",
+  "top_trend_volume_numeric": 20000,
   "volume_available_count": 25,
   "volume_status": "available",
   "all_trends": [
     {
       "rank": 1,
-      "title": "enzo francescoli",
-      "volume": "5K+",
-      "volume_numeric": 5000,
+      "title": "julián andrés quiñones",
+      "volume": "20K+",
+      "volume_numeric": 20000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 2,
-      "title": "godfrey bitok stephen",
+      "title": "club atlético river plate",
+      "volume": "20K+",
+      "volume_numeric": 20000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 3,
+      "title": "river id",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 3,
-      "title": "federico gomes gerth",
-      "volume": "1K+",
-      "volume_numeric": 1000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
       "rank": 4,
-      "title": "carlos retegui",
-      "volume": "1K+",
-      "volume_numeric": 1000,
+      "title": "tenis",
+      "volume": "100+",
+      "volume_numeric": 100,
       "volume_source": "label",
       "volume_available": true
     },
@@ -52,22 +52,38 @@
     },
     {
       "rank": 6,
-      "title": "samuel esposito",
-      "volume": "20K+",
-      "volume_numeric": 20000,
+      "title": "mateo del blanco",
+      "volume": "2K+",
+      "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 7,
-      "title": "posiciones de manchester united contra nottingham forest",
-      "volume": "20K+",
-      "volume_numeric": 20000,
+      "title": "suns - warriors",
+      "volume": "2K+",
+      "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 8,
+      "title": "posiciones de manchester united contra nottingham forest",
+      "volume": "10K+",
+      "volume_numeric": 10000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 9,
+      "title": "nuggets - timberwolves",
+      "volume": "1K+",
+      "volume_numeric": 1000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 10,
       "title": "crystal palace - arsenal",
       "volume": "20K+",
       "volume_numeric": 20000,
@@ -75,23 +91,15 @@
       "volume_available": true
     },
     {
-      "rank": 9,
-      "title": "newcastle - manchester city",
-      "volume": "50K+",
-      "volume_numeric": 50000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 10,
-      "title": "coventry city - chelsea",
-      "volume": "20K+",
-      "volume_numeric": 20000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
       "rank": 11,
+      "title": "enzo francescoli",
+      "volume": "5K+",
+      "volume_numeric": 5000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 12,
       "title": "al-nassr - al wasl",
       "volume": "10K+",
       "volume_numeric": 10000,
@@ -99,16 +107,8 @@
       "volume_available": true
     },
     {
-      "rank": 12,
-      "title": "posiciones de crystal palace contra arsenal",
-      "volume": "5K+",
-      "volume_numeric": 5000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
       "rank": 13,
-      "title": "lakers - grizzlies",
+      "title": "godfrey bitok stephen",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
@@ -116,23 +116,23 @@
     },
     {
       "rank": 14,
-      "title": "posiciones de newcastle contra manchester city",
-      "volume": "10K+",
-      "volume_numeric": 10000,
+      "title": "lucas janson",
+      "volume": "1K+",
+      "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 15,
-      "title": "coventry city contra chelsea",
-      "volume": "5K+",
-      "volume_numeric": 5000,
+      "title": "celtics - cavaliers",
+      "volume": "1K+",
+      "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 16,
-      "title": "warriors - timberwolves",
+      "title": "porto - nacional",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
@@ -140,7 +140,7 @@
     },
     {
       "rank": 17,
-      "title": "posiciones de coventry city contra chelsea",
+      "title": "posiciones de crystal palace contra arsenal",
       "volume": "5K+",
       "volume_numeric": 5000,
       "volume_source": "label",
@@ -148,7 +148,7 @@
     },
     {
       "rank": 18,
-      "title": "posiciones de al-nassr contra al wasl",
+      "title": "carlos retegui",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
@@ -156,7 +156,7 @@
     },
     {
       "rank": 19,
-      "title": "club sport emelec",
+      "title": "federico gomes gerth",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
@@ -164,23 +164,23 @@
     },
     {
       "rank": 20,
-      "title": "hull city - liverpool",
-      "volume": "10K+",
-      "volume_numeric": 10000,
+      "title": "posiciones de coventry city contra chelsea",
+      "volume": "5K+",
+      "volume_numeric": 5000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 21,
-      "title": "spurs - hawks",
-      "volume": "1K+",
-      "volume_numeric": 1000,
+      "title": "lakers - grizzlies",
+      "volume": "2K+",
+      "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 22,
-      "title": "maximiliano zalazar",
+      "title": "posiciones de al-nassr contra al wasl",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
@@ -188,28 +188,28 @@
     },
     {
       "rank": 23,
-      "title": "miguel merentiel",
+      "title": "lucas martínez quarta",
+      "volume": "500+",
+      "volume_numeric": 500,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 24,
+      "title": "warriors - timberwolves",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 24,
-      "title": "premier",
-      "volume": "5K+",
-      "volume_numeric": 5000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
       "rank": 25,
-      "title": "chelsea",
-      "volume": "5K+",
-      "volume_numeric": 5000,
+      "title": "raptors - pelicans",
+      "volume": "500+",
+      "volume_numeric": 500,
       "volume_source": "label",
       "volume_available": true
     }
   ],
-  "fetched_at": "2026-12-28T15:34:06.535238+00:00"
+  "fetched_at": "2026-12-29T14:33:54.484019+00:00"
 }
