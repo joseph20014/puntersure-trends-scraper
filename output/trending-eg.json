@@ -4,135 +4,135 @@
   "category_trusted": true,
   "hours": "48",
   "url": "https://trends.google.com/trending?geo=EG&category=17&hours=48&sort=search-volume",
-  "top_trend": "ترتيبات النادى الاهلى – الاتحاد السكندرى",
-  "top_trend_volume": "200K+",
-  "top_trend_volume_numeric": 200000,
+  "top_trend": "توتنهام ضد برايتون",
+  "top_trend_volume": "20K+",
+  "top_trend_volume_numeric": 20000,
   "volume_available_count": 25,
   "volume_status": "available",
   "all_trends": [
     {
       "rank": 1,
-      "title": "ترتيبات النادى الاهلى – الاتحاد السكندرى",
-      "volume": "200K+",
-      "volume_numeric": 200000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 2,
-      "title": "أيمن الرمادي",
+      "title": "توتنهام ضد برايتون",
       "volume": "20K+",
       "volume_numeric": 20000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 3,
-      "title": "al ahly sc vs al ittihad alexandria club standings",
-      "volume": "50K+",
-      "volume_numeric": 50000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 4,
-      "title": "كريم فؤاد",
+      "rank": 2,
+      "title": "جوائز جلوب سوكر",
       "volume": "5K+",
       "volume_numeric": 5000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 5,
-      "title": "جوائز جلوب سوكر",
+      "rank": 3,
+      "title": "خوان ألفينا",
       "volume": "2K+",
       "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 4,
+      "title": "خوليان كينيونيس",
+      "volume": "1K+",
+      "volume_numeric": 1000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 5,
+      "title": "ترتيبات النادى الاهلى – الاتحاد السكندرى",
+      "volume": "100K+",
+      "volume_numeric": 100000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 6,
-      "title": "فيرجيل فان دايك",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "إيفرتون ضد مان سيتي",
+      "volume": "20K+",
+      "volume_numeric": 20000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 7,
-      "title": "حسام عبد المجيد",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "شيكو بانزا",
+      "volume": "1K+",
+      "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 8,
-      "title": "علي ماهر",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "كأس السوبر التركي",
+      "volume": "1K+",
+      "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 9,
-      "title": "زينة",
-      "volume": "2K+",
-      "volume_numeric": 2000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 10,
-      "title": "ترتيبات نادى بيراميدز – نادى الزمالك",
-      "volume": "50K+",
-      "volume_numeric": 50000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 11,
-      "title": "ترتيبات نادى الجونه – غزل المحلة",
+      "title": "everton vs man city",
       "volume": "10K+",
       "volume_numeric": 10000,
       "volume_source": "label",
       "volume_available": true
     },
     {
+      "rank": 10,
+      "title": "منتخب مصر لكرة اليد للناشئين",
+      "volume": "500+",
+      "volume_numeric": 500,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 11,
+      "title": "شباب الأهلي ضد كلباء",
+      "volume": "200+",
+      "volume_numeric": 200,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
       "rank": 12,
-      "title": "pyramids vs zamalek",
-      "volume": "20K+",
-      "volume_numeric": 20000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 13,
-      "title": "النصر ضد الوصل",
-      "volume": "20K+",
-      "volume_numeric": 20000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 14,
-      "title": "كريستال بالاس ضد آرسنال",
-      "volume": "20K+",
-      "volume_numeric": 20000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 15,
-      "title": "الزمالك",
+      "title": "al ahly vs al ittihad",
       "volume": "50K+",
       "volume_numeric": 50000,
       "volume_source": "label",
       "volume_available": true
     },
     {
+      "rank": 13,
+      "title": "spurs vs brighton",
+      "volume": "10K+",
+      "volume_numeric": 10000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 14,
+      "title": "31 ديسمبر",
+      "volume": "10K+",
+      "volume_numeric": 10000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 15,
+      "title": "كريم فؤاد",
+      "volume": "10K+",
+      "volume_numeric": 10000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
       "rank": 16,
-      "title": "palace vs arsenal",
+      "title": "طلائع الجيش ضد سيراميكا كليوباترا",
       "volume": "10K+",
       "volume_numeric": 10000,
       "volume_source": "label",
@@ -140,39 +140,39 @@
     },
     {
       "rank": 17,
-      "title": "مان يونايتد ضد نوتينغهام فورست",
-      "volume": "10K+",
-      "volume_numeric": 10000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 18,
-      "title": "منتخب السويس بتروجيت",
+      "title": "جمال الغندور",
       "volume": "500+",
       "volume_numeric": 500,
       "volume_source": "label",
       "volume_available": true
     },
     {
+      "rank": 18,
+      "title": "زد ضد سموحة",
+      "volume": "5K+",
+      "volume_numeric": 5000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
       "rank": 19,
-      "title": "man utd vs nottm forest",
-      "volume": "20K+",
-      "volume_numeric": 20000,
+      "title": "الاسماعيلي",
+      "volume": "100+",
+      "volume_numeric": 100,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 20,
-      "title": "al-nassr vs al wasl",
-      "volume": "10K+",
-      "volume_numeric": 10000,
+      "title": "هال سيتي ضد ليدز",
+      "volume": "5K+",
+      "volume_numeric": 5000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 21,
-      "title": "المقاولون ضد سماد أبوقير",
+      "title": "فيوتشر ضد المصري",
       "volume": "5K+",
       "volume_numeric": 5000,
       "volume_source": "label",
@@ -180,36 +180,36 @@
     },
     {
       "rank": 22,
-      "title": "الشرقية إنبي ضد البنك الاهلي",
-      "volume": "5K+",
-      "volume_numeric": 5000,
+      "title": "hull vs leeds",
+      "volume": "2K+",
+      "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 23,
-      "title": "ترتيبات كوفنترى سيتى – نادى تشيلسى",
-      "volume": "5K+",
-      "volume_numeric": 5000,
+      "title": "ترتيبات نادى الجونه – غزل المحلة",
+      "volume": "10K+",
+      "volume_numeric": 10000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 24,
-      "title": "مانشستر يونايتد – نوتينغهام فورست",
-      "volume": "5K+",
-      "volume_numeric": 5000,
+      "title": "فيرجيل فان دايك",
+      "volume": "2K+",
+      "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 25,
-      "title": "أمل تزنيت ضد الرجاء",
-      "volume": "5K+",
-      "volume_numeric": 5000,
+      "title": "ترتيبات وادي دجلة – بترول أسيوط",
+      "volume": "2K+",
+      "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     }
   ],
-  "fetched_at": "2026-12-29T14:33:28.158036+00:00"
+  "fetched_at": "2026-12-30T13:41:27.700290+00:00"
 }
