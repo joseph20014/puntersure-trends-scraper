@@ -4,63 +4,63 @@
   "category_trusted": true,
   "hours": "48",
   "url": "https://trends.google.com/trending?geo=EG&category=17&hours=48&sort=search-volume",
-  "top_trend": "الأهرام ضد البنك الاهلي",
-  "top_trend_volume": "20K+",
-  "top_trend_volume_numeric": 20000,
+  "top_trend": "الزمالك ضد الشرقية إنبي",
+  "top_trend_volume": "100K+",
+  "top_trend_volume_numeric": 100000,
   "volume_available_count": 25,
   "volume_status": "available",
   "all_trends": [
     {
       "rank": 1,
-      "title": "الأهرام ضد البنك الاهلي",
-      "volume": "20K+",
-      "volume_numeric": 20000,
+      "title": "الزمالك ضد الشرقية إنبي",
+      "volume": "100K+",
+      "volume_numeric": 100000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 2,
-      "title": "أستون فيلا ضد ليفربول",
-      "volume": "50K+",
-      "volume_numeric": 50000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 3,
-      "title": "pyramids vs national bank",
-      "volume": "2K+",
-      "volume_numeric": 2000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 4,
-      "title": "مان يونايتد ضد سندرلاند",
+      "title": "كأس مصر",
       "volume": "20K+",
       "volume_numeric": 20000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 5,
-      "title": "كأس مصر",
+      "rank": 3,
+      "title": "al ahly vs suez petrojet",
       "volume": "5K+",
       "volume_numeric": 5000,
       "volume_source": "label",
       "volume_available": true
     },
     {
+      "rank": 4,
+      "title": "نيوم ضد الأهلي",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 5,
+      "title": "الأهرام ضد البنك الاهلي",
+      "volume": "100K+",
+      "volume_numeric": 100000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
       "rank": 6,
-      "title": "aston villa vs liverpool f.c. standings",
-      "volume": "20K+",
-      "volume_numeric": 20000,
+      "title": "neom vs al-ahli",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 7,
-      "title": "egypt cup",
+      "title": "محمد سيحا",
       "volume": "1K+",
       "volume_numeric": 1000,
       "volume_source": "label",
@@ -68,47 +68,47 @@
     },
     {
       "rank": 8,
-      "title": "منتخب السويس بتروجيت",
-      "volume": "500+",
-      "volume_numeric": 500,
+      "title": "كرة السلة",
+      "volume": "1K+",
+      "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 9,
-      "title": "كأس السوبر التركي",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "أستون فيلا ضد ليفربول",
+      "volume": "50K+",
+      "volume_numeric": 50000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 10,
-      "title": "فولهام ضد آرسنال",
-      "volume": "20K+",
-      "volume_numeric": 20000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 11,
-      "title": "نبيل عماد",
+      "title": "millwall vs wolves",
       "volume": "200+",
       "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
+      "rank": 11,
+      "title": "zamalek vs eastern enppi",
+      "volume": "20K+",
+      "volume_numeric": 20000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
       "rank": 12,
-      "title": "man utd vs sunderland",
-      "volume": "10K+",
-      "volume_numeric": 10000,
+      "title": "بدر حامد",
+      "volume": "1K+",
+      "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 13,
-      "title": "شيكابالا",
+      "title": "أبها ضد الفتح",
       "volume": "200+",
       "volume_numeric": 200,
       "volume_source": "label",
@@ -116,15 +116,15 @@
     },
     {
       "rank": 14,
-      "title": "إيبسويتش تاون ضد تشيلسي",
-      "volume": "10K+",
-      "volume_numeric": 10000,
+      "title": "youm7",
+      "volume": "7200+",
+      "volume_numeric": 7200,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 15,
-      "title": "توتنهام ضد برايتون",
+      "title": "aston villa vs liverpool",
       "volume": "20K+",
       "volume_numeric": 20000,
       "volume_source": "label",
@@ -132,6 +132,70 @@
     },
     {
       "rank": 16,
+      "title": "محمود عبد المنعم كهربا",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 17,
+      "title": "مان يونايتد ضد سندرلاند",
+      "volume": "10K+",
+      "volume_numeric": 10000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 18,
+      "title": "تيبو كورتوا",
+      "volume": "200+",
+      "volume_numeric": 200,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 19,
+      "title": "فولهام ضد آرسنال",
+      "volume": "10K+",
+      "volume_numeric": 10000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 20,
+      "title": "man utd vs sunderland",
+      "volume": "10K+",
+      "volume_numeric": 10000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 21,
+      "title": "عبد الرزاق حمد الله",
+      "volume": "100+",
+      "volume_numeric": 100,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 22,
+      "title": "محمد عبد الناصر",
+      "volume": "10K+",
+      "volume_numeric": 10000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 23,
+      "title": "عمرو قلاوة",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 24,
       "title": "fulham vs arsenal",
       "volume": "10K+",
       "volume_numeric": 10000,
@@ -139,77 +203,13 @@
       "volume_available": true
     },
     {
-      "rank": 17,
-      "title": "ipswich town vs chelsea",
-      "volume": "5K+",
-      "volume_numeric": 5000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 18,
-      "title": "إيفرتون ضد مان سيتي",
-      "volume": "20K+",
-      "volume_numeric": 20000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 19,
-      "title": "خوان ألفينا",
-      "volume": "5K+",
-      "volume_numeric": 5000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 20,
-      "title": "aston villa vs liverpool f.c.",
-      "volume": "2K+",
-      "volume_numeric": 2000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 21,
-      "title": "everton vs man city",
-      "volume": "10K+",
-      "volume_numeric": 10000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 22,
-      "title": "نيوكاسل يونايتد ضد نوتينغهام فورست",
-      "volume": "2K+",
-      "volume_numeric": 2000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 23,
-      "title": "spurs vs brighton",
-      "volume": "10K+",
-      "volume_numeric": 10000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 24,
-      "title": "طلائع الجيش ضد سيراميكا كليوباترا",
-      "volume": "10K+",
-      "volume_numeric": 10000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
       "rank": 25,
-      "title": "محمود الخطيب",
-      "volume": "200+",
-      "volume_numeric": 200,
+      "title": "إيبسويتش تاون ضد تشيلسي",
+      "volume": "5K+",
+      "volume_numeric": 5000,
       "volume_source": "label",
       "volume_available": true
     }
   ],
-  "fetched_at": "2026-12-31T13:55:33.250987+00:00"
+  "fetched_at": "2027-01-01T14:31:22.294219+00:00"
 }

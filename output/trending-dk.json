@@ -4,31 +4,31 @@
   "category_trusted": true,
   "hours": "48",
   "url": "https://trends.google.com/trending?geo=DK&category=17&hours=48&sort=search-volume",
-  "top_trend": "sandra toft",
-  "top_trend_volume": "5K+",
-  "top_trend_volume_numeric": 5000,
+  "top_trend": "viaplay",
+  "top_trend_volume": "2K+",
+  "top_trend_volume_numeric": 2000,
   "volume_available_count": 25,
   "volume_status": "available",
   "all_trends": [
     {
       "rank": 1,
-      "title": "sandra toft",
-      "volume": "5K+",
-      "volume_numeric": 5000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 2,
-      "title": "lukas nilsson",
+      "title": "viaplay",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
+      "rank": 2,
+      "title": "sandra toft",
+      "volume": "10K+",
+      "volume_numeric": 10000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
       "rank": 3,
-      "title": "paul seixas",
+      "title": "gianluigi donnarumma",
       "volume": "500+",
       "volume_numeric": 500,
       "volume_source": "label",
@@ -36,22 +36,38 @@
     },
     {
       "rank": 4,
-      "title": "jon dahl tomasson",
-      "volume": "500+",
-      "volume_numeric": 500,
+      "title": "skihop",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 5,
-      "title": "premier league",
-      "volume": "5K+",
-      "volume_numeric": 5000,
+      "title": "lukas nilsson",
+      "volume": "2K+",
+      "volume_numeric": 2000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 6,
+      "title": "dr1",
+      "volume": "11K+",
+      "volume_numeric": 11000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 7,
+      "title": "paul seixas",
+      "volume": "1K+",
+      "volume_numeric": 1000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 8,
       "title": "man utd - sunderland",
       "volume": "2K+",
       "volume_numeric": 2000,
@@ -59,24 +75,8 @@
       "volume_available": true
     },
     {
-      "rank": 7,
-      "title": "gidsel",
-      "volume": "2K+",
-      "volume_numeric": 2000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 8,
-      "title": "jess thorup",
-      "volume": "2K+",
-      "volume_numeric": 2000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
       "rank": 9,
-      "title": "aston villa - liverpool",
+      "title": "premier league",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
@@ -84,15 +84,15 @@
     },
     {
       "rank": 10,
-      "title": "tennis",
-      "volume": "100+",
-      "volume_numeric": 100,
+      "title": "christian nørgaard",
+      "volume": "1K+",
+      "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 11,
-      "title": "crystal palace - bournemouth",
+      "title": "jon dahl tomasson",
       "volume": "1K+",
       "volume_numeric": 1000,
       "volume_source": "label",
@@ -100,14 +100,30 @@
     },
     {
       "rank": 12,
-      "title": "novak djokovic",
+      "title": "aston villa - liverpool",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 13,
+      "title": "f.c. københavn",
+      "volume": "200+",
+      "volume_numeric": 200,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 14,
+      "title": "crystal palace - bournemouth",
       "volume": "1K+",
       "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 13,
+      "rank": 15,
       "title": "fulham - arsenal",
       "volume": "1K+",
       "volume_numeric": 1000,
@@ -115,7 +131,7 @@
       "volume_available": true
     },
     {
-      "rank": 14,
+      "rank": 16,
       "title": "rune kampe",
       "volume": "500+",
       "volume_numeric": 500,
@@ -123,7 +139,31 @@
       "volume_available": true
     },
     {
-      "rank": 15,
+      "rank": 17,
+      "title": "manchester united fc",
+      "volume": "100+",
+      "volume_numeric": 100,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 18,
+      "title": "manchester united",
+      "volume": "1K+",
+      "volume_numeric": 1000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 19,
+      "title": "premier league kampe",
+      "volume": "500+",
+      "volume_numeric": 500,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 20,
       "title": "coventry - brentford",
       "volume": "500+",
       "volume_numeric": 500,
@@ -131,7 +171,15 @@
       "volume_available": true
     },
     {
-      "rank": 16,
+      "rank": 21,
+      "title": "betano",
+      "volume": "200+",
+      "volume_numeric": 200,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 22,
       "title": "ipswich - chelsea",
       "volume": "500+",
       "volume_numeric": 500,
@@ -139,39 +187,7 @@
       "volume_available": true
     },
     {
-      "rank": 17,
-      "title": "tottenham - brighton",
-      "volume": "2K+",
-      "volume_numeric": 2000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 18,
-      "title": "paulinho",
-      "volume": "500+",
-      "volume_numeric": 500,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 19,
-      "title": "everton - man city",
-      "volume": "1K+",
-      "volume_numeric": 1000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 20,
-      "title": "jens stage",
-      "volume": "500+",
-      "volume_numeric": 500,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 21,
+      "rank": 23,
       "title": "prime video",
       "volume": "500+",
       "volume_numeric": 500,
@@ -179,24 +195,8 @@
       "volume_available": true
     },
     {
-      "rank": 22,
-      "title": "andreas christensen",
-      "volume": "1K+",
-      "volume_numeric": 1000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 23,
-      "title": "newcastle - nottingham forest",
-      "volume": "200+",
-      "volume_numeric": 200,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
       "rank": 24,
-      "title": "man utd",
+      "title": "nora mørk",
       "volume": "200+",
       "volume_numeric": 200,
       "volume_source": "label",
@@ -204,12 +204,12 @@
     },
     {
       "rank": 25,
-      "title": "luke littler",
-      "volume": "1K+",
-      "volume_numeric": 1000,
+      "title": "newcastle - nottingham forest",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     }
   ],
-  "fetched_at": "2026-12-31T13:54:42.285421+00:00"
+  "fetched_at": "2027-01-01T14:30:30.838983+00:00"
 }
