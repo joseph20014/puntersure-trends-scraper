@@ -4,7 +4,7 @@
   "category_trusted": true,
   "hours": "48",
   "url": "https://trends.google.com/trending?geo=DK&category=17&hours=48&sort=search-volume",
-  "top_trend": "viaplay",
+  "top_trend": "brighton - man utd",
   "top_trend_volume": "2K+",
   "top_trend_volume_numeric": 2000,
   "volume_available_count": 25,
@@ -12,7 +12,7 @@
   "all_trends": [
     {
       "rank": 1,
-      "title": "viaplay",
+      "title": "brighton - man utd",
       "volume": "2K+",
       "volume_numeric": 2000,
       "volume_source": "label",
@@ -20,111 +20,111 @@
     },
     {
       "rank": 2,
-      "title": "sandra toft",
-      "volume": "10K+",
-      "volume_numeric": 10000,
+      "title": "holger rune",
+      "volume": "5K+",
+      "volume_numeric": 5000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 3,
-      "title": "gianluigi donnarumma",
+      "title": "chido obi",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 4,
+      "title": "tina abdulla",
       "volume": "500+",
       "volume_numeric": 500,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 4,
-      "title": "skihop",
-      "volume": "200+",
-      "volume_numeric": 200,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
       "rank": 5,
-      "title": "lukas nilsson",
-      "volume": "2K+",
-      "volume_numeric": 2000,
+      "title": "united cup",
+      "volume": "1K+",
+      "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 6,
-      "title": "dr1",
-      "volume": "11K+",
-      "volume_numeric": 11000,
+      "title": "rafa benitez",
+      "volume": "100+",
+      "volume_numeric": 100,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 7,
-      "title": "paul seixas",
-      "volume": "1K+",
-      "volume_numeric": 1000,
+      "title": "viaplay",
+      "volume": "5K+",
+      "volume_numeric": 5000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 8,
-      "title": "man utd - sunderland",
-      "volume": "2K+",
-      "volume_numeric": 2000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 9,
-      "title": "premier league",
-      "volume": "2K+",
-      "volume_numeric": 2000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 10,
-      "title": "christian nørgaard",
-      "volume": "1K+",
-      "volume_numeric": 1000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 11,
-      "title": "jon dahl tomasson",
-      "volume": "1K+",
-      "volume_numeric": 1000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 12,
-      "title": "aston villa - liverpool",
-      "volume": "2K+",
-      "volume_numeric": 2000,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 13,
-      "title": "f.c. københavn",
+      "title": "andreas hansen",
       "volume": "200+",
       "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
-      "rank": 14,
-      "title": "crystal palace - bournemouth",
+      "rank": 9,
+      "title": "cyberangreb",
+      "volume": "5K+",
+      "volume_numeric": 5000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 10,
+      "title": "gianluigi donnarumma",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 11,
+      "title": "tv guide",
+      "volume": "5K+",
+      "volume_numeric": 5000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 12,
+      "title": "alisson becker",
+      "volume": "500+",
+      "volume_numeric": 500,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 13,
+      "title": "leeds - everton",
       "volume": "1K+",
       "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
+      "rank": 14,
+      "title": "dr tv",
+      "volume": "2K+",
+      "volume_numeric": 2000,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
       "rank": 15,
-      "title": "fulham - arsenal",
+      "title": "luke littler",
       "volume": "1K+",
       "volume_numeric": 1000,
       "volume_source": "label",
@@ -132,15 +132,15 @@
     },
     {
       "rank": 16,
-      "title": "rune kampe",
-      "volume": "500+",
-      "volume_numeric": 500,
+      "title": "liverpool f.c.",
+      "volume": "1K+",
+      "volume_numeric": 1000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 17,
-      "title": "manchester united fc",
+      "title": "viborg håndbold klub",
       "volume": "100+",
       "volume_numeric": 100,
       "volume_source": "label",
@@ -148,54 +148,46 @@
     },
     {
       "rank": 18,
-      "title": "manchester united",
-      "volume": "1K+",
-      "volume_numeric": 1000,
+      "title": "bet365",
+      "volume": "3651K+",
+      "volume_numeric": 3651000,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 19,
-      "title": "premier league kampe",
-      "volume": "500+",
-      "volume_numeric": 500,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 20,
-      "title": "coventry - brentford",
-      "volume": "500+",
-      "volume_numeric": 500,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 21,
-      "title": "betano",
+      "title": "skihop",
       "volume": "200+",
       "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
+      "rank": 20,
+      "title": "clara tauson",
+      "volume": "100+",
+      "volume_numeric": 100,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
+      "rank": 21,
+      "title": "arthur sales",
+      "volume": "100+",
+      "volume_numeric": 100,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
       "rank": 22,
-      "title": "ipswich - chelsea",
-      "volume": "500+",
-      "volume_numeric": 500,
+      "title": "f.c. københavn",
+      "volume": "200+",
+      "volume_numeric": 200,
       "volume_source": "label",
       "volume_available": true
     },
     {
       "rank": 23,
-      "title": "prime video",
-      "volume": "500+",
-      "volume_numeric": 500,
-      "volume_source": "label",
-      "volume_available": true
-    },
-    {
-      "rank": 24,
       "title": "nora mørk",
       "volume": "200+",
       "volume_numeric": 200,
@@ -203,13 +195,21 @@
       "volume_available": true
     },
     {
+      "rank": 24,
+      "title": "bet 365",
+      "volume": "365100+",
+      "volume_numeric": 365100,
+      "volume_source": "label",
+      "volume_available": true
+    },
+    {
       "rank": 25,
-      "title": "newcastle - nottingham forest",
-      "volume": "200+",
-      "volume_numeric": 200,
+      "title": "nytårsskihop",
+      "volume": "100+",
+      "volume_numeric": 100,
       "volume_source": "label",
       "volume_available": true
     }
   ],
-  "fetched_at": "2027-01-01T14:30:30.838983+00:00"
+  "fetched_at": "2027-01-02T13:00:51.053737+00:00"
 }
